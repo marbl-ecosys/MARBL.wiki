@@ -1,0 +1,19 @@
+_Very Rough Draft!_
+
+### Intent(in) [every time step]
+1. GCM State
+1. Tracers
+1. Forcing
+
+### Intent(out) [every time step]
+1. Surface Fluxes
+1. Tracer Tendencies
+1. Saved State
+1. Diagnostics
+
+### Intent(inout) [initialization]
+1. Metadata
+    1. MARBL needs to know what the intent(in) data represents
+    1. GCM needs to know where to intent(out) data represents
+
+The top two categories are clear, I think the current hang-up is how to handle initialization (POP is happy letting MARBL set everything up, MPAS needs a way to tell MARBL how things are already set up)
