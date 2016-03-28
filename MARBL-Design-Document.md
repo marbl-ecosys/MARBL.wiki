@@ -1,4 +1,5 @@
 _Very Rough Draft!_
+_Split into routines: sflux, interior, init_
 
 ### Intent(in) [every time step]
 1. GCM State
