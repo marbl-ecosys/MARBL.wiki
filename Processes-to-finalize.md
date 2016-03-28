@@ -1,6 +1,7 @@
 ### Pull Requests
 
 1. What testing should be done prior to making a pull request?
+    * aux_pop_MARBL is the only test suite we have at the moment
 1. Is any additional testing needed before accepting pull request?
 1. How do we make sure enough eyes see the code before accepting?
 
