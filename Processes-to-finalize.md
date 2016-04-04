@@ -4,6 +4,7 @@
     * aux_pop_MARBL is the only test suite we have at the moment
 1. Is any additional testing needed before accepting pull request?
 1. How do we make sure enough eyes see the code before accepting?
+1. We should design a pull-request template (and maybe a commit log template as well); see issue [#45](https://github.com/NCAR/MARBL/issues/45)
 
 ### Enforcing coding standards
 
