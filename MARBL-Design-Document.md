@@ -17,6 +17,10 @@ _Split into routines: sflux, interior, init_
 1. Diagnostics
 
 ### Intent(inout) [initialization]
+1. Namelist / Configuration
+    1. High level config: Option A vs B vs C (turning on / off ciso)
+    1. Low level config: saturation constants / other parameters
+    1. Is passing namelist string across API acceptable?
 1. Metadata
     1. MARBL needs to know what the intent(in) data represents
     1. GCM needs to know where to intent(out) data represents
