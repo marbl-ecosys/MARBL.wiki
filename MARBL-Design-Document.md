@@ -26,3 +26,8 @@ _Split into routines: sflux, interior, init_
     1. GCM needs to know where to intent(out) data represents
 
 The top two categories are clear, I think the current hang-up is how to handle initialization (POP is happy letting MARBL set everything up, MPAS needs a way to tell MARBL how things are already set up). Alternative: MARBL makes decisions, but GCM confirms handshake (make sure everything lines up)
+
+### Configuration Requirements
+1. MARBL's BGC configuration can be changed without modifying the GCM driver interface
+    1. One way to do this is for MARBL to be solely responsible for its configuration (for instance, parsing namelist input)
+1. MARBL will provide routines to allow the GCM [read / maybe write?] access to parameters used in a particular run
