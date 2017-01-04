@@ -6,8 +6,6 @@
 1. How do we make sure enough eyes see the code before accepting?
 1. We should design a pull-request template (and maybe a commit log template as well); see issue [#45](https://github.com/NCAR/MARBL/issues/45)
 
-***
-
 On the plus side, we do have a strategy for making new tags
 
 1. Make sure `master` and branch to merge are up-to-date on local machine
@@ -39,3 +37,4 @@ Update to this: I am going to create a new [public] github repository that conta
 ### Public release repository?
 
 1. Do we want a public-facing repository to push releases to? I'm thinking of something similar to the MPAS set-up, where code stays on the private development repository until it has been written up and submitted for peer review.
+    * The github organization named [MARBL](https://github.com/marbl) was already taken (by the Maryland Bioinformatics Labs) when we started looking at github in earnest, but we do own [marbl-ecosys](https://github.com/marbl-ecosys)
