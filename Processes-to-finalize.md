@@ -6,6 +6,24 @@
 1. How do we make sure enough eyes see the code before accepting?
 1. We should design a pull-request template (and maybe a commit log template as well); see issue [#45](https://github.com/NCAR/MARBL/issues/45)
 
+***
+
+On the plus side, we do have a strategy for making new tags
+
+1. Make sure `master` and branch to merge are up-to-date on local machine
+    1. This includes making sure the current `master` has been merged onto the branch
+1. Merge branch onto `master`
+    * Given (1i), there should not be any conflicts to resolve; the resulting `master` will be indentical to branch
+1. Make new tag
+1. Push `master` and new tag back to NCAR/MARBL
+1. [optional] delete branch (locally and / or from github)
+1. [temporary] Make new SVN tag in CESM dev repo (necessary until CESM users have access to NCAR/MARBL on github)
+    1. Make sure you have checked out master
+    1. Update the ChangeLog with `git log > ChangeLog`
+    1. Make sure any new files you have added to git have also been added to SVN (similarly, `svn rm` files that have been deleted from git)
+    1. commit to SVN repository
+    1. make new tag. Note that git tags are `marbl[X].[Y].[Z]` and SVN tags are `MARBL[X]_[Y]_[Z]`
+
 ### Enforcing coding standards
 
 1. NAG doesn't allow lines to exceed 132 characters - there is a branch on mnlevy1981/MARBL (with a pull request submitted to bring it back to master) that has a script that checks for lines exceeding this maximum, maybe we should add it as a commit hook? Or at least provide it so users can run the check themselves?
