@@ -1,6 +1,6 @@
 ### Development workflow
 
-To make changes to the `master` branch of [NCAR/MARBL](../), use the following steps (to begin, we assume that the developer has already forked NCAR/MARBL to his or her own github account):
+To propose changes for the `master` branch of [NCAR/MARBL](../), use the following steps (to begin, we assume that the developer has already forked NCAR/MARBL to his or her own github account):
 
 1. Developer checks out the latest `master` from NCAR/MARBL on a local machine
 1. Developer creates a new branch off of `master`
@@ -9,6 +9,9 @@ To make changes to the `master` branch of [NCAR/MARBL](../), use the following s
         1. To [generalize the saved state datatype](../issues/49) (the GCM doesn't need to know what field is being saved), we used the `enhancement/generalize_saved_state` branch
         1. To introduce iron ligands to the library, we used the `science/iron_ligand` branch
 1. [Actual development occurs here, resulting in updated local branch]
+1. Testing
+    1. At this point, there is no automated test suite for the stand-alone tests but developers should run all regression / unit tests and visually inspect the output
+    1. POP developers should run the `aux_pop_MARBL` test suite in CESM
 1. Developer pushes branch from local machine to his or her fork of MARBL
 1. Developer issues a pull request
 
