@@ -10,7 +10,7 @@ General discussion
    * Using the github projects doesn't seem sustainable long-term
    * How about a wiki?
 
-#. Some discussion on `MARBL 1.0.0 milestone<https://github.com/NCAR/MARBL/milestone/5>`_
+#. Some discussion on `MARBL 1.0.0 milestone <https://github.com/NCAR/MARBL/milestone/5>`_
 
    * `@mnlevy1981 <https://github.com/mnlevy1981>`_ will talk to `@klindsay28 <https://github.com/klindsay28>`_ over coming weeks to prioritize open tickets
    * Will see where we are when CESM 2.0 is frozen
