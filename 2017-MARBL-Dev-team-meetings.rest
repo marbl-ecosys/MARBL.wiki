@@ -1,0 +1,42 @@
+========
+May 30th
+========
+
+General discussion
+------------------
+
+#. Best tool for linking meeting agenda to github?
+
+   * Using the github projects doesn't seem sustainable long-term
+   * How about a wiki?
+
+#. Some discussion on `MARBL 1.0.0 milestone<https://github.com/NCAR/MARBL/milestone/5>`_
+
+   * `@mnlevy1981 <https://github.com/mnlevy1981>`_ will talk to `@klindsay28 <https://github.com/klindsay28>`_ over coming weeks to prioritize open tickets
+   * Will see where we are when CESM 2.0 is frozen
+
+MARBL Software Updates
+----------------------
+
+There are currently four open pull requests, that will be merged in the following order:
+
+#. `165 <https://github.com/NCAR/MARBL/pull/165>`_ -- bit-for-bit, no interface changes
+#. `166 <https://github.com/NCAR/MARBL/pull/166>`_ -- bit-for-bit unless `ladjust_bury_coeff = .true.`, no interface changes
+#. `164 <https://github.com/NCAR/MARBL/pull/164>`_ -- round-off level answer changes, no interface changes
+#. `157 <https://github.com/NCAR/MARBL/pull/157>`_ -- big answer changes (default parameter values changed); changes namelist as well so there is corresponding GCM tag to make
+
+First three should be merged and tagged by the end of May (versions 0.16.1, 0.16.2, and 0.16.3, respectively); last one will be merged later in the week
+
+POP Software Updates
+--------------------
+
+Two recent `marbl_dev` tags:
+
+#. `marbl_dev_n43` -- changed default PE layouts for better out-of-the-box throughput (with and without ecosystem) on NCAR machines. See `this google spreadsheet <https://docs.google.com/spreadsheets/d/1opJtGXr020HIBgMAQX9UT8eLX6do7IcC-Ic3K--EF04/edit#gid=0>`_ for timing details
+#. `marbl_dev_n44` -- branch is up-to-date with the current trunk (May 16th, 2017 tag)
+
+Upcoming `marbl_dev` tags:
+
+#. All changes between `marbl_dev_klindsay_n58` and `marbl_dev_klindsay_n71` have been reviewed / are ready to merge
+#. `marbl_dev_klindsay_n72` needs to be reviewed
+#. `marbl_dev_klindsay_n73` and beyond are in progress, should be merged when ready / reviewed
