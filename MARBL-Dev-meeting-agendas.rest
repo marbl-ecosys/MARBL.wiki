@@ -1,3 +1,28 @@
-Notes from the MARBL development team meetings are organized by year. Meetings prior to May 30, 2017 are not included in this wiki.
+Notes from the MARBL development team meetings are organized by year. Updates should follow the following template:
+
+****
+
+====
+DATE
+====
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+Meetings prior to May 30, 2017 are not included in this wiki.
 
 `2017 meetings <2017-MARBL-Dev-team-meetings>`_
