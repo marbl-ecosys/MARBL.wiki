@@ -46,7 +46,7 @@ There are currently four open pull requests, that will be merged in the followin
 #. `164 <https://github.com/NCAR/MARBL/pull/164>`_ -- round-off level answer changes, no interface changes
 #. `157 <https://github.com/NCAR/MARBL/pull/157>`_ -- big answer changes (default parameter values changed); changes namelist as well so there is corresponding GCM tag to make
 
-First three should be merged and tagged by the end of May (versions 0.16.1, 0.16.2, and 0.16.3, respectively); last one will be merged later in the week
+First three should be merged and tagged by the end of May (as MARBL version 0.16.1); last one will be merged later in the week
 
 POP Software Updates
 --------------------
