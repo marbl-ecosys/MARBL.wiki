@@ -10,6 +10,7 @@ Once a developer has issued a pull request and the code has been reviewed, the g
 1. delete `branch` (locally)
 1. Make new tag (`marbl[X].[Y].[Z]`)
 1. Push `master` and `marbl[X].[Y].[Z]` back to github (NCAR/MARBL)
+1. Close any tickets addressed by new tag
 1. Update [Release Notes](../releases) for the new tag
 1. [temporary] Make new SVN tag in CESM dev repo (necessary until CESM users have access to NCAR/MARBL on github)
     1. Make sure you have checked out `master`
