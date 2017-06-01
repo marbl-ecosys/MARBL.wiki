@@ -5,7 +5,7 @@ June 6, 2017
 General discussion
 ------------------
 
-#. 
+#. Try using `github projects <https://github.com/NCAR/MARBL/projects/2>`_ for MARBL 1.0.0 milestone?
 
 MARBL Software Updates
 ----------------------
@@ -15,7 +15,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. MARBL 0.17.1 is on the trunk!
 
 ****
 
