@@ -6,6 +6,9 @@ General discussion
 ------------------
 
 #. Try using `github projects <https://github.com/NCAR/MARBL/projects/2>`_ for MARBL 1.0.0 milestone?
+#. `Three tickets without a milestone <https://github.com/NCAR/MARBL/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_: should we try to get any (or all) of these into MARBL 1.0.0?
+
+   * I think `22 <https://github.com/NCAR/MARBL/pull/22>`_ needs to be done before CESM 2.0 or not at all -- another major release with an inconsistent tavg variable name will make it harder to correct afterwards
 
 MARBL Software Updates
 ----------------------
