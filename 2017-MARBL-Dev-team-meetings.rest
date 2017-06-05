@@ -25,6 +25,7 @@ POP Software Updates
 --------------------
 
 #. MARBL 0.17.1 is on the trunk!
+#. Alper made a new trunk tag for Jim (cleaning up some XML info, no expected conflicts), so `marbl_dev` is a little behind
 
 ****
 
