@@ -24,7 +24,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. MARBL 0.17.1 is on the trunk!
+#. MARBL 0.17.1 is on the trunk (as part of `marbl_dev_n46`, which contains `marbl_dev_klindsay_n73` and `marbl_dev_levy_n91`)
 #. Alper made a new trunk tag for Jim (cleaning up some XML info, no expected conflicts), so `marbl_dev` is a little behind
 
 ****
