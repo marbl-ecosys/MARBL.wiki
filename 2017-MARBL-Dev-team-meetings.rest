@@ -18,6 +18,7 @@ MARBL Software Updates
    * This is already merged, tagged as `marbl0.17.1 <https://github.com/NCAR/MARBL/releases/tag/marbl0.17.1>`_
 #. `169 <https://github.com/NCAR/MARBL/pull/169>`_ -- easy way to use PGI compiler on local machines (``--mach local-pgi``); not urgent to accept, but useful for testing since `PGI 17.4 is free <http://www.pgroup.com/products/community.htm>`_ and fixed previous PGI bugs that prevented MARBL from building / running (though, as noted above, it's still not perfect)
 #. `170 <https://github.com/NCAR/MARBL/pull/170>`_ -- drop ``gcm_num_elements_interior_forcing`` from interface
+#. `171 <https://github.com/NCAR/MARBL/pull/171>`_ -- found some bad use whitespace when examining log files
 #. `172 <https://github.com/NCAR/MARBL/pull/172>`_ -- split `thermodynamic_coefficients_type` to separate species concentrations from actual coefficients.
 
 POP Software Updates
