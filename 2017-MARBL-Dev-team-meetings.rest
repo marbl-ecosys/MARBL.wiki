@@ -19,13 +19,13 @@ MARBL Software Updates
 #. `169 <https://github.com/NCAR/MARBL/pull/169>`_ -- easy way to use PGI compiler on local machines (``--mach local-pgi``); not urgent to accept, but useful for testing since `PGI 17.4 is free <http://www.pgroup.com/products/community.htm>`_ and fixed previous PGI bugs that prevented MARBL from building / running (though, as noted above, it's still not perfect)
 #. `170 <https://github.com/NCAR/MARBL/pull/170>`_ -- drop ``gcm_num_elements_interior_forcing`` from interface
 #. `171 <https://github.com/NCAR/MARBL/pull/171>`_ -- found some bad use whitespace when examining log files
-#. `172 <https://github.com/NCAR/MARBL/pull/172>`_ -- split `thermodynamic_coefficients_type` to separate species concentrations from actual coefficients.
+#. `172 <https://github.com/NCAR/MARBL/pull/172>`_ -- split ``thermodynamic_coefficients_type`` to separate species concentrations from actual coefficients.
 
 POP Software Updates
 --------------------
 
-#. MARBL 0.17.1 is on the trunk (as part of `marbl_dev_n46`, which contains `marbl_dev_klindsay_n73` and `marbl_dev_levy_n91`)
-#. Alper made a new trunk tag for Jim (cleaning up some XML info, no expected conflicts), so `marbl_dev` is a little behind
+#. MARBL 0.17.1 is on the trunk (as part of ``marbl_dev_n46``, which contains ``marbl_dev_klindsay_n73`` and ``marbl_dev_levy_n91``)
+#. Alper made a new trunk tag for Jim (cleaning up some XML info, no expected conflicts), so ``marbl_dev`` is a little behind
 
 ****
 
