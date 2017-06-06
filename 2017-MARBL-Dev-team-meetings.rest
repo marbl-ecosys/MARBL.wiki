@@ -6,6 +6,7 @@ General discussion
 ------------------
 
 #. Try using `github projects <https://github.com/NCAR/MARBL/projects/2>`_ for MARBL 1.0.0 milestone?
+
    * Also added project page for `Post-MARBL 1.0.0 milestone <https://github.com/NCAR/MARBL/projects/3>`_ to better visualize (maybe we want to change some tickets to MARBL 1.0.0?)
 #. `Three tickets without a milestone <https://github.com/NCAR/MARBL/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_: should we try to get any (or all) of these into MARBL 1.0.0?
 
