@@ -6,7 +6,7 @@ General discussion
 ------------------
 
 #. Gloss over topics that we didn't really get to last week
-#. Testing question: should we switch from ``T62_g16`` to ``T62_g17``? Or test a combination of the two resolutions?
+#. Testing question: should we switch from ``T62_g16`` to ``T62_g17``? Or test a combination of the two resolutions? See `#179 <https://github.com/NCAR/MARBL/issues/179>`_.
 #. Unsorted tickets in the `MARBL 1.0.0 project <https://github.com/NCAR/MARBL/projects/2>`_
 
 MARBL Software Updates
