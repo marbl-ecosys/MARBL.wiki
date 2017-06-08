@@ -1,3 +1,27 @@
+=============
+June 13, 2017
+=============
+
+General discussion
+------------------
+
+#. Gloss over topics that we didn't really get to last week
+#. Testing question: should we switch from ``T62_g16`` to ``T62_g17``? Or test a combination of the two resolutions?
+#. Unsorted tickets in the `MARBL 1.0.0 project <https://github.com/NCAR/MARBL/projects/2>`_
+
+MARBL Software Updates
+----------------------
+
+#. Lots of small updates (without interface changes) coming in marbl0.18.1
+#. Is now the right time to have MARBL produce list of diagnostics that POP converts into ``tavg_contents``?
+
+POP Software Updates
+--------------------
+
+#. New ``marbl_dev`` tag because I removed ``gcm_num_interior_forcing_elements`` from the interface (hardcoded to 1 until we update the code)
+
+****
+
 ============
 June 6, 2017
 ============
