@@ -14,7 +14,10 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. New tags
+
+   * `0.19.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.19.0>`_: namelist size runtime configurable, consistent diagnostic names for autotroph Si Uptake, ``molw_Fe`` used in ``marbl_mod.F90``
+   * `0.19.1 <https://github.com/NCAR/MARBL/releases/tag/marbl0.19.1>`_ & `0.19.2 <https://github.com/NCAR/MARBL/releases/tag/marbl0.19.2>`_: lots of code clean-up (no interface changes, no answer changes). Two highlights: better error message when CO2 solver does not converge; consistent use of ``CaCO3_form`` throughout the code
 
 POP Software Updates
 --------------------
