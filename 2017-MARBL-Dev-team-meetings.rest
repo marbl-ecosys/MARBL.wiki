@@ -5,7 +5,11 @@ July 11, 2017
 General discussion
 ------------------
 
-#. 
+#. New tracer module to add: abio gasses
+
+   * Already have issue to `refactor marbl_mod.F90 <https://github.com/NCAR/MARBL/issues/86>`_
+   * Talk about `overhaul of tracer module system <https://github.com/NCAR/MARBL/issues/154>`_ for MARBL 1.0 instead of MARBL 2.0?
+   * Possible design: ``marbl_tracer_type`` class to track what tracers are enabled rather than relying on the tracer indexing type
 
 MARBL Software Updates
 ----------------------
