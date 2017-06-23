@@ -27,7 +27,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Merged ``marbl_dev`` (`n52 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n52_cesm_pop_2_1_20170615/>`_) onto trunk, so `MARBL 0.19.2 <https://github.com/NCAR/MARBL/releases/tag/marbl0.19.2>`_ will be available in ``cesm2_0_alpha07a``.
 
 ****
 
