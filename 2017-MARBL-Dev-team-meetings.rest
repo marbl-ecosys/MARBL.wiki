@@ -9,6 +9,7 @@ General discussion
 
    * Already have issue to `refactor marbl_mod.F90 <https://github.com/NCAR/MARBL/issues/86>`_
    * Talk about `overhaul of tracer module system <https://github.com/NCAR/MARBL/issues/154>`_ for MARBL 1.0 instead of MARBL 2.0?
+   * Related issues: `tracer reset functionality <https://github.com/NCAR/MARBL/issues/85>`_ and `specifying which tracers are required for sflux / forcing <https://github.com/NCAR/MARBL/issues/173>`_
    * Possible design: ``marbl_tracer_type`` class to track what tracers are enabled rather than relying on the tracer indexing type
 
 MARBL Software Updates
