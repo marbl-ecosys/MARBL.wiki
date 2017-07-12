@@ -2,7 +2,10 @@
 #. `How to Submit Code Modifications <https://github.com/NCAR/MARBL/wiki/MARBL-code-guidelines>`_
 
    * `How Code Modifications Are Handled <https://github.com/NCAR/MARBL/wiki/How-the-Gatekeeper-accepts-the-pull-request>`_
+
 #. `Dev meeting agenda / rough notes <https://github.com/NCAR/MARBL/wiki/MARBL-Dev-meeting-agendas>`_
 
-   * `2017 meetings <https://github.com/NCAR/MARBL/wiki/2017-MARBL-Dev-team-meetings>`_
+   * `2017 meetings (agendas) <https://github.com/NCAR/MARBL/wiki/2017-MARBL-Dev-team-meetings>`_
+   * `2017 meeting  (notes) <https://github.com/NCAR/MARBL/wiki/2017-meeting-notes>`_
+
 #. `Processes Still Being Developed <https://github.com/NCAR/MARBL/wiki/Processes-to-finalize>`_
