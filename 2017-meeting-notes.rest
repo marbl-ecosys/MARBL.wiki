@@ -8,7 +8,7 @@ July 12, 2017
    #. After bringing runtime configurability to PFT counts in to MARBL (currently in progress), it will probably be a good time to work on MARBL setting up its own namelist
    #. Recommended path forward
 
-      #. Finish variable PFT
+      #. Finish runtime-configurable PFT
       #. MARBL building its own namelist
       #. More flexibility in ``marbl_domain_type``
       #. Better control over what diagnostics are returned to GCM
