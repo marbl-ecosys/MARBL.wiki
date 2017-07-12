@@ -5,7 +5,7 @@ July 12, 2017
 #. What's next in terms of MARBL development?
 
    #. It would be useful to have better control over diagnostic output before bringing abio tracers into MARBL
-   #. After bringing runtime configurability to PFT counts in to MARBL (currently in progress), it will probably be a good time to go back to MARBL setting up its own namelist
+   #. After bringing runtime configurability to PFT counts in to MARBL (currently in progress), it will probably be a good time to work on MARBL setting up its own namelist
    #. Recommended path forward
 
       #. Finish variable PFT
