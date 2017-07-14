@@ -1,4 +1,37 @@
 =============
+July 25, 2017
+=============
+
+General discussion
+------------------
+
+#. Retooling the initialization stage of MARBL... we need to separate init into distinct phases to allow us to define parameters and determine tracer count in a consistent manner, but instead of requiring GCMs to use ``put()`` calls between phases, could we pre-stage all the ``put`` calls and then process them between phases? We could use a logical flag to track which ``put`` calls had been applied, and then error out with ``variable not found`` if any statements had NOT been applied.
+#. The above point may render this moot, but how should we name the individual init phases? We are currently using a semantic naming convention (``config``, ``init``, ``complete_config_and_init``) but it's not entirely clear what each of those phases means. It would be nice to just use ``init_phase1``, ``init_phase2``, etc... but that doesn't give users a clear indication of what is happening in each phase. Two points of confusion with the current scheme:
+
+   * We tend to think of ``init`` as "setting parameters in the `parameterization` sense of the word" and config as "variables that may affect tracer count, and also other logical variables that aren't really part of a `parameterization`" but I am working on a "pre-config" phase that would determine PFT counts (and possibly be a good place for configuring sinking detritus types if we add that feature) and suddenly this semantic description doesn't seem useful
+   * I'd like to come up with a good rule of thumb for answering "I am adding a new step to initialization, where does it go?" Two possible answers are "initialize it as soon as everything else it depends on is locked" or "initialize it in the phase prior to when it is needed by other features." Ahead of this meeting, I will try to come up with a good graphic showing every process that occurs in initialization, which phase it occurs in, and any dependencies it has to give a better idea of how things currently look. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==========
+No Meeting
+==========
+
+* July 18 (canceled due to travel)
+
+****
+
+=============
 July 12, 2017
 =============
 
