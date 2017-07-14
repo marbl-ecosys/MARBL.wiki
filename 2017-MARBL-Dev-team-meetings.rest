@@ -14,7 +14,7 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. Working on `#189 <https://github.com/NCAR/MARBL/pull/189>`_, trying to rely less on build-time configuration options (which spawned the two discussion points above). This PR will let us remove ``marbl_sizes.F90`` altogether, which is a huge step forward.
 
 POP Software Updates
 --------------------
