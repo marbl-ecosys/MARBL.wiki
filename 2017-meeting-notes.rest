@@ -1,4 +1,24 @@
 =============
+July 25, 2017
+=============
+
+Most of the meeting was spent discussing initialization; the current plan is to have ``marbl_instance%user_settings`` replace both ``%configuration`` and ``%parameters``; the ``%put()`` call would store the keyword - value pairs in a linked list until after each round of ``%add_var()`` calls; at that point, variables that have been added would be updated (and the linked list entry would be deleted), while ``put()`` calls for variables that haven't been added yet would be kept (and tried again after the next round of ``%add_var()``). If the linked list is not empty at the end of ``init()`` then it indicates a ``put()`` call did not match any of the parameters and MARBL will abort with an error.
+
+We also talked about using a single monolithic ``init()`` instead of breaking the calls into different phases. One reason for doing this is that the different phases were introduced just so that GCMs had the opportunity to call ``put()`` in between phases, but that will no longer be necessary. Also, we will add some error checking to make sure different initialization routines are called in the right order (for example, we can not initialize ``tracer_restore_vars`` until we have constructed ``marbl_tracer_indices``): this will likely mimic POP's initialization error checking, where we register a string with the subroutine name at the beginning of each phase and check to see if routines that are depended on have been run by looking for that name in the registry.
+
+In the future, we can perhaps abandon the MARBL namelist altogether -- POP's ``build-namelist`` tool could write a separate file (``marbl_in``?) that contains a generic format like
+
+```
+var1_name   var1_type   var1_value
+var2_name   var2_type   var2_value
+...
+```
+
+Which would turn into the default format of MARBL's ``gen_parameters`` tool. The POP driver would then read this file and call ``marbl_instance%settings%put()`` and we could strip all namelist support out of MARBL.
+
+****
+
+=============
 July 12, 2017
 =============
 
