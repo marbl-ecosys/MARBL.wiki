@@ -1,3 +1,33 @@
+===============
+August 15, 2017
+===============
+
+General discussion
+------------------
+
+#. Catch up on CESM 2.0 timeline
+
+MARBL Software Updates
+----------------------
+
+#. Update on `#189 <https://github.com/NCAR/MARBL/pull/189>`_
+
+   * No more namelist!
+   * No more build-time configuration!
+   * Still need to clean up the code, but functionality is where we want it
+
+#. Merge Keith science changes before 189?
+
+   * Initialization is very different, will be easier for me to handle conflicts than Keith
+   * My changes are bit-for-bit, which will make testing more manageable
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ===========
 No Meetings
 ===========
