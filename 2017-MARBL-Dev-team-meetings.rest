@@ -6,6 +6,7 @@ General discussion
 ------------------
 
 #. Catch up on CESM 2.0 timeline
+#. POP initial condition question: gx1v6 and gx1v7 use ``ecosys_jan_IC_gx1v6_20150108.nc`` but ``ecosys_jan_IC_gx1v6_20161123.nc`` is in the repo and contains diatP, diazP, spP, and Lig (plus Fe is different). Should we switch, or is this an intermediate file with plans to introduce a new version before the 2.0 release?
 
 MARBL Software Updates
 ----------------------
