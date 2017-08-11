@@ -16,6 +16,7 @@ MARBL Software Updates
    * No more namelist!
    * No more build-time configuration!
    * Still need to clean up the code, but functionality is where we want it
+   * Show documentation updates `(still on branch) <https://github.com/marbl-ecosys/MARBL/pull/11>`_
 
 #. Merge Keith science changes before 189?
 
