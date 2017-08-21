@@ -1,7 +1,6 @@
 Notes from the MARBL development team meetings are organized by year. Updates should follow the following template:
 
-****
-
+```
 ====
 DATE
 ====
@@ -22,6 +21,7 @@ POP Software Updates
 #. 
 
 ****
+```
 
 Meetings prior to May 30, 2017 are not included in this wiki.
 
