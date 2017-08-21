@@ -1,3 +1,15 @@
+===============
+August 15, 2017
+===============
+
+Our plan for CESM 2.0 is to continue to develop at our natural pace and see where MARBL stands at the code freeze - we already have several more features in than we expected thanks to delays in the CESM finalization. Keith is working on a new initial condition file; ``ecosys_jan_IC_gx1v6_20161123.nc`` is an intermediate file useful for some testing but is not needed in place of ``ecosys_jan_IC_gx1v6_20150108.nc`` given that it will not be the final version of the file and updating from the old version will require new baselines for all our tests.
+
+Lots of progress was made towards `#189 <https://github.com/NCAR/MARBL/pull/189>`_. Most notable is that POP's build-namelist tool generates a separate ``marbl_in`` file that MARBL parses without Fortran's namelist functions. This is a great step towards having MARBL generate its own input file, which will be tackled after #189 is accepted.
+
+I have a fork of the repository holding the `MARBL documentation <https://marbl-ecosys.github.io/MARBL/html/>`_, and I will keep it up to date with my code changes so that the documentation can be updated once 189 is pulled to ``master``. 
+
+****
+
 =============
 July 25, 2017
 =============
