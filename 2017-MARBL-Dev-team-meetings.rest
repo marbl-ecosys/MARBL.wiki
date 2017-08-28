@@ -12,8 +12,8 @@ MARBL Software Updates
 
 #. Status update for `#189 <https://github.com/NCAR/MARBL/pull/189>`_
 
-   * Reworked initialization of PFTs -- default is still the same, but defaults when you change `autotroph_cnt`, `zooplankton_cnt`, and / or `grazer_prey_cnt` are coded differently (for one thing, no longer dependent on `sname`)
-   * Created `gen_inputfile` test; Fortran-based way to produce input  files
+   * Reworked initialization of PFTs -- default is still the same, but defaults when you change ``autotroph_cnt``, ``zooplankton_cnt``, and / or ``grazer_prey_cnt`` are coded differently (for one thing, no longer dependent on ``sname``)
+   * Created ``gen_inputfile`` test; Fortran-based way to produce input  files
 
 POP Software Updates
 --------------------
