@@ -1,4 +1,16 @@
 ===============
+August 29, 2017
+===============
+
+Most of the meeting was spent discussing the best way to initialize PFTs. We will introduce a new MARBL parameter named ``PFT_defaults``; a value of ``'user-specified'`` will force the user to set all PFT-related variables; the default value will be ``'CESM2'``, which will provide the 3 autotrophs, 1 zooplankton, and 3 grazing prey classes that are currently the default.
+
+We will also rename ``grazer_prey_cnt`` to ``max_grazer_prey_cnt`` as that is a more descriptive name -- if we have 2 zooplankton, one of which grazes on three different biomass aggregates and another that only grazes on two then we need ``max_grazer_prey_cnt = 3``; in the future, we may consider ``grazer_prey_cnt(zooplankton_cnt)``.
+
+We will have some CESM-specific comments in MARBL, but only temporarily -- not all of the MARBL parameters that can be changed via ``put_setting()`` calls are available in the POP ``build-namelist`` script, and we want to make it clear to CESM users which parameters need to be changed in the Fortran code as opposed to which default values are over-written by ``put_setting()`` calls from POP. After MARBL has its own tool to generate input files, the comments will change to alert users to variables that should be changed via input file.
+
+****
+
+===============
 August 15, 2017
 ===============
 
