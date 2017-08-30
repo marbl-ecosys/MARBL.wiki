@@ -1,3 +1,12 @@
+===========
+No Meetings
+===========
+
+* September 12 (canceled due to travel)
+* September 5 (canceled due to travel)
+
+****
+
 ===============
 August 29, 2017
 ===============
@@ -5,7 +14,7 @@ August 29, 2017
 General discussion
 ------------------
 
-#. No meeting next week (Sept 4)
+#.
 
 MARBL Software Updates
 ----------------------
