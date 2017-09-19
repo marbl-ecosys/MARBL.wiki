@@ -1,3 +1,34 @@
+=============
+Sept 19, 2017
+=============
+
+General discussion
+------------------
+
+#. Visit from UCI folks led to `generic MARBL interface <https://github.com/marbl-ecosys/generic-MARBL-interface>`_ project
+
+   * Fortran interface module that links to full MARBL library, can be used from Matlab or Python
+   * Still need to figure out best way to distribute / test it
+
+MARBL Software Updates
+----------------------
+
+#. `MARBL 0.20.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.20.0>`_: made MARBL more runtime-configurable, closed ~5 issue tickets
+
+   * no more namelist, MARBL uses "input files" that it parses line by line instead
+   * single init phase
+   * PFT counts are all set via input file instead of namelist
+   * ``PFT_defaults = 'CESM2'`` gives default PFTs, ``PFT_defaults = 'user-specified'`` requires user to set all PFT-related parameters via input file
+   * merged ``autotroph_config_type`` and ``autotroph_parms_type`` back into ``autotroph_type`` (similar for ``zooplankton_type`` and ``grazing_type``)
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n57 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n57_cesm_pop_2_1_20170703/>`_: updates required to move from MARBL 0.19.2 to 0.20.0
+#. `marbl_dev_n58 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n58_cesm_pop_2_1_20170703/>`_: added more ``autotroph_type`` objects to ``namelist_definitions_pop.xml`` to allow CESM users to use ``PFT_defaults = 'user-specified'``
+
+****
+
 ===========
 No Meetings
 ===========
