@@ -10,6 +10,8 @@ General discussion
    * Fortran interface module that links to full MARBL library, can be used from Matlab or Python
    * Still need to figure out best way to distribute / test it
 
+#. Build namelist
+
 MARBL Software Updates
 ----------------------
 
