@@ -1,3 +1,22 @@
+==================
+September 19, 2017
+==================
+
+I showed a brief demo of the generic MARBL interface, and we talked about the best way to distribute it. For now we will leave it in its own repository, but after the folks at UCI have a chance to expand on it, we will look at bringing it into NCAR/MARBL. We would need to rethink the top-level directory structure, possibly adding a ``drivers`` directory and moving ``driver_src/`` and ``driver_exe/`` out of the ``tests`` directory.
+
+A significant amount of time was spent discussing how to get MARBL's inputfile generation out of POP's build namelist. As a first pass, POP's buildcpp script will build MARBL's stand-alone driver; this can be run for two tasks:
+
+1. ``buildcpp``: Determine tracer count (I'll add a new test that just outputs ``ECOSYS_BASE_NT``, ``CISO_NT``, and ``MARBL_NT``)
+2. ``buildnml``: Write out the MARBL input file (using ``gen_inputfile`` and passing ``user_nl_marbl`` to overwrite defaults).
+
+We would need to be aware of MARBL files in ``SourceMods/src.pop`` when we build the driver, and it would need to be rebuilt in ``buildnml`` if files are modified after ``buildcpp`` is run.
+
+We also found a bug in how I hard-coded ``marbl_in`` as the MARBL namelist file name; this needs to be compatible with multi-instance runs, so ``marbl_nml_filename`` should be in ``&ecosys_driver_nml`` rather than a Fortran parameter.
+
+Mariana would like to sit down with Jim E and some of the MARBL team to discuss this approach in more detail.
+
+****
+
 ===============
 August 29, 2017
 ===============
