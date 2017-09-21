@@ -1,3 +1,38 @@
+==================
+September 22, 2017
+==================
+
+This is a special meeting to discuss the possibility of MARBL providing a tool to generate its own namelist in CESM rather than having it handled by POP's ``build-namelist`` script. The same tool would also provide ``ECOSYS_BASE_NT`` and ``CISO_NT`` to ``buildcpp`` rather than relying on the user to update ``OCN_TRACER_MODULES_OPT``.
+
+One possibility would be to use MARBL's stand-alone driver for this task. That would require building the Fortran tool before any other building is done in CESM; one possible workflow would be:
+
+#. Will introduce a new python script in $POPROOT/cime_config/ that
+
+   #. creates a place to build the MARBL driver (``$CASEROOT/Tools/marbl_drv/`` or ``$EXEROOT/ocn/marbl_drv``?) if it doesn’t exist
+   #. copies ``$POPROOT/source/marbl/{*.F90,makedep.py}`` and marbl driver F90 files to new directory
+   #. replaces anything in new directory with version from ``SourceMods/src.pop/`` (if applicable)
+   #. Builds executable (will require yet another Makefile, should probably live in POP repo)
+
+#. ``buildcpp`` would run the ``get_tracer_cnt`` test
+
+   #. requires ``tracer_cnt.nml`` in ``$POPROOT/marbl_tools``
+   #. uses ``user_nl_marbl`` as input file
+
+#. ``buildnml`` would run the ``gen_inputfile`` test
+
+   #. requires ``gen_inputfile.nml`` in ``$POPROOT/marbl_tools``
+   #. uses ``user_nl_marbl`` as ``inputfile``
+
+Issues I've stumbled upon in first ten minutes of playing with the above proposal:
+
+#. CIME only copies ``user_nl_pop`` from ``$POPROOT/cime_config/``; need new CIME tag to copy ``user_nl_marbl`` as well
+#. POP needs ``$MARBL/tests/driver_src/`` as an external
+
+   * Solution: ``$POPROOT/marbl_tools/Makefile`` is in POP repo and ``$POPROOT/marbl_tools/driver`` comes from externals
+
+
+****
+
 =============
 Sept 19, 2017
 =============
