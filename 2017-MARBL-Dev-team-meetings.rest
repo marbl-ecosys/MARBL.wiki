@@ -23,13 +23,15 @@ One possibility would be to use MARBL's stand-alone driver for this task. That w
    #. requires ``gen_inputfile.nml`` in ``$POPROOT/marbl_tools``
    #. uses ``user_nl_marbl`` as ``inputfile``
 
-Issues I've stumbled upon in first ten minutes of playing with the above proposal:
+[Minor] issues I've stumbled upon in first ten minutes of playing with the above proposal:
 
-#. CIME only copies ``user_nl_pop`` from ``$POPROOT/cime_config/``; need new CIME tag to copy ``user_nl_marbl`` as well
+#. CIME only copies ``user_nl_pop`` from ``$POPROOT/cime_config/``
+
+   * Solution: will need new CIME tag to copy ``user_nl_marbl`` as well
+
 #. POP needs ``$MARBL/tests/driver_src/`` as an external
 
    * Solution: ``$POPROOT/marbl_tools/Makefile`` is in POP repo and ``$POPROOT/marbl_tools/driver`` comes from externals
-
 
 ****
 
