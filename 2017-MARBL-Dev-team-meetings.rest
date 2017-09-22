@@ -4,7 +4,7 @@ September 22, 2017
 
 This is a special meeting to discuss the possibility of MARBL providing a tool to generate its own namelist in CESM rather than having it handled by POP's ``build-namelist`` script. The same tool would also provide ``ECOSYS_BASE_NT`` and ``CISO_NT`` to ``buildcpp`` rather than relying on the user to update ``OCN_TRACER_MODULES_OPT``.
 
-One possibility would be to use MARBL's stand-alone driver for this task. That would require building the Fortran tool before any other building is done in CESM; one possible workflow would be:
+One possibility would be to use MARBL's stand-alone driver for this task. That would require building the Fortran tool before any other building is done in CESM [*]_; one possible workflow would be:
 
 #. Will introduce a new python script in $POPROOT/cime_config/ that
 
@@ -34,6 +34,10 @@ One possibility would be to use MARBL's stand-alone driver for this task. That w
    * Solution: ``$POPROOT/marbl_tools/Makefile`` is in POP repo and ``$POPROOT/marbl_tools/driver`` comes from externals
 
 I'm starting to play with this on hobart, and can maybe show some examples.
+
+.. [*] Buildtimes:
+
+   15s locally with ``gnu`` ; 25s locally with ``pgi`` ; 40s on hobart with ``nag`` ; 60s on cheyenne with ``intel``  
 
 ****
 
