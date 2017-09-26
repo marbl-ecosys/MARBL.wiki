@@ -8,6 +8,21 @@ Instead we will look at auto-generating Fortran code that contains the default v
 
 This still leaves us needing a tool to generate the tracer count, but for now we will focus on the namelist. One possibility for the tracer count would be to use the auto-generation tool for tracer initialization as well, so we'll keep that in mind as we move forward.
 
+In more detail-oriented discussion, we talked about how to generate ``marbl_in``; one possibility is to have ``build-namelist`` do it, but rather than rely on ``namelist_definitions.xml`` we could prepend something to MARBL variables in ``user_nl_pop``. For example:
+
+```
+! POP variables are entered in the usual way
+ltavg_ignore_extra_streams = .true.
+n_tavg_streams = 1
+tavg_freq_opt = 'nday'
+tavg_file_freq_opt = 'nday'
+lecosys_tavg_all = .true.
+
+! MARBL variables have a "MARBL: " prefix
+MARBL: autotroph_cnt = 4
+MARBL: ciso_on = .true.
+```
+
 ****
 
 ==================
