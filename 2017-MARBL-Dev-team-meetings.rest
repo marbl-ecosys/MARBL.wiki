@@ -1,3 +1,26 @@
+===============
+October 3, 2017
+===============
+
+General discussion
+------------------
+
+#. Follow-up from discussion on how to use YAML to generate input file
+    #. Support for arrays (sort of)
+    #. Support for multiple defaults (resolution dependent, for example)
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ===========
 No Meeting
 ===========
