@@ -18,7 +18,10 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Best approach for some refactoring Keith is doing
+
+   * abio and ciso can both read d14c forcing from file (or set to constant); we want to ensure consistency between the two modules with both are active
+   * abio and ecosys have same issue, but with atmospheric CO2. And do we want to force consistency or is it okay if, for example, ecosys gets value from coupler but abio reads from a file?
 
 ****
 
