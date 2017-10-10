@@ -1,3 +1,13 @@
+===============
+October 3, 2017
+===============
+
+More discussion on how to get resolution-dependent defaults into the YAML. Going to make `default_value` a dictionary if there are multiple possible defaults, and then pass a list (or dictionary?) of keys. Luckily variables either seem to depend on resolution OR the value of a previous variable, rather than a combination of the two because the logic to figure out the default when there are multiple keys to match is far tougher.
+
+Keith will update POP to require the `abio` and `ciso` modules to use the same `d14c` forcing when both modules are being run, but will NOT impose a similar restriction on atmospheric CO2 when `abio` and `ecosys` are both used.
+
+****
+
 ==================
 September 22, 2017
 ==================
