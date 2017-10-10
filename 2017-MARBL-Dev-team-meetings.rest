@@ -1,3 +1,33 @@
+================
+October 10, 2017
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Getting closer to YAML / python combo for generating namelist
+
+   * Have included derived types for ``autotrophs`` and ``zooplankton``, but not ``grazing`` (yet)
+   * Updated how arrays are initialized (using YAML's array notation rather than parsing a string with commas)
+
+#. Problems that still need solving
+
+   * ``grazing`` is a 2D array, and currently the python script is only set up to handle 1D arrays
+   * ``autotrophs_type`` and ``zooplankton_type`` both contain members that should NOT be set by user (for example, user sets ``autotrophs%alphaPI_per_day`` and then the Fortran code converts it to ``cgs`` units and stores it in ``autotrophs%alphaPI``)
+   * ``grazing_type`` contains two components that are allocatable arrays 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ===============
 October 3, 2017
 ===============
