@@ -1,3 +1,26 @@
+================
+October 10, 2017
+================
+
+Keith pointed out that the YAML file contains a mix of python logicals (keys that look like "``ciso_on = True``") and YAML logicals (``default_value : true``, ``append_to_config_keywords : true``, etc)... what we want is mostly Fortran logicals (``ciso_on = .true.``, ``default_value : .true.``), to be used when referring to a value that eventually ends up in Fortran code with some YAML thrown in (``append_to_config_keywords : true``) for the rest. When we start to support input files in the python, we also will need to support a range of acceptable Fortran: e.g. ``.true.``, ``True``, and ``T``.
+
+As seen in the ``append_to_config_keywords : true`` example, I need to be more consistent with the leading ``_``; rule of thumb is "if does not correspond to something in the MARBL Fortran, it is YAML specific and therefore needs to start with ``_``.
+
+To support different tracer counts, I will add a ``get_tracer_count`` routine to the class that will parse
+
+```
+      _array_size : *NT
+      _array_size_increment :
+         variable_PtoC = .false. : -3
+         ciso_on = .true. : 14
+```
+
+Also, when it comes time to add this tool to POP, we will remove ``POPROOT/source/marbl`` (which is just ``MARBLROOT/src``) and add the full ``MARBLROOT`` to POP's SVN externals. So ``POPROOT/marbl`` will contain the full MARBL checkout; also POP will add ``MARBLROOT`` to ``env_build.xml`` and then the ``buildcpp``, ``buildnml``, and ``buildexe`` scripts can check ``SourceMods`` before falling back to ``MARBLROOT`` when looking for MARBL code and utilities.
+
+Matt pointed out that following the input file generation, the next big task for MARBL will be to provide the GCM with a list of diagnostics being provided. POP, for example, should use MARBL output to decide what goes into ``tavg_contents``.
+
+****
+
 ===============
 October 3, 2017
 ===============
