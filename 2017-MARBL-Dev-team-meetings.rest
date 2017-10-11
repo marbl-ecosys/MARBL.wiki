@@ -18,7 +18,6 @@ MARBL Software Updates
 #. Problems that still need solving
 
    * Need to know tracer count because that is dimension of ``tracer_restore_vars(:)``
-   * ``grazing`` is a 2D array, and currently the python script is only set up to handle 1D arrays
    * ``autotrophs_type`` and ``zooplankton_type`` both contain members that should NOT be set by user (for example, user sets ``autotrophs%alphaPI_per_day`` and then the Fortran code converts it to ``cgs`` units and stores it in ``autotrophs%alphaPI``)
    * ``grazing_type`` contains two components that are allocatable arrays 
 
