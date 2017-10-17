@@ -20,6 +20,18 @@ POP Software Updates
 --------------------
 
 #. New marbl_dev tag: `marbl_dev_n59 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n59_cesm_pop_2_1_20171008>`_. This brought in the latest POP trunk tag (from Oct 8), compatible with ``cesm2_0_beta07``; C compsets are bit-for-bit with tests from ``marbl_dev_n58`` and ``cesm2_0_alpha07b`` but updates to CICE mean that G compsets change answers.
+#. When should I make a new trunk tag? I'm thinking once we are happy with the input file generation tool. Two changes since last merge with the trunk (oldest at top):
+   ```
+Tag Summary: Merge latest marbl_dev_levy (n119) into marbl_dev
+
+             This brings MARBL up to 0.20.0 (this version of MARBL improves
+             the initialization process in MARBL)
+
+Tag Summary: Merge latest marbl_dev_levy (n121) into marbl_dev
+
+             This adds more MARBL variables to marbl_in (only via user_nl_pop,
+             there are no new default values for them)
+   ```
 
 ****
 
