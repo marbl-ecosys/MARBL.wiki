@@ -1,4 +1,29 @@
 ================
+October 17, 2017
+================
+
+General discussion
+------------------
+
+#.
+
+MARBL Software Updates
+----------------------
+
+#. Still working on generating the input file
+
+   * I think the python tool can now read an input file of its own
+   * Some support for elements of a derived type depending on other elements (e.g. size of ``grazing%auto_ind(:)`` is ``grazing%auto_ind_cnt``) but I need to generalize it in a better manner
+   * Working on design document -- this was a little backwards, as I wrote the design document after coming up with an initial design, but I hope it helps clean up the python code now that I have a better sense of what the YAML needs to contain
+
+POP Software Updates
+--------------------
+
+#. New marbl_dev tag: brought in the latest POP trunk tag (from Oct 8), compatible with cesm2_0_beta07
+
+****
+
+================
 October 10, 2017
 ================
 
