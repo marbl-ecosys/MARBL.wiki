@@ -19,7 +19,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. New marbl_dev tag: brought in the latest POP trunk tag (from Oct 8), compatible with cesm2_0_beta07
+#. New marbl_dev tag: `marbl_dev_n59 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n59_cesm_pop_2_1_20171008>`_. This brought in the latest POP trunk tag (from Oct 8), compatible with ``cesm2_0_beta07``; C compsets are bit-for-bit with tests from ``marbl_dev_n58`` and ``cesm2_0_alpha07b`` but updates to CICE mean that G compsets change answers.
 
 ****
 
