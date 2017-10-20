@@ -1,4 +1,25 @@
 ================
+October 24, 2017
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. YAML vs XML
+
+POP Software Updates
+--------------------
+
+#. New marbl_dev tag: `marbl_dev_n60 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n60_cesm_pop_2_1_20171008>`_. Moved ``iron_frac_in_dust`` and ``iron_frac_in_bc`` from MARBL to POP.
+
+****
+
+================
 October 17, 2017
 ================
 
