@@ -1,4 +1,12 @@
 ================
+October 17, 2017
+================
+
+Not much beyond what is listed in `the agenda <https://github.com/NCAR/MARBL/wiki/2017-MARBL-Dev-team-meetings#october-17-2017>`_, but we agreed that I should pause work on the input file name generation tool for a day to move ``iron_frac_in_dust`` and ``iron_frac_in_bc`` from MARBL to POP (was originally on Keith's list ahead of splitting the dust flux into fine and coarse components).
+
+****
+
+================
 October 10, 2017
 ================
 
