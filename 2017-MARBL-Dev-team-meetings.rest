@@ -16,6 +16,10 @@ POP Software Updates
 --------------------
 
 #. New marbl_dev tag: `marbl_dev_n60 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n60_cesm_pop_2_1_20171008>`_. Moved ``iron_frac_in_dust`` and ``iron_frac_in_bc`` from MARBL to POP.
+#. Jessica uncovered a bug and something that we probably need to improve
+
+   * Issue `202 <https://github.com/NCAR/MARBL/issues/202>`_: unexpected behavior if ``marbl_in`` has more than 512 lines
+   * Should we add some namelist capability to setting tracer fallback values? She wants to easily test several different options for different PFT classes, and currently needs to rebuild just to make sure she is initializing tracers correctly
 
 ****
 
