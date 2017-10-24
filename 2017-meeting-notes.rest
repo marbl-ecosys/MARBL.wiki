@@ -42,8 +42,6 @@ SCHMIDT_CO2 : medium
 
 Possibly with more keys in the ``_per_tracer`` subdictionary.
 
-****
-
 The python script to parse this dictionary should also allow a text file override (similar to the parameter input file), maybe just
 
 ```
@@ -51,6 +49,8 @@ DIAGNAME requested_freq
 ```
 
 Like with the parameters, ``input_templates/marbl.diagnostics_input`` could be empty but copied to SourceMods and edited. Tracer-specific changes would be harder to implement in this manner.
+
+****
 
 ================
 October 17, 2017
