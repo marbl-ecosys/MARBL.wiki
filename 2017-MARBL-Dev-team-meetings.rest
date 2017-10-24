@@ -13,7 +13,7 @@ MARBL Software Updates
 #. YAML vs XML
 #. Grazing as part of ``zooplankton_type``?
 
-   *. I haven't looked at the code in detail, but I don't really like the ``(max_grazing_prey_cnt, zooplankton_cnt)`` indices. (Jessica is currently trying to run with 4 zooplankton classes, 1 of which grazes on 5 PFTs but the others graze on 2, 3, or 4)
+   * I haven't looked at the code in detail, but I don't really like the ``(max_grazing_prey_cnt, zooplankton_cnt)`` indices. (Jessica is currently trying to run with 4 zooplankton classes, 1 of which grazes on 5 PFTs but the others graze on 2, 3, or 4)
 
 POP Software Updates
 --------------------
