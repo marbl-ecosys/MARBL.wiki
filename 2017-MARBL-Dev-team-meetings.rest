@@ -11,6 +11,10 @@ MARBL Software Updates
 ----------------------
 
 #. YAML vs XML
+
+   * PyYAML v3.11 is available on hobart with ``module load lang/python/2.7.11``
+   * PyYAML v3.12 is available on cheyenne with ``module load python/2.7.13``
+   * Also testing with PyYAML v3.12 on my laptop (appears to be latest version available)
 #. Grazing as part of ``zooplankton_type``?
 
    * I haven't looked at the code in detail, but I don't really like the ``(max_grazing_prey_cnt, zooplankton_cnt)`` indices. (Jessica is currently trying to run with 4 zooplankton classes, 1 of which grazes on 5 PFTs but the others graze on 2, 3, or 4)
