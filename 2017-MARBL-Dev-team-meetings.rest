@@ -1,4 +1,28 @@
 ================
+October 31, 2017
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Moving tool to generate input file into MARBL repository (lots of development in a one-off repo)
+
+POP Software Updates
+--------------------
+
+#. Instead of just bringing in MARBL's ``src/`` directory as ``POPDIR/source/marbl``, POP gets full MARBL repo as ``POPDIR/externals/marbl``
+#. Updates to scripts in ``cime_config/`` to use input file generation tool
+
+   * User specifies MARBL parameter changes in ``SourceMods/src.pop/marbl.parameters_input``
+
+****
+
+================
 October 24, 2017
 ================
 
