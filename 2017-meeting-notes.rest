@@ -1,4 +1,37 @@
 ================
+October 31, 2017
+================
+
+Demoed the new POP ``buildnml`` script, which calls a MARBL python script to create ``marbl_in`` instead of relying on ``build-namelist``; lots of suggestions for cleaning up the MARBL scripts:
+
+#. Instead of input file, refer to ``marbl_in`` as a MARBL settings file
+
+   * ``MARBL_input_file.py`` -> ``MARBL_generate_settings_file.py``
+   * ``MARBL_parameter_values.py`` -> ``MARBL_settings_file_class.py``
+   * ``lib_dir`` -> ``MARBL_settings_class_dir``
+
+#. Instead of ``marbl/tools/generate_input_file``, have all python in ``marbl/MARBL_tools`` and use ``__init__.py`` to allow code like
+   ```
+import MARBL_tools
+MARBL_tools.gen_settings_file()
+   ```
+
+#. Move ``default_values.yaml`` -> ``marbl/src/default_settings_values.yaml``
+#. ``marbl.parameters_input`` -> ``user_settings_marbl``
+
+Also, some design decisions to keep thinking about / ask CSEG about:
+
+#. Can we have users put ``user_settings_marbl`` in ``$CASEROOT``?
+#. Where should MARBL ``SourceMods`` go? Currently in ``SourceMods/src.pop``, but maybe ``SourceMods/src.pop/marbl`` or ``SourceMods/src.marbl``?
+#. Need to make sure that ``sys.path.insert(0,SourceModsDir)`` does what we want -- namely, that if an updated version of ``MARBL_settings_file_class.py`` is in SourceMods, that gets imported rather than the one in from ``MARBL_tools``
+
+And a bug we noticed looking through the code: MARBL probably does not work with multi-instance; we need to make ``marbl_nml_filename`` a namelist parameter in ``ecosys_driver.F90`` and make sure it looks for ``marbl_in_####`` if ``ninst > 1``.
+
+Keith asked about generating the settings file via a class method instead of having a separate script, but I don't like that idea because I think we want separate scripts to act on the class (especially once we are ready to auto-generate the Fortran code).
+
+****
+
+================
 October 24, 2017
 ================
 
