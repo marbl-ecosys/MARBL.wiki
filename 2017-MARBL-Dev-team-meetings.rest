@@ -1,4 +1,41 @@
 ================
+November 7, 2017
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. YAML vs XML
+
+   * ``PyYAML`` is not loaded by default in hobart system version of python, so before users can launch CESM scripts they need to run
+
+   ```
+module load lang/python/2.7.11
+   ```
+   (CIME can not load this module because it is running inside a python environment already)
+
+
+POP Software Updates
+--------------------
+
+#. ``marbl_dev_levy`` update:
+
+   * Using ``MARBL_tools.generate_settings_file()`` instead of POP's ``build-namelist`` utility to create ``marbl_in`` (Users edit ``$CASEROOT/user_settings_marbl``)
+   * Cleaned up a lot of MARBL-specific options from ``buildcpp``
+
+     #. ``OCN_TRACER_MODULES_OPT`` no longer contains ``CISO_NT``, ``ECOSYS_BASE_NT``, or ``VARIABLE_PTOC``
+     #. Users still add ``ciso`` to ``OCN_TRACER_MODULES``, but only until MARBL can generate ``tavg_contents`` (or I add ``ciso`` to tracer module list in ``build-namelist`` if ``ciso_on = .true.`` in ``marbl_in``)
+
+#. Up next: ``MARBL_NT`` set by MARBL (and removed from ``OCN_TRACER_MODULES_OPT``)
+
+****
+
+================
 October 31, 2017
 ================
 
