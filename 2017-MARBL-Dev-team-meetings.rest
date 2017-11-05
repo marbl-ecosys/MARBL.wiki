@@ -19,6 +19,8 @@ module load lang/python/2.7.11
    ```
    (CIME can not load this module because it is running inside a python environment already)
 
+   * cheyenne compute nodes ignore the user's environment from the log-in node, so even if users load ``python/2.7.13`` and can generate ``marbl_in`` from the head node, submitted jobs fail
+
 
 POP Software Updates
 --------------------
