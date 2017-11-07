@@ -19,8 +19,10 @@ module load lang/python/2.7.11
    ```
    (CIME can not load this module because it is running inside a python environment already)
 
-   * cheyenne compute nodes ignore the user's environment from the log-in node, so even if users load ``python/2.7.13`` and can generate ``marbl_in`` from the head node, submitted jobs fail
+   * cheyenne compute nodes ignore the user's environment from the log-in node, so even if users load ``python/2.7.13`` and can generate ``marbl_in`` from the head node, submitted jobs fail (unless ``env_mach_specific.xml`` is updated)
+   SOLUTION: provide YAML -> JSON converter until CIME supports PyYAML (not CESM2, but sometime in CESM3 dev)
 
+#. Cheyenne testing uncovered an issue in how we initialize ``*_bury_coeff``: if ``ladjust_bury_coeff = .true.`` AND the run is restarting, we get bury coefficient from saved state, otherwise we use value from settings file. However, YAML doesn't know if we are a restart run...
 
 POP Software Updates
 --------------------
