@@ -31,9 +31,11 @@ module load lang/python/2.7.11
 
    * **Issue:** ``init_bury_coeff_opt`` is a MARBL setting, but its default needs to depend on both another MARBL setting (``ladjust_bury_coeff``) and the CESM state (use ``'nml'`` for startup runs but ``'restfile'`` for continuation runs (including hybrids / branches, basically any time the saved state field is available in restart file)
 
-   * **Potential solution:** take ``init_bury_coeff_opt`` out of MARBL; if the running mean is available in the POP restart then overwrite the ``parm_init_*_bury_coeff`` initial value otherwise leave it unchanged. I think this will mimic the behavior we see once MARBL computes the running mean, because the GCM will provide the initial running mean via saved state if it exists in a restart file.
+   * **Potential solutions:**
 
-   * **Downside:** if for some reason running mean isn't in the restart file when user expects it to be, instead of an error MARBL will blindly use the settings file value.
+     #. Take ``init_bury_coeff_opt`` out of MARBL; if the running mean is available in the POP restart then overwrite the ``parm_init_*_bury_coeff`` initial value otherwise leave it unchanged. I think this will mimic the behavior we see once MARBL computes the running mean, because the GCM will provide the initial running mean via saved state if it exists in a restart file. [**Downside:** if for some reason running mean isn't in the restart file when user expects it to be, instead of an error MARBL will blindly use the settings file value.]
+
+     #. (Temporary) Introduce ``lmarbl_rmeans_in_restfile`` in POP's ``&ecosys_driver_nml`` namelist; variable is ``.false.`` by default but set to ``.true.`` if ``RUN_TYPE != 'startup'`` and ``ladjust_bury_coeff = .true.`` (``build-namelist`` already queries ``marbl_in`` for this value!); in the driver, if variable is true call ``put_settings`` to change ``init_bury_coeff_opt`` to ``'restfile'``. [**Downside:** seems awfully kludgy, we'll probably want to replace it once running means are part of MARBL and these variables are either in saved state (or not).]
 
 POP Software Updates
 --------------------
