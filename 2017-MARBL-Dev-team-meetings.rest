@@ -1,3 +1,35 @@
+=================
+November 14, 2017
+=================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. ``user_nl_marbl`` (not ``user_settings_marbl``) can go in ``$CASEROOT``
+
+POP Software Updates
+--------------------
+
+#. I need to set up baselines on yellowstone since it seems like cheyenne may be down for a while, but then I'll make a new ``marbl_dev`` tag with Keith's changes:
+   ```
+             This merge brings in
+             1) support for phys_cycle
+             2) refactoring of D14C atm forcing in abio and ciso
+             3) introduction and usage of forcing_timeseries_mod
+             4) new CMIP6 D14C and d13C atm forcing datasets
+   ```
+#. Cecile uncovered a bug in reading single-precision restart history files containing data MARBL writes column-by-column; Keith has a fix that I'll get on the trunk (along with adding a test to ``aux_pop`` to prevent future regressions)
+#. I need to talk to Mariana or Jim about reading ``config_cache.xml`` in ``buildnml``: want to compare ``MARBL_NT`` to what POP was build with and that seems like the best way (this will avoid issues between run-time configurability of MARBL tracer count and POP's requirement that it is known at build-time: e.g. you can not build POP and then change the value of ``ciso_on``)
+#. I still need to remove the requirement that ``ciso`` is listed in ``OCN_TRACER_MODULES`` when setting ``ciso_on = .true.``; hold up is matter of priority, not difficulty
+
+
+****
+
 ================
 November 7, 2017
 ================
