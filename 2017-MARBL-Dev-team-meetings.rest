@@ -19,10 +19,10 @@ POP Software Updates
 
 #. `marbl_dev_n61 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n61_cesm_pop_2_1_20171008/>`_ brings in Keith's developments through ``marbl_dev_klindsay_n94`` (phys cycle, refactoring forcing field initialization, CMIP forcings for CISO, etc)
 #. `marbl_dev_n62 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n62_cesm_pop_2_1_20171008/>`_ uses marbl0.21.2 (see above)
-#. ``marbl_dev_n63`` will bring in Keith's developments through ``marbl_dev_klindsay_n97`` (split dust flux into fine and coarse; check for NaNs instead of blindly accepting MARBL output)
-#. ``marbl_dev_n64`` will bring in latest POP trunk (Alper added namelist option for initial condition perturbation and then I added Keith's fix for reading r4 restart history files in DEBUG mode)
-#. we will make a new trunk tag out of ``marbl_dev_n64``
-#. ``marbl_dev_n65`` will have my updates to let MARBL generate its own input file (i.e. ``buildcpp`` and ``buildnml`` will call MARBL code to determine MARBL build-time settings / generate ``marbl_in`` instead of relying on ``build-namelist``)
+#. `marbl_dev_n63 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n63_cesm_pop_2_1_20171008/>`_ brings in Keith's developments through ``marbl_dev_klindsay_n97`` (split dust flux into fine and coarse; check for NaNs instead of blindly accepting MARBL output)
+#. `marbl_dev_n64 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n64_cesm_pop_2_1_20171116/>`_ and `marbl_dev_n65 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n64_cesm_pop_2_1_20171117/>`_ bring in latest POP trunk (Alper added namelist option for initial condition perturbation and then I added Keith's fix for reading r4 restart history files in DEBUG mode; plus two additional tags fixing bugs Keith and I introduced, which is pretty impressive given how small `cesm_pop_2_1_20171115 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20171115/>`_ was)
+#. we will make a new trunk tag out of ``marbl_dev_n65``
+#. ``marbl_dev_n66`` will have my updates to let MARBL generate its own input file (i.e. ``buildcpp`` and ``buildnml`` will call MARBL code to determine MARBL build-time settings / generate ``marbl_in`` instead of relying on ``build-namelist``)
 
 ****
 
