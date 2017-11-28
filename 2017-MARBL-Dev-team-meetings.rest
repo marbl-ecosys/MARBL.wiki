@@ -13,6 +13,7 @@ MARBL Software Updates
 #. Jessica has a tool to generate size-structured PFT classes
 #. `marbl0.21.2 <https://github.com/NCAR/MARBL/releases/tag/marbl0.21.2>`_ fixes PAR threshold issue in surface layer
 #. ``marbl0.22.0`` will provide python package for generating settings input file, computing tracer count, etc
+#. Keith found a new bug, `#207 <https://github.com/NCAR/MARBL/issues/207>`_: wrong denominator in bury coefficient computation
 
 POP Software Updates
 --------------------
