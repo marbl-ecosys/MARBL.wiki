@@ -1,3 +1,24 @@
+================
+December 7, 2017
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. `marbl0.22.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.22.0>`_ provides Python / JSON script for generating input settings file
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n67 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n67_cesm_pop_2_1_20171117b>`_: ``build-namelist`` is no longer responsible for ``marbl_in``!
+
+****
+
 =================
 November 28, 2017
 =================
