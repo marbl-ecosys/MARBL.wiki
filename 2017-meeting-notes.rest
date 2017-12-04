@@ -2,7 +2,7 @@
 November 28, 2017
 =================
 
-Resolved several POP issues via a mix of trunk tags, ``marbl_dev`` tags, and branch merges. I should have a new POP tag using MARBL scripts to generate ``marbl_in`` by the end of the week.
+Resolved several POP issues via a mix of trunk tags, ``marbl_dev`` tags, and branch merges. I should have a new POP tag using MARBL scripts to generate ``marbl_in`` by the end of the week. My next task will be to use MARBL scripts to generate ``tavg_contents`` file.
 
 ****
 
