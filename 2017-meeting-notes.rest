@@ -1,3 +1,19 @@
+=================
+November 28, 2017
+=================
+
+Resolved several POP issues via a mix of trunk tags, ``marbl_dev`` tags, and branch merges. I should have a new POP tag using MARBL scripts to generate ``marbl_in`` by the end of the week.
+
+****
+
+=================
+November 14, 2017
+=================
+
+Issues with cheyenne slowed us down a bit, but lots of POP issues need to be addressed. I'm getting closer to stripping MARBL configuration out of the CESM XML environment files, current hang-up is in reading POP's ``config_cache.xml`` file in ``buildnml`` to make sure we haven't changed ``MARBL_NT``.
+
+****
+
 ================
 November 7, 2017
 ================
