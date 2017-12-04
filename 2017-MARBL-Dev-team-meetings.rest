@@ -11,11 +11,14 @@ MARBL Software Updates
 ----------------------
 
 #. `marbl0.22.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.22.0>`_ provides Python / JSON script for generating input settings file
+#. First bug found in ``marbl0.22.0``: ``user_nl_marbl`` is case-sensitive when ``user_nl_pop`` wasn't (found because Jessica was setting ``lvariable_ptoc = .false.`` and the Python code expected ``lvariable_PtoC = .false.`` instead); fix available in `#209 <https://github.com/NCAR/MARBL/pull/209>`_
+#. Jessica also pointed out another `issue <https://github.com/NCAR/MARBL/issues/210>`_: current computation of tracer count (used by POP as ``MARBL_NT``) assumes ``PFT_defaults = 'CESM2'`` and doesn't play nice with ``PFT_defaults = 'user-specified'``. This will be addressed after the CESM 2 code freeze, but prior to MARBL 1.0 release.
 
 POP Software Updates
 --------------------
 
 #. `marbl_dev_n67 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n67_cesm_pop_2_1_20171117b>`_: ``build-namelist`` is no longer responsible for ``marbl_in``!
+#. ``marbl_dev_n68``: Keith has an update to how we initialize radiocarbon for the 1850 control run. This tag will end up as next POP trunk (I don't want to merge ``marbl_dev_n67`` onto trunk when I'm the only one who has run with it), likely in ``cesm2_0_beta10``.
 
 ****
 
