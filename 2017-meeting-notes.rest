@@ -1,3 +1,13 @@
+================
+December 5, 2017
+================
+
+Lots of talk about what issues to tackle (and when)... I'll keep the `MARBL 1.0.0 project <https://github.com/NCAR/MARBL/projects/2>`_ up to date - there are a few tickets in the CESM2 category that we don't want to let slip through the cracks. After updating the diagnostics, I'll tackle some of the "unsorted" tickets that strike me as "quick fixes" and then update ``marbl_domain_type``.
+
+We `will` meet next week, but that will be the last meeting of 2017 (CGD's holiday party is the 19th and then the 26th is the day after Christmas).
+
+****
+
 =================
 November 28, 2017
 =================
