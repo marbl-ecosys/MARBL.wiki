@@ -13,6 +13,7 @@ MARBL Software Updates
 #. `marbl0.22.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.22.0>`_ provides Python / JSON script for generating input settings file
 #. First `bug <https://github.com/NCAR/MARBL/issues/208>`_ found in ``marbl0.22.0``: ``user_nl_marbl`` is case-sensitive when ``user_nl_pop`` wasn't (found because Jessica was setting ``lvariable_ptoc = .false.`` and the Python code expected ``lvariable_PtoC = .false.`` instead); fix available in `#209 <https://github.com/NCAR/MARBL/pull/209>`_
 #. Jessica also pointed out another `issue <https://github.com/NCAR/MARBL/issues/210>`_: current computation of tracer count (used by POP as ``MARBL_NT``) assumes ``PFT_defaults = 'CESM2'`` and doesn't play nice with ``PFT_defaults = 'user-specified'``. This will be addressed after the CESM 2 code freeze, but prior to MARBL 1.0 release.
+#. Time for another release like `0.19.1 <https://github.com/NCAR/MARBL/releases/tag/marbl0.19.1>`_? (Backlog of small fixes to make?)
 
 POP Software Updates
 --------------------
