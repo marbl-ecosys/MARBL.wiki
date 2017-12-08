@@ -1,3 +1,27 @@
+=================
+December 12, 2017
+=================
+
+General discussion
+------------------
+
+#. (POP listed before MARBL because MARBL updates relate to this new POP workflow)
+
+POP Software Updates
+--------------------
+
+#.  Proposed workflow for getting diagnostics from MARBL
+
+    #. ``build_nml`` calls uses new ``MARBL_diagnostics_class`` (owned by MARBL) to create default diagnostic recommendations in MARBL-designed format; file will be ``Buildconf/popconf/marbl_diagnostics`` [NOTE: if ``SourceMods/src.pop/marbl_diagnostics`` exists, ``build_nml`` will copy it to ``popconf/`` instead of running MARBL tools)
+    #. ``ocn.ecosys.tavg.csh`` will be responsible for translating ``marbl_diagnostics`` into ``tavg_contents`` form and writing it to ``ecosys_tavg_contents`` (I will try to do this in C shell but may end up writing a new python file ``parse_MARBL_diagnostics.py`` to be called from ``ocn.ecosys.tavg.csh``...)
+
+MARBL Software Updates
+----------------------
+
+#. For now, we will treat the script to generate the MARBL recommended diagnostics differently than the settings. Namely, MARBL can read ``user_nl_marbl`` and override values in ``marbl_in`` accordingly... but there won't be an option to override the diagnostic defaults. To do that, the user needs to rely on the GCM.
+
+****
+
 ================
 December 5, 2017
 ================
