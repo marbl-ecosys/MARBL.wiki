@@ -20,6 +20,42 @@ MARBL Software Updates
 
 #. For now, we will treat the script to generate the MARBL recommended diagnostics differently than the settings. Namely, MARBL can read ``user_nl_marbl`` and override values in ``marbl_in`` accordingly... but there won't be an option to override the diagnostic defaults. To do that, the user needs to rely on the GCM.
 
+#. Current format of diagnostics output file (that a POP user would edit in ``SourceMods``); note that variables are currently listed alphabetically:
+
+   ```
+# This file contains list of all diagnostics MARBL can compute for a given configuration,
+# as well a recommended frequency for outputting each diagnostic. The format of this file is:
+#
+# DIAGNOSTIC_NAME : frequency
+#
+# And fields that should be output at multiple different frequencies will be comma-separated:
+#
+# DIAGNOSTIC_NAME : frequency1, frequency2, ..., frequencyN
+#
+ATM_CO2 : medium
+CO2STAR : medium
+DCO2STAR : medium
+DpCO2 : medium, high
+DUST_FLUX : never
+ECOSYS_ATM_PRESS : medium
+ECOSYS_IFRAC : medium, high
+ECOSYS_XKW : medium, high
+FG_ALT_CO2 : medium
+FG_CO2 : medium, high
+IRON_FLUX : medium
+NHx_SURFACE_EMIS : medium
+NHy_FLUX : medium
+NOx_FLUX : medium
+O2SAT : medium
+pCO2SURF : medium
+PH : medium
+PV_CO2 : never
+PV_O2 : never
+SCHMIDT_CO2 : medium
+SCHMIDT_O2 : medium
+STF_O2 : medium, high
+   ```
+
 ****
 
 ================
