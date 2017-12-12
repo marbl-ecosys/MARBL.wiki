@@ -10,10 +10,16 @@ General discussion
 POP Software Updates
 --------------------
 
-#.  Proposed workflow for getting diagnostics from MARBL
+#. Proposed workflow for getting diagnostics from MARBL
 
     #. ``build_nml`` calls uses new ``MARBL_diagnostics_class`` (owned by MARBL) to create default diagnostic recommendations in MARBL-designed format; file will be ``Buildconf/popconf/marbl_diagnostics`` [NOTE: if ``SourceMods/src.pop/marbl_diagnostics`` exists, ``build_nml`` will copy it to ``popconf/`` instead of running MARBL tools)
     #. ``ocn.ecosys.tavg.csh`` will be responsible for translating ``marbl_diagnostics`` into ``tavg_contents`` form and writing it to ``ecosys_tavg_contents`` (I will try to do this in C shell but may end up writing a new python file ``parse_MARBL_diagnostics.py`` to be called from ``ocn.ecosys.tavg.csh``...)
+
+#. Issue with MARBL-generated ``marbl_in`` file during multi-instance cases (POP is looking for ``marbl_in`` but file is being renamed ``marbl_in_####``)
+
+   * I think this is the result of an incomplete bug-fix -- POP was previously using ``marbl_in`` on all tasks, which would lead to unexpected behavior if you tried to set up a multi-instance run with differing MARBL configurations. However, it seems like I missed one place where I needed to append the instance string to ``marbl_in`` (probably in ``build-namelist``)
+   * Taking a one-day break from diagnostics to fix this so Chris F can make the ``cesm2_0_beta08`` tag
+   * In addition to fixing this bug, I'll also add a multi-instance test to ``aux_pop_MARBL`` to make sure this doesn't creep back in later
 
 MARBL Software Updates
 ----------------------
