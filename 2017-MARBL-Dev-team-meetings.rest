@@ -12,8 +12,8 @@ POP Software Updates
 
 #. Proposed workflow for getting diagnostics from MARBL
 
-    #. ``build_nml`` calls uses new ``MARBL_diagnostics_class`` (owned by MARBL) to create default diagnostic recommendations in MARBL-designed format; file will be ``Buildconf/popconf/marbl_diagnostics`` [NOTE: if ``SourceMods/src.pop/marbl_diagnostics`` exists, ``build_nml`` will copy it to ``popconf/`` instead of running MARBL tools)
-    #. ``ocn.ecosys.tavg.csh`` will be responsible for translating ``marbl_diagnostics`` into ``tavg_contents`` form and writing it to ``ecosys_tavg_contents`` (I will try to do this in C shell but may end up writing a new python file ``parse_MARBL_diagnostics.py`` to be called from ``ocn.ecosys.tavg.csh``...)
+   #. ``buildnml`` calls uses new ``MARBL_diagnostics_class`` (owned by MARBL) to create default diagnostic recommendations in MARBL-designed format; file will be ``Buildconf/popconf/marbl_diagnostics`` [NOTE: if ``SourceMods/src.pop/marbl_diagnostics`` exists, ``build_nml`` will copy it to ``popconf/`` instead of running MARBL tools)
+   #. ``ocn.ecosys.tavg.csh`` will be responsible for translating ``marbl_diagnostics`` into ``tavg_contents`` form and writing it to ``ecosys_tavg_contents`` (I will try to do this in C shell but may end up writing a new python file ``parse_MARBL_diagnostics.py`` to be called from ``ocn.ecosys.tavg.csh``...)
 
 #. Issue with MARBL-generated ``marbl_in`` file during multi-instance cases (POP is looking for ``marbl_in`` but file is being renamed ``marbl_in_####``)
 
