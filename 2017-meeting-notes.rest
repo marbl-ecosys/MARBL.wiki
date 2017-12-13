@@ -1,3 +1,41 @@
+=================
+December 12, 2017
+=================
+
+Most of the meeting was spent talking about how to improve how MARBL communicates with the GCM regarding what diagnostics will be provided / what to do with them. The MARBL tool ``MARBL_generate_diagnostics_file.py`` should not just recommend frequency, but also what operator the GCM should apply over the time period (average, minimum, maximum, instantaneous). This will change the format of the diagnostic file to
+
+```
+# DIAGNOSTIC_NAME : frequency1_operator1, frequency2_operator2, ..., frequencyN_operatorN
+```
+
+We also discussed ways to implement this change in POP, with two goals:
+
+#. No need for tavg id variables like
+   ```
+  integer (int_kind) :: tavg_ECOSYS_IFRAC_2 ! ice fraction duplicate
+  integer (int_kind) :: tavg_ECOSYS_XKW_2   ! xkw duplicate
+  integer (int_kind) :: tavg_DpCO2_2        ! delta pco2 duplicate
+  integer (int_kind) :: tavg_DIC_GAS_FLUX_2 ! dic flux duplicate
+   ```
+   Instead, add a ``num_occurrences`` dimension to ``tavg_ids_interior_forcing(:)`` and ``tavg_ids_surface_forcing(:)``, which already have a ``num_diags`` dimension
+#. In addition to the ``tavg_contents`` file, ``MARBL_diags_to_tavg.py`` script should create another text file containing a list of all variables being accumulated and what operator to use in the accumulation. Format would be something like
+   ```
+# DIAGNOSTIC_NAME : operator1, operator2, ..., operatorN
+   ```
+   and for each diagnostic, POP would track number of occurrences (somewhere between 0 and ``max_num_occurrences = size(tavg_ids_surface_forcing, dim=2)``). So both the define and accumulate loops would be
+   ```
+do i=1,size(diags, dim=1)
+  do j=1,tavg_num_occurrence_surface_forcing(i)
+    [define or accumulate tavg_ids_surface_forcing(i,j)]
+  end do
+end do
+   ```
+   and similar for ``interior_forcing``; not that the ``define_tavg_forcing()``` call would start using the ``tavg_method`` argument rather than defaulting to ``tavg_method_avg``
+
+I also raised the question about what to do with the ``ALT_CO2`` diagnostics -- having ``MARBL_diags_to_tavg.py`` ignore any diagnostic containing ``ALT_CO2`` in its short name unless ``LMARBL_TAVG_ALT_CO2 = True`` is fine. Lastly, I will move ``MARBL_wrappers/`` out of ``cime_config/``; ``MARBL_diags_to_tavg.py`` and ``MARBL_wrappers/`` (the former isn't a wrapper and therefore doesn't belong in the latter) will be in ``$POPROOT/MARBL_scripts/``.
+
+****
+
 ================
 December 5, 2017
 ================
