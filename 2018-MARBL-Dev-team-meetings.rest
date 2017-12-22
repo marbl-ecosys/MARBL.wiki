@@ -15,4 +15,4 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Jim Edwards will be making minor changes to how ``buildnml`` ensures ``MARBL_NT`` matches the value used when POP was built [CIME is changing the generic XML interface that I used to get this value]
