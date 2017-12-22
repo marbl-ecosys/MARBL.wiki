@@ -5,7 +5,10 @@ January 2, 2018
 General discussion
 ------------------
 
-#. 
+#. New CESM tool to manage externals: rather than ``svn:externals``, a new git repo `(ESCOMP/cesm <https://github.com/ESCOMP/cesm>`_) uses a home grown tool `NCAR/manage_externals <https://github.com/NCAR/manage_externals>`_) to pull in components with git or subversion
+
+   * CSEG has asked us to use this tool for POP checkouts as well, because the svn hooks on github occasionally cause problems with checkouts (not with CVMix that we know of, but CLM devs have had trouble getting externals from time to time)
+   * This is obviously a change in our development workflow, but has the potential to make it easier to track changes in our testing sandboxes [for example, I can manage my various CESM setups in `my fork of ESCOMP/cesm <https://github.com/mnlevy1981/cesm>`_ -- it's like my own personal set of CESM ``exp_tags``]
 
 MARBL Software Updates
 ----------------------
