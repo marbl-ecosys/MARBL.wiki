@@ -1,4 +1,27 @@
 ===============
+January 9, 2018
+===============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Keith found `a bug <https://github.com/NCAR/MARBL/issues/213>`_ in how we apply tracer restoring; I have put together a fix, but `one question remains <https://github.com/NCAR/MARBL/pull/214#issuecomment-356352696>`_ about when to apply restoring
+
+   * Should we get this onto the trunk in ``cesm2_0_beta08`` or can it wait until ``cesm2_0_beta10``? (Should this be added to Cecile's run before or after getting onto the trunk?)
+
+POP Software Updates
+--------------------
+
+#. Following on last week's discussion, `the latest POP trunk tag <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180103/>`_ pulls in the full CVMix repository rather than just ``src/shared/``
+
+****
+
+===============
 January 2, 2018
 ===============
 
