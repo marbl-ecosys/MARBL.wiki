@@ -1,0 +1,5 @@
+===============
+January 2, 2018
+===============
+
+Not much MARBL-specific conversation, just walked through `NCAR/manage_externals <https://github.com/NCAR/manage_externals>`_ and how it will be used in CESM tags following ``cesm2_0_beta08`` (and also in POP starting in whatever trunk tag goes into ``cesm2_0_beta09``)
