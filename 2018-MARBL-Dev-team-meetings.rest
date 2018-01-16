@@ -11,6 +11,7 @@ MARBL Software Updates
 ----------------------
 
 #. Fixed restoring bug in `marbl0.23.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.23.0>`_
+#. Some issue tickets aren't linked to `a milestone <https://github.com/NCAR/MARBL/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_ yet, can we sort into "CESM2", "MARBL 1.0.0 after CESM2", or "after MARBL 1.0.0"?
 #. I think MARBL's python scripts should return full list of tracers to GCM set-up scripts rather than just ``NT``
 
    * downside: adds to list of things duplicated between config scripts and Fortran [eventually use to autogenerate Fortran]
