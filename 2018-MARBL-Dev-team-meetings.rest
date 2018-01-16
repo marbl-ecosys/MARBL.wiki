@@ -10,12 +10,16 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. Fixed restoring bug in `marbl0.23.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.23.0>`_
+#. I think MARBL's python scripts should return full list of tracers to GCM set-up scripts rather than just ``NT``
+
+   * downside: adds to list of things duplicated between config scripts and Fortran [eventually use to autogenerate Fortran]
+   * immediate upside: better inclusion of tracer-specific diagnostics (both in MARBL and in the GCM)
 
 POP Software Updates
 --------------------
 
-#. 
+#. `marbl_dev_n70 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n70_cesm_pop_2_1_20171213>`_ uses latest MARBL and also restores ``ALK_ALT_CO2``
 
 ****
 
