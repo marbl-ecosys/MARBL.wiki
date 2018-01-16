@@ -16,6 +16,11 @@ MARBL Software Updates
    * downside: adds to list of things duplicated between config scripts and Fortran [eventually use to autogenerate Fortran]
    * immediate upside: better inclusion of tracer-specific diagnostics (both in MARBL and in the GCM)
 
+#. More PGI issues: on a whim, I installed the latest free version (17.10) and it has a weird memory issue that prevents MARBL from running. I have no plans to try to develop a work-around, but think two things should be done:
+
+   * Inform CSEG that only 17.4 and 17.5 have been verified to work with MARBL
+   * Email the guy at PGI who got the previous issues fixed -- I can point him to a branch that highlights problem
+
 POP Software Updates
 --------------------
 
