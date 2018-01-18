@@ -13,7 +13,7 @@ MARBL Software Updates
 #. Lots of new releases:
 
    * `marbl0.24.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.0>`_ uses in situ temperature rather than potential temperature (fixes `#217 <https://github.com/NCAR/MARBL/issues/217>`_)
-   * marbl0.24.1 will fix #222 (avoid dividing by zero in some ciso computations)
+   * `marbl0.24.1 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.1>`_ catches a few more potential division-by-0 issues in ``marbl_ciso_mod.F90`` (fixes `#222 <https://github.com/NCAR/MARBL/issues/222>`_)
    * marbl0.24.2 will fix #207 (fix bug in computing POP bury coeff)
    * marbl0.24.3 will fix #216 (change kinetic fraction during gas transfer)
 
