@@ -1,3 +1,15 @@
+================
+January 16, 2018
+================
+
+PGI continues to introduce compiler bugs that prevent MARBL from running (which is actually an improvement from the days where PGI compiler bugs prevented MARBL from building). Need to figure out if dropping PGI support is okay with CESM / E3SM, or if some nominal testing needs to continue as PGI updates its compiler.
+
+Walking through the updates to ``default_settings.yaml`` (to include tracer short-names instead of just total count) raised some internal inconsistencies -- ``marbl_interface_private_types.F90`` refers to tracers in all lower-case (``po4`` and ``caco3``) while ``marbl_init_mod.F90`` actually sets up the tracer metadata using proper atomic case (``PO4`` and ``CaCO3``). The YAML file will use the ``marbl_init_mod.F90`` case, and hopefully we can auto-generate both ``marbl_interface_private_types.F90`` and ``marbl_init_mod.F90`` based on the YAML so that they will be consistent as well.
+
+We prioritized current open tickets to determine what we want in the CESM2.0 sub-milestone of the MARBL 1.0.0 milestone.
+
+****
+
 ===============
 January 9, 2018
 ===============
