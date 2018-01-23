@@ -5,7 +5,20 @@ January 23, 2018
 General discussion
 ------------------
 
-#. 
+#. PGI update from CSEG -- CSEG will nominally support specific versions of PGI (e.g. 17.4 & 17.5), and components can advise users on whether other versions work as well.
+
+  Mike: Marbl wouldn't build with pgi 16. It worked with 17.4. He just tried 17.10 (the latest free version), and it built but died with a memory error.
+
+  Jim: E3SM will need pgi for gpu stuff.
+
+  Mariana: Gut feeling is that it would be good to support pgi... but don't want to spend a lot of time on this. A compromise could be that we say that certain configurations are supported with pgi.
+
+  Jim: What does it mean to say that we support pgi, given that only select versions work?
+
+  cheyenne now has pgi. cime has been ported to it. We'll add some cesm tests with cheyenne_pgi
+  Rather than saying something like, "We support pgi": We can say that we regularly test with pgi 17.4 and 17.5 (for example).
+
+  Tony: are most pgi problems related to Fortran 2003? Mike: some of each, it seems. 
 
 MARBL Software Updates
 ----------------------
@@ -17,13 +30,17 @@ MARBL Software Updates
    * `marbl0.24.2 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.2>`_ fixes a bug in computing POP bury coeff (fixes `#207 <https://github.com/NCAR/MARBL/issues/207>`_)
    * `marbl0.24.3 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.3>`_ changes kinetic fraction during gas transfer to value specified for CMIP6 (fixes `#216 <https://github.com/NCAR/MARBL/issues/216>`_)
 
+#. More discussion on moving moving diagnostics into YAML / python framework
+
+   * Each tracer has associated ``[tracer]_RESTORE_TEND`` diagnostic. By default, we want GCMs to output with ``medium`` frequency this diagnostic for all tracers listed in the ``tracer_restore_vars(:)`` setting in ``marbl_in``. I'm having trouble figuring out how to split this logic between YAML and python. (In talking to Keith before this meeting, it's pretty clear that I should start by walking through the python code and giving a better overview on how MARBL provides the GCM with these recommended diagnostic settings... which will almost certainly uncover some python code that needs to be cleaned up.)
+
 POP Software Updates
 --------------------
 
 #. Not as many tags:
 
    * `marbl_dev_n71 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n71_cesm_pop_2_1_20171213>`_: adds ``'lat_bands'`` option to initializing ``d14C`` and also uses in situ temp rather than potential temp
-   * marbl_dev_n72 will use marbl0.24.3 instead of 0.24.0
+   * `marbl_dev_n72 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n72_cesm_pop_2_1_20171213>`_: uses marbl0.24.3 instead of 0.24.0
 
 ****
 
