@@ -1,4 +1,12 @@
 ================
+January 23, 2018
+================
+
+The majority of time in this meeting was spent digging into the weeds of the YAML / python setup for defining diagnostics. Lots of good suggestions, such as better implementation of templating (things like ``((autotroph_sname))`` for autotroph short name) and not introducing an additional level of dictionaries just to handle per-autotroph and per-tracer diagnostics.
+
+****
+
+================
 January 16, 2018
 ================
 
