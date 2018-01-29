@@ -14,9 +14,9 @@ MARBL Software Updates
 
    * `#225 <https://github.com/NCAR/MARBL/pull/225>`_: bug fix for conservation issues Jessica found in her runs [I'd like to test these and get them onto master soon]
    * `#227 <https://github.com/NCAR/MARBL/pull/227>`_: Diagnostics in YAML for easier scripting / inclusion in GCM scripts [POP side isn't ready yet]
-   * [from December] `#209 <https://github.com/NCAR/MARBL/pull/209>`_: I think we want to support both python 2[.7] and 3[.x], but the majority of development was done in 2.7-specific ways. In December I created a branch, tried to run a handful of `MARBL_tools/` scripts with Python3, and then fixed issues as they came up. After merging #227 (see above), I should update this branch and make sure all the scripts still run as-expected. Note that I haven't touched the testing scripts at all, but they should probably be updated as well. This is a fairly low priority, in my opinion.
+   * [from December] `#209 <https://github.com/NCAR/MARBL/pull/209>`_: I think we want to support both python 2[.7] and 3[.x], but the majority of development was done in 2.7-specific ways. In December I created a branch, tried to run a handful of ``MARBL_tools/`` scripts with Python3, and then fixed issues as they came up. After merging #227 (see above), I should update this branch and make sure all the scripts still run as-expected. Note that I haven't touched the testing scripts at all, but they should probably be updated as well. This is a fairly low priority, in my opinion.
 
-#. Update on POP interaction with diagnostics: what if POP had an equivalent of `marbl_diagnostics`? (No more than) three step process for users to change ecosystem diags:
+#. Update on POP interaction with diagnostics: what if POP had an equivalent of ``marbl_diagnostics``? (No more than) three step process for users to change ecosystem diags:
 
    * ``ocn.ecosys.tavg.csh`` would still contain changes to ``tavg_nml`` (e.g. if you want daily output instead of monthly)
    * Copy ``Buildconf/popconf/marbl_diagnostics`` to ``SourceMods/src.pop/`` and edit to change what MARBL diagnostics appear in history files
@@ -26,7 +26,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Still to do on ``marbl_dev_levy``: clean up python scripts that interact with MARBL scripts
 
 ****
 
