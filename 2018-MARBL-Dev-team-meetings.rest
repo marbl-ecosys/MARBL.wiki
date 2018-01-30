@@ -22,6 +22,7 @@ MARBL Software Updates
    * Copy ``Buildconf/popconf/marbl_diagnostics`` to ``SourceMods/src.pop/`` and edit to change what MARBL diagnostics appear in history files
    * Copy ``Buildconf/popconf/pop_ecosys_diagnostics`` to ``SourceMods/src.pop/`` and edit to change what POP-driven ecosystem diagnostics appear in history files (e.g. ``J_{tracer}`` or ``{tracer}_RIV_FLUX``)
    * **Benefit:** ``marbl_diagnostics`` and ``pop_ecosys_diagnostics`` would be in the same format
+   * Do the files even need to be separated? Could we combine POP and MARBL diags into a single file that a user could edit?
 
 POP Software Updates
 --------------------
