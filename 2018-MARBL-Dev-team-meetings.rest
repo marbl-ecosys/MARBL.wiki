@@ -10,12 +10,14 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#.
+#. 
 
 POP Software Updates
 --------------------
 
-#. 
+#. `cesm2_0_beta08 <https://svn-ccsm-models.cgd.ucar.edu/cesm2/beta/tags/cesm2_0_beta08/>`_ was made over the weekend, so testing for ``alpha09a`` (using `manage_externals <https://github.com/ncar/manage_externals>`_) should begin soon.
+
+   * Once ``beta09`` is made, I'll bring the latest POP trunk onto ``marbl_dev`` and we can start moving our sandboxes to the new ``manage_externals``-based `CESM tags <https://github.com/ESCOMP/cesm>`_.
 
 ****
 
