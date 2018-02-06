@@ -5,6 +5,7 @@ February 6, 2018
 General discussion
 ------------------
 
+#. Hartmut Frenzel (U. of Washington) visit to discuss ROMS / MARBL interface: looks like week of Feb 26 - Mar 2
 #. Have started review process before merging updated diagnostics code to ``master`` and ``marbl_dev``, would like to walk through python scripts and make sure comments / documentation are clear and the code is easy to understand. 
 
 MARBL Software Updates
