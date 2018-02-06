@@ -1,4 +1,12 @@
 ================
+January 30, 2018
+================
+
+Testing the diagnostics with Jessica's size-structured set-up highlighted a bug with how logical settings are handled - e.g. length of tracer_restore_vars depends on whether ciso_on = ".true." but some users would set ciso_on = "T" instead. (Solution is to convert all acceptable Fortran logical values to either ".true." or ".false." so the comparison is always valid.) We also discussed combining POP and MARBL diagnostics into a single file (``ecosys_diagnostics``).
+
+****
+
+================
 January 23, 2018
 ================
 
