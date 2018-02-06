@@ -10,7 +10,7 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. PR `#225 <https://github.com/NCAR/MARBL/pull/225>`_: bug in conservation of budget terms that Jessica found; I haven't run test suite with it in place yet, but I will once development on the diagnostics branch is complete (I'd like this to come to ``master`` before the diagnostics, but I don't want to interrupt my work to set up the correct sandbox for testing)
 
 POP Software Updates
 --------------------
