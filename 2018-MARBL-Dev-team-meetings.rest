@@ -1,4 +1,25 @@
 ================
+February 6, 2018
+================
+
+General discussion
+------------------
+
+#. Have started review process before merging updated diagnostics code to ``master`` and ``marbl_dev``, would like to walk through python scripts and make sure comments / documentation are clear and the code is easy to understand. 
+
+MARBL Software Updates
+----------------------
+
+#.
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+================
 January 30, 2018
 ================
 
