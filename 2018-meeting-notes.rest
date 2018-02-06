@@ -1,4 +1,12 @@
 ================
+February 6, 2018
+================
+
+More talk on `#1 <https://github.com/NCAR/MARBL/issues/1>`_ (aborting if mass balance fails). This would have saved Jessica a lot of time when she stumbled upon bug `#224 <https://github.com/NCAR/MARBL/issues/1>`_; current plan would be to introduce an ``assert_near_zero()`` function. Keith would like to hard-code in the tolerance, which will require looking at current POP output to determine how big each of the mass balance terms can be. This is preferable to determining tolerance on the fly, because the latter might mask some changes we would like to see. (Also, we can't necessarily use the 100m integral as a basis for determining the tolerance because if the column is <100 m deep then the mass balance = the 100 m integral).
+
+****
+
+================
 January 30, 2018
 ================
 
