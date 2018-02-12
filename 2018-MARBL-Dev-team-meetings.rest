@@ -1,6 +1,6 @@
-====
-DATE
-====
+=================
+February 20, 2018
+=================
 
 General discussion
 ------------------
@@ -10,12 +10,13 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. `marbl0.24.4 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.4>`_: fix `#224 <https://github.com/NCAR/MARBL/issues/224>`_ (bug Jessica found in mass balance terms)
 
 POP Software Updates
 --------------------
 
 #. `marbl_dev_n73 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n73_cesm_pop_2_1_20180205>`_: merge POP trunk from Feb 5 [meant for use in sandbox using `cesm2_0_beta09 <https://github.com/ESCOMP/cesm>`_ or later)
+#. `marbl_dev_n74 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n74_cesm_pop_2_1_20180205>`_: use marbl0.24.4 (bugfix for mass balance terms)
 
 ****
 
