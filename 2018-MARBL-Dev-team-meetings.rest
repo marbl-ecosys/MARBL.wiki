@@ -11,6 +11,7 @@ MARBL Software Updates
 ----------------------
 
 #. `marbl0.24.4 <https://github.com/NCAR/MARBL/releases/tag/marbl0.24.4>`_: fix `#224 <https://github.com/NCAR/MARBL/issues/224>`_ (bug Jessica found in mass balance terms)
+#. `marbl0.25.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.25.0>`_: MARBL provides scripts to tell GCM what diagnostics are available prior to running the model
 
 POP Software Updates
 --------------------
