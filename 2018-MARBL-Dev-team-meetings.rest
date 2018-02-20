@@ -20,7 +20,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. `marbl_dev_n73 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n73_cesm_pop_2_1_20180205>`_: merge POP trunk from Feb 5 [meant for use in sandbox using `cesm2_0_beta09 <https://github.com/ESCOMP/cesm>`_ or later)
+#. `marbl_dev_n73 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n73_cesm_pop_2_1_20180205>`_: merge POP trunk from Feb 5 [meant for use in sandbox using `cesm2_0_beta09 <https://github.com/ESCOMP/cesm>`_ or later]
 #. `marbl_dev_n74 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n74_cesm_pop_2_1_20180205>`_: use marbl0.24.4 (bugfix for mass balance terms)
 #. `marbl_dev_n75 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n75_cesm_pop_2_1_20180205>`_: MARBL provides ``buildnml``, ``build-namelist``, and ``ocn.ecosys.tavg.csh`` with diagnostic information to be converted to ``tavg_contents``
 #. One more tag coming to address `#202 <https://github.com/NCAR/MARBL/issues/202>`_: remove ``marbl_in_line_cnt`` parameter and broadcast ``marbl_in`` line by line
