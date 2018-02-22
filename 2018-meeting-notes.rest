@@ -1,3 +1,15 @@
+=================
+February 20, 2018
+=================
+
+Now that the low-hanging fruit has been dealt with, we talked about how to move on to the next big issue -- improving the functionality of ``marbl_domain_type``. We decided that it made the most sense to do the following:
+
+#. Create a stand-alone test for ``set_surface_forcing`` and ``set_interior_forcing``
+#. Use this new test to make sure we only loop from 1 to ``kmt`` (lots of loops currently run to ``km``, which isn't necessary)
+#. Once all loops are the right size, we can work on the interface to allow GCMs where ``k = 1`` is the bottom of the column rather than the surface.
+
+****
+
 ================
 February 6, 2018
 ================
