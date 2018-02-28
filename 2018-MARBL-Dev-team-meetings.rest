@@ -12,7 +12,14 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. Prioritizing `Jessica's new issue <https://github.com/NCAR/MARBL/issues/231>`_: there are a few hard-coded parameters that she would like to set via the input file.
+#. Prioritizing Jessica's new issues:
+
+   * `#231 <https://github.com/NCAR/MARBL/issues/231>`_: there are a few hard-coded parameters that she would like to set via the input file.
+   * `#236 <https://github.com/NCAR/MARBL/issues/236>`_: zooplankton-specific diagnostics.
+#. Proposed implementation of new stand-alone test for ``set_surface_forcing()`` and ``set_interior_forcing()``:
+
+   * Generate netCDF files that contain single column of forcing data, tracer init data (and column domain data); keep in new repository in `marbl-ecosys <https://github.com/marbl-ecosys/>`_ github organization. (Tags used to ensure right version of file is pulled if we add tracers.)
+   * Stand-alone namelist will have ``num_inst`` (integer) and ``forcing_data_files`` (array of strings)
 
 POP Software Updates
 --------------------
