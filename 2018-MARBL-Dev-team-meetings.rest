@@ -20,6 +20,7 @@ MARBL Software Updates
 
    * Generate netCDF files that contain single column of forcing data, tracer init data (and column domain data); keep in new repository in `marbl-ecosys <https://github.com/marbl-ecosys/>`_ github organization. (Tags used to ensure right version of file is pulled if we add tracers.)
    * Stand-alone namelist will have ``num_inst`` (integer) and ``forcing_data_files`` (array of strings)
+   * Question: what output do we want? Definitely STF and tendencies, but need anything else?
 
 POP Software Updates
 --------------------
