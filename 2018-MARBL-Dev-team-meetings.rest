@@ -16,6 +16,8 @@ MARBL Software Updates
 
    * `#231 <https://github.com/NCAR/MARBL/issues/231>`_: there are a few hard-coded parameters that she would like to set via the input file.
    * `#236 <https://github.com/NCAR/MARBL/issues/236>`_: zooplankton-specific diagnostics.
+   * No issue yet, but possibly have multiple implicit ``POC``? (Make ``POC`` allocatable array in ``marbl_share_particulate_type``, length would come from input settings file via new variable ``POC_cnt`` or something)
+
 #. Proposed implementation of new stand-alone test for ``set_surface_forcing()`` and ``set_interior_forcing()``:
 
    * Generate netCDF files that contain single column of forcing data, tracer init data (and column domain data); keep in new repository in `marbl-ecosys <https://github.com/marbl-ecosys/>`_ github organization. (Tags used to ensure right version of file is pulled if we add tracers.)
