@@ -1,4 +1,26 @@
 =============
+March 6, 2018
+=============
+
+General discussion
+------------------
+
+#. Target MARBL v1 release date? September-ish, maybe?
+#. Follow-up with `remote-atom` and multiple users: version of `ssh` on `hobart` and `cheyenne` are both too old to support forwarding sockets (and I couldn't get it to work on `goldhill`, which has a more recent `ssh` version). Stuck claiming ports, I guess?
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+=============
 March 1, 2018
 =============
 
