@@ -13,6 +13,8 @@ MARBL Software Updates
 
 #. Jupyter notebook for init / forcing data in single-column regression tests
 
+   * `Notebook <https://github.com/mnlevy1981/MARBL-notebooks/blob/master/Single%20Column%20Forcings.ipynb>`_ is a work in progress
+
 POP Software Updates
 --------------------
 
