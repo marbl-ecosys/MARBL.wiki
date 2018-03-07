@@ -1,3 +1,24 @@
+==============
+March 13, 2018
+==============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. `marbl0.27.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.27.0>`_: better Carbon diagnostics (vertical integrals of fluxes added, full 3D fields no longer output by default; still available for testing / debugging)
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n78 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n78_cesm_pop_2_1_20180205/>`_: latest from Keith (better Carbon diags and improvements to PHYS CYCLE compsets)
+
+****
+
 =============
 March 6, 2018
 =============
