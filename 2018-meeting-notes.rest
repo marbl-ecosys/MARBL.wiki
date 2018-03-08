@@ -1,3 +1,23 @@
+=============
+March 6, 2018
+=============
+
+Ahead of the MARBL v1 release, I should sort remaining `MARBL 1.0.0 <https://github.com/NCAR/MARBL/milestone/5>`_ issues into "API changing" and "not API changing"; it may make sense to push some of the non-API-changing issues back until after the release and focus on finalizing the interface. Speaking of API changes, we should probably include both short name and long name in the forcing metadata type (instead of ``varname``, which is currently what we provide to the GCM).
+
+For the jupyter notebook generating forcing data sets, Matt recommended using xarray instead of netCDF4... also, besides the southern ocean data point a location in the eastern equatorial Pacific would be interesting. ``lat_in`` and ``lon_in`` should be lists, but each individual column should be written to its own netcdf file.
+
+****
+
+=============
+March 1, 2018
+=============
+
+Jessica's issues will be addressed, and some in-ticket comments were made but no clear priority decided. Currently the python code processing templated diagnostics in YAML assumes one template replacement per variable, so something like ``{auto}_graze_{zoo}_to_{zoo}`` would require python overhaul. We also discussed idea of having multiple POC pools, which would be a huge undertaking because of the effect it would have on routing.
+
+For the ``set_forcing`` test, besides outputting tracer tendencies and surface forcing values, I'll also include diagnostics. For now I'll just output all computed diagnostics, though it might be nice in the future to have an optional argument to the test akin to ``--input-file`` to allow users to customize the diagnostic output.
+
+****
+
 =================
 February 20, 2018
 =================
