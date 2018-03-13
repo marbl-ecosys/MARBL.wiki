@@ -12,6 +12,9 @@ MARBL Software Updates
 
 #. `marbl0.27.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.27.0>`_: better Carbon diagnostics (vertical integrals of fluxes added, full 3D fields no longer output by default; still available for testing / debugging)
 #. `marbl0.28.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.0>`_: use ``DOC + DOCr`` as input to ciso module, rather than just `DOC`.
+#. I'm tracing `flux units <https://github.com/NCAR/MARBL/issues/63>`_ through the code, which seems like a necessary detour on the way to producing forcing data for stand-alone test of ``set_{surface,interior}_forcing()``
+
+   * Now using xarray in jupyter notebook for `generating forcing <https://github.com/mnlevy1981/MARBL-notebooks/blob/master/Forcing%20Data%20(with%20xarray).ipynb>`_
 
 POP Software Updates
 --------------------
