@@ -1,4 +1,29 @@
 ==============
+March 20, 2018
+==============
+
+General discussion
+------------------
+
+#. CESM Workshop registration -- should I plan anything for the summer meeting?
+
+   * SEWG talk?
+   * OMWG talk?
+   * Tutorial?
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==============
 March 13, 2018
 ==============
 
