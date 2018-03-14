@@ -1,3 +1,25 @@
+==============
+March 13, 2018
+==============
+
+Most of the discussion was looking several steps ahead in my work to create a test for ``set_surface_forcing()`` and ``set_interior_forcing()``. Some key points:
+
+#. We should do a better job organizing the ``tests/`` directory:
+
+   * ``init-twice`` is a unit test, in the sense that it really tests ``marbl_instance%shutdown()`` to ensure we are deallocating everything that has been allocated.
+   * Once ``set_forcing`` (which should be renamed ``compute_tendencies`` or something) is finished, we don't need separate a regression test for ``init`` (we can print the MARBL log in the full test and then changes in init will result in differences in standard out)
+   * All the ``requested_*`` tests would be better labelled as ``examples`` instead of ``tests``; would this require a completely different executable?
+
+#. We need to improve the build system to handle the need for netCDF
+
+   * require netCDF for test directory (but maybe not for examples)?
+   * require users to build via python scripts (add ``FROM_PYTHON=FALSE`` to Makefile, overwrite from python scripts, abort unless ``FROM_PYTHON == TRUE``)
+   * ``nc-config`` may not be consistent enough across machines to use it to get include / linking flags (``nc-config --flibs`` does not give reasonable results when using homebrew to install on a Mac; other options did not play nicely on hobart)
+
+#. If we rely on python for the build, could also use config files (read by python, passed to ``make``) to store machine-specific settings (and also state of current build)
+
+****
+
 =============
 March 6, 2018
 =============
