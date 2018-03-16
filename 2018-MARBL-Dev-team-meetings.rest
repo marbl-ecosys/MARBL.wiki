@@ -11,6 +11,11 @@ General discussion
    * OMWG talk?
    * Tutorial?
 
+#. Now that we are in git, should we separate some of the software engineering infrastructure and use a git subtree?
+
+   * Singletrack folks would like to share our logging datatype (and expand on it, probably in ways that we can take advantage of e.g. warnings that get traced, ``__LINE__``)
+   * Some of our simple math routines (linear regression, etc)
+
 MARBL Software Updates
 ----------------------
 
