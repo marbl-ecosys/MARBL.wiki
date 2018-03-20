@@ -5,6 +5,7 @@ March 20, 2018
 General discussion
 ------------------
 
+#. No meeting next week (BVSD spring break, most folks out of town)
 #. CESM Workshop registration -- should I plan anything for the summer meeting?
 
    * SEWG talk?
