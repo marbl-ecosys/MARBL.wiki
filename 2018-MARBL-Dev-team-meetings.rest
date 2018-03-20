@@ -16,10 +16,12 @@ General discussion
    * Singletrack folks would like to share our logging datatype (and expand on it, probably in ways that we can take advantage of e.g. warnings that get traced, ``__LINE__``)
    * Some of our simple math routines (linear regression, etc)
 
+#. Prioritizing issue tickets with `no milestone defined <https://github.com/NCAR/MARBL/issues?q=is%3Aissue+no%3Amilestone+is%3Aopen>`_
+
 MARBL Software Updates
 ----------------------
 
-#. 
+#. `marbl0.28.1 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.1>`_: mass balance checks and full depth column integrals rather than full depth and 100m integrals
 
 POP Software Updates
 --------------------
