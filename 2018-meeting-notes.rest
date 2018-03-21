@@ -1,4 +1,21 @@
 ==============
+March 20, 2018
+==============
+
+Talks at CESM Workshop:
+
+#. OMWG talk geared towards changes since CESM 1.2... how to enable CISO code, how to set MARBL parameters, and how to change BGC-related diagnostic output
+#. SEWG talk geared towards coding details... how POP's build scripts interact with MARBL's python scripts, how POP Fortran calls MARBL code. Emphasize MARBL independence (no reliance on ``build-namelist`` or other POP tools)
+
+Maybe instead of another tutorial we could convince interested parties to help us when we reach the code clean-up / documentation step prior to MARBL 1.0.0 release?
+
+Collaborating with CFP might be useful, but the real question is "is it worth the time?" If all we are doing is pulling ``marbl_logging_mod.F90`` and ``marbl_utils_mod.F90`` into their own software package and we don't envision much development happening there, then why spend the time? We can just let CFP copy those modules and hand-edit them.
+
+Lastly, there are no longer `open issues with no milestone <https://github.com/NCAR/MARBL/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_.
+
+****
+
+==============
 March 13, 2018
 ==============
 
