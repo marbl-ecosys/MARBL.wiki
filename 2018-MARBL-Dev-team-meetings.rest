@@ -1,3 +1,25 @@
+====
+DATE
+====
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. `marbl0.28.2 <https://github.com/NCAR/MARBL/tree/marbl0.28.2>`_: add ``FESEDFLUX`` to diagnostic output, update units of requested forcing fields
+#. `marbl0.28.3 <https://github.com/NCAR/MARBL/tree/marbl0.28.3>`_ / `marbl0.28.4 <https://github.com/NCAR/MARBL/tree/marbl0.28.4>`_: update more forcing field units, also fix bug from adding ``FESEDFLUX``
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n80 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n80_cesm_pop_2_1_20180205/>`_: box atmosphere trace gas model; uses marbl0.28.4
+
+****
+
 ==========
 No Meeting
 ==========
