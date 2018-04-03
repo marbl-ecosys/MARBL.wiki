@@ -5,13 +5,17 @@ DATE
 General discussion
 ------------------
 
-#. 
+#. Email from Jim E: looks like we are rapidly approaching CESM 2 code freeze, need to talk about plan forward.
+
+   * I'd really like to get the `quick fix <https://github.com/NCAR/MARBL/labels/quick%20fix>`_ issues closed before bringing ``marbl_dev`` onto the trunk
+   * Keith to-do list?
+   * Note: POP trunk is using `marbl0.22.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.22.0>`_, which was made Dec 1st (16 versions behind ``master``)
 
 MARBL Software Updates
 ----------------------
 
-#. `marbl0.28.2 <https://github.com/NCAR/MARBL/tree/marbl0.28.2>`_: add ``FESEDFLUX`` to diagnostic output, update units of requested forcing fields
-#. `marbl0.28.3 <https://github.com/NCAR/MARBL/tree/marbl0.28.3>`_ / `marbl0.28.4 <https://github.com/NCAR/MARBL/tree/marbl0.28.4>`_: update more forcing field units, also fix bug from adding ``FESEDFLUX``
+#. `marbl0.28.2 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.2>`_: add ``FESEDFLUX`` to diagnostic output, update units of requested forcing fields
+#. `marbl0.28.3 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.3>`_ / `marbl0.28.4 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.4>`_: update more forcing field units, also fix bug from adding ``FESEDFLUX``
 
 POP Software Updates
 --------------------
