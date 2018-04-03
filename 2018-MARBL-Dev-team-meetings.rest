@@ -11,6 +11,11 @@ General discussion
    * Keith to-do list?
    * Note: POP trunk is using `marbl0.22.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.22.0>`_, which was made Dec 1st (16 versions behind ``master``)
 
+#. For CESM 2.0, do we want to use ``release_tag/`` in subversion mirror of development repository or should we make whatever release ends up in CESM publicly available via github?
+
+   * Pro git: easier to manage, especially if we need to address bugs in MARBL after ``master`` has moved beyond release version
+   * Pro subversion: ``manage_externals`` doesn't currently support switching protocols in an existing sandbox, and `discussion on expected behavior <https://github.com/NCAR/manage_externals/issues/78>`_ has stalled
+
 MARBL Software Updates
 ----------------------
 
