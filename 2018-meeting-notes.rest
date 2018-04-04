@@ -1,3 +1,17 @@
+=============
+April 3, 2018
+=============
+
+CESM 2 plan: in the next week, Mike will focus on the `quick fix <https://github.com/NCAR/MARBL/issues?q=is%3Aissue+is%3Aopen+label%3A%22quick+fix%22>`_ issues (`#240 <https://github.com/NCAR/MARBL/issues/240>`_, `#241 <https://github.com/NCAR/MARBL/issues/241>`_, `#244 <https://github.com/NCAR/MARBL/issues/244>`_, and `#248 <https://github.com/NCAR/MARBL/issues/248>`_) and Keith L will work on an ``fe_bioavail`` fix from Keith M. After the freeze, Mike will fix the ``ecosys_restart_file`` bug (`#246 <https://github.com/NCAR/MARBL/issues/246>`_) and Keith L will be responsible for `#105 <https://github.com/NCAR/MARBL/issues/105>`_, `#218 <https://github.com/NCAR/MARBL/issues/218>`_, and `#211 <https://github.com/NCAR/MARBL/issues/211>`_.
+
+We also talked about how to make MARBL available for CESM 2.0; we definitely want POP to pull MARBL down from a git repository, but that opens up a can of worms:
+
+#. MARBL development is private, and our test suite doesn't have enough coverage for us to be comfortable making the entire development process public (Keith L and Mike would still like private forks from which to submit pull requests)
+#. The current implementation of the ``manage_externals`` will produce `an unhelpful error <https://github.com/NCAR/manage_externals/issues/78>`_ when a subversion repository has been replaced with a git repository
+#. We haven't clearly defined a workflow for developing MARBL once it has been made public, but our current workflow is not set up to support old versions of code; so we need to make sure that it is easy to provide updates to the version of MARBL that is used in CESM 2.0.0 (and hopefully also accept pull requests that are developed using the version of MARBL in CESM 2.0)
+
+****
+
 ==============
 March 20, 2018
 ==============
