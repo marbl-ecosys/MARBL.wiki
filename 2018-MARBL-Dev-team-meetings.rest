@@ -15,6 +15,8 @@ General discussion
 
    * Given the above, I think our goal for MARBL is "only accept PRs that will go into CESM 2.0 between now and the release"; this will (hopefully) let us use a commit on ``master`` in the release and we won't need to make a release branch until the first bug is found (at which point we will hopefully have worked out details of public MARBL git repository)
 
+   * After last week's meeting, I put together a `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_ with some thoughts on making MARBL public and what the workflow would look like
+
 MARBL Software Updates
 ----------------------
 
