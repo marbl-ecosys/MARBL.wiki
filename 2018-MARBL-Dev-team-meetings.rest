@@ -1,3 +1,34 @@
+==============
+April 10, 2018
+==============
+
+General discussion
+------------------
+
+#. CESM 2.0 freeze update (email from Mariana)
+
+    What does science freeze mean? No answer changes for pre-industrial and historical simulations without high-level approval. Bug fixes and tunings can be made with high-level approval.
+
+    Code freeze: May 11. What does code freeze mean? No changes to code other than what's needed to get failing tests passing. Not allowed to make other bug fixes at this point – i.e., not allowed to fix a bug unless it's needed to get a failing test (from the release testing) passing.
+
+    Freeze for tuning parameters: We'd like this to also be May 11. Is that realistic?
+
+   * Given the above, I think our goal for MARBL is "only accept PRs that will go into CESM 2.0 between now and the release"; this will (hopefully) let us use a commit on ``master`` in the release and we won't need to make a release branch until the first bug is found (at which point we will hopefully have worked out details of public MARBL git repository)
+
+MARBL Software Updates
+----------------------
+
+#. `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_: new tunings from Keith M
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n81 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n81_cesm_pop_2_1_20180205/>`_: fe_bioavail fix
+#. `marbl_dev_n82 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n82_cesm_pop_2_1_20180405>`_: merge pop trunk onto marbl_dev
+#. `cesm_pop_2_1_20180406 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180406/>`_: Get latest MARBL developments onto the trunk
+
+****
+
 =============
 April 3, 2018
 =============
