@@ -49,11 +49,11 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. `marbl_dev_n81 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n81_cesm_pop_2_1_20180205/>`_: fe_bioavail fix
-#. `marbl_dev_n82 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n82_cesm_pop_2_1_20180405>`_: merge pop trunk onto marbl_dev
-#. `cesm_pop_2_1_20180406 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180406/>`_: Get latest MARBL developments onto the trunk
-#. `marbl_dev_n83 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n83_cesm_pop_2_1_20180406>`_: merge pop trunk onto marbl_dev (akin to starting a new branch)
-#. `marbl_dev_n84 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n84_cesm_pop_2_1_20180406>`_: Update per-tracer diagnostics to account for a fix in marbl0.28.6 (``zoo1[34]C`` -> ``zoo1[34]Ctot``), and update ``DO1[34]C`` -> ``DO1[34]Ctot`` as well (overlooked in marbl0.28.0). Also, fix units of ``U10_SQR``, which trunk has as ``cm^2/^s`` instead of ``cm^2/s^2``
+#. `marbl_dev_n81 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n81_cesm_pop_2_1_20180205/>`_: fe_bioavail fix (uses marbl0.28.5)
+#. `marbl_dev_n82 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n82_cesm_pop_2_1_20180405>`_: merge pop trunk onto marbl_dev (uses marbl0.28.5)
+#. `cesm_pop_2_1_20180406 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180406/>`_: merge marbl_dev_n82 onto the trunk (uses marbl0.28.5)
+#. `marbl_dev_n83 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n83_cesm_pop_2_1_20180406>`_: merge pop trunk onto marbl_dev (akin to starting a new branch, uses marbl0.28.5)
+#. `marbl_dev_n84 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n84_cesm_pop_2_1_20180406>`_: Update per-tracer diagnostics to account for a fix in marbl0.28.6 (``zoo1[34]C`` -> ``zoo1[34]Ctot``), and update ``DO1[34]C`` -> ``DO1[34]Ctot`` as well (overlooked in marbl0.28.0). Also, fix units of ``U10_SQR``, which trunk has as ``cm^2/^s`` instead of ``cm^2/s^2`` (uses marbl0.28.7)
 
 ****
 
