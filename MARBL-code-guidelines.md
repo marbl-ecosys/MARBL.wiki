@@ -13,19 +13,3 @@
    ```
 
 1. Before closing an issue, grep for the issue number to make sure you cleaned up all instances of the problem.
-
-### Submitting a pull request (proposed)
-
-Make sure your branch is based off of the latest commit to `master`. If `master` has changed since your work began, run
-
-```
-$ git rebase -i master
-```
-
-To [rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) your branch. Note that rebasing will change your branch in a way that conflicts with any remotes you may have pushed your branch to. In that case, you will need to run
-
-```
-$ git push --force
-```
-
-If other users are also working with your branch, you should coordinate with them before rebasing and force-pushing. If you have multiple checkouts of your branch, you will need to make sure they are all updated to the new version. If you are not aware of the potential dangers of force-pushing, please reach out to us before running this command. **ONLY FORCE-PUSH TO YOUR PERSONAL FORK OF MARBL; DO NOT FORCE-PUSH TO THE MAIN MARBL DEVELOPMENT REPOSITORY!!!**
