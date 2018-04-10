@@ -1,9 +1,9 @@
 Once a developer has issued a pull request and the code has been reviewed, the gatekeeper ([@mnlevy1981](https://github.com/mnlevy1981)) will handle the final merge onto `master` in github with the following steps:
 
 1. In local checkout, make sure `master` and `branch` to merge are up-to-date with github (`master` comes from NCAR/MARBL, `branch` comes from repository specified in pull request)
-    1. Also check to see that the `branch` has been rebased onto `master` (the developer should have run `git rebase -i master`)
+    1. Also check to see that `master` has been merged into `branch` (the developer should have done this)
 1. Merge `branch` onto `master`
-    * Use `git merge branch --no-ff` to force a commit message highlighting the merge (and to keep the branch structure in the git graph)
+    * Use `git merge branch --no-ff` to force a commit message highlighting the merge (and to keep the branch structure in the git graph); instead of default commit message, copy the first comment from pull request
     * Given (1i), there should not be any conflicts to resolve; the resulting `master` will be indentical to `branch`
 1. Sanity checks
     1. `git diff master branch` should not contain any differences
