@@ -19,3 +19,11 @@ Once a developer has issued a pull request and the code has been reviewed, the g
     1. Make sure any new files you have added to git have also been added to SVN (similarly, `svn rm` files that have been deleted from git)
     1. commit to SVN repository
     1. Make new tag (`MARBL[X]_[Y]_[Z]`)
+
+
+***
+
+Key tags:
+
+1. [marbl0.26.2](https://github.com/NCAR/MARBL/releases/tag/marbl0.26.2): consistently use `git merge --no-ff` to bring branches onto `master`
+1. [marbl0.28.6](https://github.com/NCAR/MARBL/releases/tag/marbl0.28.6): consistenyly overwrite the default merge message from `git merge --no-ff`
