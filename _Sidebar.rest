@@ -2,6 +2,7 @@
 #. `How to Submit Code Modifications <https://github.com/NCAR/MARBL/wiki/MARBL-code-guidelines>`_
 
    * `How Code Modifications Are Handled <https://github.com/NCAR/MARBL/wiki/How-the-Gatekeeper-accepts-the-pull-request>`_
+   * `Thoughts on merging vs rebasing <https://github.com/NCAR/MARBL/wiki/Thoughts-on-merging-vs-rebasing>`_
 
 #. `Dev meeting agenda / rough notes <https://github.com/NCAR/MARBL/wiki/MARBL-Dev-meeting-agendas>`_
 
