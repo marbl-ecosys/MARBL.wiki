@@ -23,6 +23,18 @@ General discussion
 
       The answer-changing aspects of these mods is to update some BGC forcings, update values of tuning parameters (with some associated code mods), and correct a bug with respect to the temperature dependence of BGC processes.
 
+   * I plan on getting the following onto the POP trunk before the freeze:
+
+      -- clean up CISO zooplankton diagnostics (they are not per-zoo diags)
+
+      -- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+
+      -- add reference to CISO paper in marbl_ciso_mod
+
+      -- include grazing of zooplankton terms in ciso dtracer computations (requires new CESM test in POP's cime_config/)
+
+      -- Fix computation of POP production term
+
    * After last week's meeting, I put together a `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_ with some thoughts on making MARBL public and what the workflow would look like
 
 #. Another proposed change to git workflow: instead of running ``git merge master`` from a ``branch`` checkout, use ``git rebase -i master``; this re-applies all commits (in order) to the current head of ``master``. Combined with ``git merge branch --no-ff``, this produces a more informative git graph. The following compares two ways of bringing in the four current open pull requests (in both graphs, time is increasing from bottom to top):
