@@ -1,6 +1,7 @@
 Potential change to git workflow: instead of running ``git merge master`` from a ``branch`` checkout, use ``git rebase -i master``; this re-applies all commits (in order) to the current head of ``master``. Combined with ``git merge branch --no-ff``, this produces a more informative git graph. The following compares two ways of bringing in the four current open pull requests (in both graphs, time is increasing from bottom to top):
 
 **MERGING**
+
 ```
 *   a732fc0 (HEAD -> master) Merge branch 'enhancment/biomass_lim_factors'
 |\
@@ -88,4 +89,16 @@ Potential change to git workflow: instead of running ``git merge master`` from a
   #. Rebasing changes the git history, which means the local repository will be out-of-sync with the remote (our workflow assumes the remote is a personal fork of the main MARBL repository, and what I do on my fork should not affect other developers)
   #. With rebasing, it's no longer clear what version of MARBL the development originally started on and it is impossible to reconstruct sandboxes originally used for testing
 
-* The proposed new workflow has lead to two wiki page updates: `MARBL code guidelines <https://github.com/NCAR/MARBL/wiki/MARBL-code-guidelines>`_ and `How the Gatekeeper accepts the pull request <https://github.com/NCAR/MARBL/wiki/How-the-Gatekeeper-accepts-the-pull-request>`_
+* Another option: Bill Sacks recommends NOT using ``git rebase``, and points out that ``git log --first-parent`` can be used instead of the graph.
+
+**MERGING** ``--first-parent``
+```
+* a732fc0 (HEAD -> master) Merge branch 'enhancment/biomass_lim_factors'
+* 7ba7e24 Merge branch 'bugfix/248'
+* 5581342 Merge branch 'bugfix/255'
+* 9effcfb Merge branch 'bugfix/244'
+* 21f77a2 (tag: marbl0.28.5, origin/master, origin/HEAD) Merge remote-tracking branch 'klindsay/bugfix/253'
+* 5ce7fe9 (tag: marbl0.28.4) Bugfix: indices of diag%field_3d were wrong
+```
+
+This would require putting more information in the merge commit log instead of the default ``Merge branch ...``, e.g. the summary from a pull request.
