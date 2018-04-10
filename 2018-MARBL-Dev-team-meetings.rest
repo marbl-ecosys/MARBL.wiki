@@ -17,7 +17,7 @@ General discussion
 
    * After last week's meeting, I put together a `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_ with some thoughts on making MARBL public and what the workflow would look like
 
-#. Another proposed change to git workflow: instead of running ``git merge master`` from a ``branch`` checkout, use ``git rebase -i master``; this re-applies all commits (in order) to the current head of ``master``. Combined with ``git merge branch --no-ff``, this produces a more informative git graph. The following compares two ways of bringing in the four current open pull requests:
+#. Another proposed change to git workflow: instead of running ``git merge master`` from a ``branch`` checkout, use ``git rebase -i master``; this re-applies all commits (in order) to the current head of ``master``. Combined with ``git merge branch --no-ff``, this produces a more informative git graph. The following compares two ways of bringing in the four current open pull requests (in both graphs, time is increasing from bottom to top):
 
    **MERGING**
    ```
