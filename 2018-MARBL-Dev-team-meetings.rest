@@ -7,13 +7,21 @@ General discussion
 
 #. CESM 2.0 freeze update (email from Mariana)
 
-    What does science freeze mean? No answer changes for pre-industrial and historical simulations without high-level approval. Bug fixes and tunings can be made with high-level approval.
+    Science freeze: now
 
-    Code freeze: May 11. What does code freeze mean? No changes to code other than what's needed to get failing tests passing. Not allowed to make other bug fixes at this point – i.e., not allowed to fix a bug unless it's needed to get a failing test (from the release testing) passing.
+    What does science freeze mean? Only bit-for-bit changes for pre-industrial and historical simulations unless getting high-level approval from Gokhan and co-chairs. Bug fixes and tunings can be made with high-level approval.
+
+    Code freeze: May 11. 
+
+    What does code freeze mean? No changes to code other than what's needed to get failing tests passing. Not allowed to make other bug fixes at this point – i.e., not allowed to fix a bug unless it's needed to get a failing test (from the release testing) passing.
 
     Freeze for tuning parameters: We'd like this to also be May 11. Is that realistic?
 
    * Given the above, I think our goal for MARBL is "only accept PRs that will go into CESM 2.0 between now and the release"; this will (hopefully) let us use a commit on ``master`` in the release and we won't need to make a release branch until the first bug is found (at which point we will hopefully have worked out details of public MARBL git repository)
+
+   * Keith had already emailed Gokhan and gotten "high-level approval" for
+
+      The answer-changing aspects of these mods is to update some BGC forcings, update values of tuning parameters (with some associated code mods), and correct a bug with respect to the temperature dependence of BGC processes.
 
    * After last week's meeting, I put together a `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_ with some thoughts on making MARBL public and what the workflow would look like
 
