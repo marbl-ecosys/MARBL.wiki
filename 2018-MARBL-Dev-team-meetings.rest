@@ -12,7 +12,7 @@ General discussion
 $ git clone --branch cesm2_0_0 git@github.com:ESCOMP/cesm.git
    ```
 
-   * MARBL can stay in private repository for development, but we will need a release branch in a public repository [so I'm now leaning towards making a new ``rel-cesm2_0`` branch of NCAR/MARBL that is mirrored in `MARBL-ecosys/MARBL <https://github.com/marbl-ecosys/MARBL>`_]
+   * MARBL can stay in private repository for development, but we will need a release branch in a public repository [so I'm now leaning towards making a new ``cesm2_0`` branch of NCAR/MARBL that is mirrored in `MARBL-ecosys/MARBL <https://github.com/marbl-ecosys/MARBL>`_] and this branch would be tagged ``cesm2_0_n00``, used for CESM 2.0.0, 2.0.1, etc. ``cesm2_1`` would be a new branch.
 
 MARBL Software Updates
 ----------------------
