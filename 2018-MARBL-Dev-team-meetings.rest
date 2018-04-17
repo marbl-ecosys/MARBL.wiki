@@ -1,4 +1,32 @@
 ==============
+April 17, 2018
+==============
+
+General discussion
+------------------
+
+#. More discussion on MARBL in CESM 2.0
+
+   * CESM 2.0 will be released through ESCOMP, with recommendation depending on the final tag name but probably being something like
+   ```
+$ git clone --branch cesm2_0_0 git@github.com:ESCOMP/cesm.git
+   ```
+
+   * MARBL can stay in private repository for development, but we will need a release branch in a public repository [so I'm now leaning towards making a new ``release`` branch of NCAR/MARBL that is mirrored in `MARBL-ecosys/MARBL <https://github.com/marbl-ecosys/MARBL>`_]
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==============
 April 10, 2018
 ==============
 
