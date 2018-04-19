@@ -1,4 +1,45 @@
 ==============
+April 24, 2018
+==============
+
+General discussion
+------------------
+
+#. CESM release update
+
+   * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
+   * Planning on one more pop trunk tag before May 11 freeze, though I don't think this description is 100% accurate
+   ```
+FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
+
+bit-for-bit changes
+-- clean up CISO zooplankton diagnostics (they are not per-zoo diags)
+-- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+-- add reference to CISO paper in marbl_ciso_mod
+-- include grazing of zooplankton terms in ciso dtracer computations
+   (requires new CESM test in POP's cime_config/)
+-- Fix computation of POP production term
+
+answer-changing (for POP2%ECO compsets):
+-- update some BGC forcings
+-- update values of tuning parameters (with some associated code mods)
+-- correct a bug with respect to the temperature dependence of BGC processes.
+   ```
+   It is missing the fix to #243 (pass ``tracer_local`` to CISO, drop a lot of the ``share`` code). Also, I don't know what the "bug with respect to the temperature dependence" is or if the other answer-changing updates are coming in (maybe those are waiting for the CMIP6 release?)
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==============
 April 17, 2018
 ==============
 
