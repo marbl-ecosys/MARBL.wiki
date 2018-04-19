@@ -8,24 +8,29 @@ General discussion
 #. CESM release update
 
    * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
-   * Planning on one more pop trunk tag before May 11 freeze, though I don't think this description is 100% accurate
+   * Upcoming pop trunk tag
    ```
 FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
 
 bit-for-bit changes
--- clean up CISO zooplankton diagnostics (they are not per-zoo diags)
--- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+-- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
 -- add reference to CISO paper in marbl_ciso_mod
+-- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+-- add biomass-weighted average of limitation factors to diagnostic output
+-- instead of full 3D diagnostic field for limitation factors, just return surface value
+-- Fix computation of POP production term
 -- include grazing of zooplankton terms in ciso dtracer computations
    (requires new CESM test in POP's cime_config/)
--- Fix computation of POP production term
-
-answer-changing (for POP2%ECO compsets):
--- update some BGC forcings
--- update values of tuning parameters (with some associated code mods)
--- correct a bug with respect to the temperature dependence of BGC processes.
+-- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
    ```
-   It is missing the fix to #243 (pass ``tracer_local`` to CISO, drop a lot of the ``share`` code). Also, I don't know what the "bug with respect to the temperature dependence" is or if the other answer-changing updates are coming in (maybe those are waiting for the CMIP6 release?)
+
+   * It's possible, but unlikely, that we will make one final tag before May 11
+   ```
+MARBL wishlist (we probably won't have this done by May 11 in which case we'll wait till after release)
+
+-- poc_remin sometimes has a very small magnitude negative value
+-- loops should run to kmt, not km
+   ```
 
 #. CMIP6 release
 
