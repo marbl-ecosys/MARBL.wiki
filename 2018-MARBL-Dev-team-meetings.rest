@@ -27,6 +27,12 @@ answer-changing (for POP2%ECO compsets):
    ```
    It is missing the fix to #243 (pass ``tracer_local`` to CISO, drop a lot of the ``share`` code). Also, I don't know what the "bug with respect to the temperature dependence" is or if the other answer-changing updates are coming in (maybe those are waiting for the CMIP6 release?)
 
+#. CMIP6 release
+
+   * Do we need new column headers on the `project page <https://github.com/NCAR/MARBL/projects/2>`_ to sort the post-CESM2 column into "CMIP6" and "post-CMIP6"? Group input on prioritizing these would be nice
+
+   * Something to think about while sorting tickets: it would be nice if CMIP6 was bit-for-bit with the MARBL1 release, so we can update to full release in CESM 2.1.1 (or whatever they call first update to the CMIP6 version of CESM). That may not be possible given the open issues and whatever the schedule turns out to be.
+
 MARBL Software Updates
 ----------------------
 
