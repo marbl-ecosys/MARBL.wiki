@@ -8,6 +8,7 @@ General discussion
 #. CESM release update
 
    * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
+   * ``cesm2_0_alpha10e`` will use `marbl0.28.8 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.8>`_
    * It's possible, but unlikely, that we will make one final tag before May 11
    ```
 MARBL wishlist (we probably won't have this done by May 11 in which case we'll wait till after release)
@@ -21,6 +22,12 @@ MARBL wishlist (we probably won't have this done by May 11 in which case we'll w
    * Do we need new column headers on the `project page <https://github.com/NCAR/MARBL/projects/2>`_ to sort the post-CESM2 column into "CMIP6" and "post-CMIP6"? Group input on prioritizing these would be nice
 
    * Something to think about while sorting tickets: it would be nice if CMIP6 was bit-for-bit with the MARBL1 release, so we can update to full release in CESM 2.1.1 (or whatever they call first update to the CMIP6 version of CESM). That may not be possible given the open issues and whatever the schedule turns out to be.
+
+#. Proposed MARBL versioning scheme detailed in `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_, but basics are `vX.Y.Z` with
+
+   * `X` for science version
+   * `Y` for API version [resets to 0 with new science]
+   * `Z` for everything else (bugfixes, software enhancements that maintain API, etc)
 
 MARBL Software Updates
 ----------------------
