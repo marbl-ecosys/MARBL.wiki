@@ -8,22 +8,6 @@ General discussion
 #. CESM release update
 
    * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
-   * Upcoming pop trunk tag
-   ```
-FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
-
-bit-for-bit changes
--- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
--- add reference to CISO paper in marbl_ciso_mod
--- only apply NHx surface emissions if lapply_nhx_surface_emis is true
--- add biomass-weighted average of limitation factors to diagnostic output
--- instead of full 3D diagnostic field for limitation factors, just return surface value
--- Fix computation of POP production term
--- include grazing of zooplankton terms in ciso dtracer computations
-   (requires new CESM test in POP's cime_config/)
--- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
-   ```
-
    * It's possible, but unlikely, that we will make one final tag before May 11
    ```
 MARBL wishlist (we probably won't have this done by May 11 in which case we'll wait till after release)
@@ -41,12 +25,32 @@ MARBL wishlist (we probably won't have this done by May 11 in which case we'll w
 MARBL Software Updates
 ----------------------
 
-#. 
+#. marbl0.28.8 -- PRs `#262 <https://github.com/NCAR/MARBL/pull/262>`_ and `#263 <https://github.com/NCAR/MARBL/pull/263>`_ address issues `#240 <https://github.com/NCAR/MARBL/issues/240>`_, `#241 <https://github.com/NCAR/MARBL/issues/241>`_, and `#243 <https://github.com/NCAR/MARBL/issues/243>`_
+
+   * Fix typo in floor for ``POP%prod``
+   * Include zooplankton being grazed in ciso tracer tendency computation
+   * Clean up interface to ``ciso_set_interior_forcing()`` (significantly reduce size of share types / number of memory copies, sum over all zooplankton before packing ``zooplankton_share_type``, pass ``tracer_local`` instead of recomputing in ``marbl_ciso_mod.F90``, etc)
 
 POP Software Updates
 --------------------
 
-#. 
+#. marbl_dev_n85 -- bring in latest trunk (April 19)
+#. marbl_dev_n86 and cesm2_0_20180423 use marbl0.28.8
+   ```
+FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
+
+bit-for-bit changes
+-- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
+-- add reference to CISO paper in marbl_ciso_mod
+-- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+-- add biomass-weighted average of limitation factors to diagnostic output
+-- instead of full 3D diagnostic field for limitation factors, just return surface value
+-- Fix computation of POP production term
+-- include grazing of zooplankton terms in ciso dtracer computations
+   (requires new CESM test in POP's cime_config/)
+-- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
+   ```
+#. marbl_dev_n87: zig-zag merge (start "new" marbl_dev branch)
 
 ****
 
