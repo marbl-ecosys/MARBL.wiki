@@ -9,10 +9,14 @@ General discussion
 
    * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
    * ``cesm2_0_alpha10e`` will use `marbl0.28.8 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.8>`_
-   * It's possible, but unlikely, that we will make one final tag before May 11
+   * We will make one final tag before May 11
    ```
-MARBL wishlist (we probably won't have this done by May 11 in which case we'll wait till after release)
+FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
 
+Definitely going in:
+-- fix bug where initializing base tracers and ciso tracers from different restart files breaks running means
+
+Wishlist (we probably won't have these done by May 11 in which case we'll wait till after release):
 -- poc_remin sometimes has a very small magnitude negative value
 -- loops should run to kmt, not km
    ```
@@ -44,7 +48,7 @@ POP Software Updates
 #. marbl_dev_n85 -- bring in latest trunk (April 19)
 #. marbl_dev_n86 and cesm2_0_20180423 use marbl0.28.8
    ```
-FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
+PENULTIMATE MARBL UPDATE BEFORE CESM 2 CODE FREEZE
 
 bit-for-bit changes
 -- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
