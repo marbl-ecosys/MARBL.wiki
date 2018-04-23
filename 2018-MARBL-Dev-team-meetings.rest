@@ -27,6 +27,8 @@ Wishlist (we probably won't have these done by May 11 in which case we'll wait t
 
    * Something to think about while sorting tickets: it would be nice if CMIP6 was bit-for-bit with the MARBL1 release, so we can update to full release in CESM 2.1.1 (or whatever they call first update to the CMIP6 version of CESM). That may not be possible given the open issues and whatever the schedule turns out to be.
 
+#. Keith's fun with CESM testing (non-reproducible test failures)
+
 #. Proposed [strawman] MARBL versioning scheme detailed in `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_, but basics are `vX.Y.Z` with
 
    * `X` for science version *(Science driving major version number seems to be no-brainer)*
@@ -60,6 +62,12 @@ bit-for-bit changes
 -- include grazing of zooplankton terms in ciso dtracer computations
    (requires new CESM test in POP's cime_config/)
 -- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
+-- Threshold when caco3_bury_thres_opt = 'omega_calc' now tunable
+-- Increase default value for Jint_Ctot_thres_molpm2pyr
+
+Fixing computation of POP production term changes answers in some aux_pop tests where BGC is enabled
+(but not all); it is bit-for-bit in aux_pop_MARBL. I don't know if prealpha tests will fail BASELINE
+tests because of it, but if they do it will be round-off level (and Mariana is okay with that)
    ```
 #. marbl_dev_n87: zig-zag merge (start "new" marbl_dev branch)
 
