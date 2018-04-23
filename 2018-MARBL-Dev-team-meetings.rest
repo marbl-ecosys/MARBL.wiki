@@ -8,7 +8,7 @@ General discussion
 #. CESM release update
 
    * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
-   * ``cesm2_0_alpha10e`` will use `marbl0.28.8 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.8>`_
+   * ``cesm2_0_alpha10f`` will use `marbl0.28.9 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.9>`_
    * We will make one final tag before May 11
    ```
 FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
