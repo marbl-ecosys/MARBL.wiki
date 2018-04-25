@@ -1,3 +1,39 @@
+==============
+April 24, 2018
+==============
+
+Fixing the ``POP%prod`` bug in `marbl0.28.8 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.8>`_ highlighted another issue: zooplankton (with a fixed P:C ratio) grazes on autotrophs that can have a much lower P:C ratio. When this happens, the zooplankton pulls more P out of the column to maintain its ratio, and this can occasionally drive ``POP%prod`` to negative values. There was a bug where ``POP%prod`` was reset to zero when ``POC%prod`` was negative, rather than forcing ``POP%prod`` to be non-negative, and fixing this bug started causing occasional mass-balance failures in ``Jint_Ptot``. We discussed possible fixes to the newly uncovered bug, such as drawing P from somewhere else or dumping C back into the column. This is holding up the POP tagging process, and will hopefully be resolved soon.
+
+MARBL releases will be numbered ``X.Y.Z``, where ``X`` is the science version number, ``Y`` is the API version number, and ``Z`` is a patch version number. There is no indication about whether a patch release is bit-for-bit with its predecessor or not.
+
+MARBL development will add a forth digit with the beta prefix, and the location of this digit indicates what tag is being developed:
+
+* ``X.Y.Z.betaN1`` is developing the patch release ``X.Y.Z``
+* ``X.Y.betaN1.N2`` is developing the API release ``X.Y.0``; all ``X.Y.betaN1.*`` tags share the same API
+* ``X.betaN1.N2.N3`` is developing the science release ``X.0.0``; all ``X.betaN1.N2.*`` tags share the same API
+
+****
+
+==============
+April 17, 2018
+==============
+
+Release strategy: the development repository will maintain release branches for each CESM version (and other models that need to make the code public). Following a successful control run, this branch will also be pushed to the `public repository <https://github.com/marbl-ecosys/MARBL>`_.
+
+We have decided not to use semantic versioning, as it does not seem appropriate for scientific software. Mike will work on a versioning scheme to use instead, and we will continue with the current v0.X.Y approach in development.
+
+****
+
+==============
+April 10, 2018
+==============
+
+Most of the time was spent discussing the development / release plan for the code. We are hoping to continue to develop in a private repository, and only make [publicly available] release tags for updates that have been scientifically vetted - i.e. have been used in a control run. Mike will put together a more detailed proposal over the coming weeks.
+
+We also talked about merging vs rebasing - current decision is to continue to merge branches back to the trunk, but use the ``--no-ff`` option so that ``git log --first-parent`` accurately tracks ``master``. We do NOT recommend rebasing, as it effectively edits history. Rebasing would make it impossible to rerun a test using an old code base (unless we keep branches indefinitely) and also makes it harder to track when changes were actually made.
+
+****
+
 =============
 April 3, 2018
 =============
