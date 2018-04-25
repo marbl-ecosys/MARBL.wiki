@@ -1,15 +1,48 @@
-==============
-April 24, 2018
-==============
+===========
+May 1, 2018
+===========
 
 General discussion
 ------------------
 
-#. CESM release update
+#. 
 
-   * ``cesm2_0_alpha10d`` uses `marbl0.28.5 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.5>`_
-   * ``cesm2_0_alpha10f`` will use `marbl0.28.9 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.9>`_
-   * We will make one final tag before May 11
+MARBL Software Updates
+----------------------
+
+#. `marbl0.28.9 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.9>`_
+
+   * Make the threshold when ``caco3_bury_thres_opt = 'omega_calc'`` tunable
+   * Raise ``Jint_Ctot_thres_molpm2pyr`` from 1e-10 to 1e-9
+
+POP Software Updates
+--------------------
+
+#. `marbl_dev_n86 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n86_cesm_pop_2_1_20180419/>`_: bump MARBL to 0.28.9, clean up ``build-namelist``
+#. [not made yet] `marbl_dev_n87 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n87_cesm_pop_2_1_20180419/>`_: bump MARBL up to 0.28.10 (negative ``POP%prod`` pulls from ``DOP``)
+#. [not made yet] New trunk tag 
+   ```
+PENULTIMATE MARBL UPDATE BEFORE CESM 2 CODE FREEZE
+
+bit-for-bit changes
+-- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
+-- add reference to CISO paper in marbl_ciso_mod
+-- only apply NHx surface emissions if lapply_nhx_surface_emis is true
+-- add biomass-weighted average of limitation factors to diagnostic output
+-- instead of full 3D diagnostic field for limitation factors, just return surface value
+-- include grazing of zooplankton terms in ciso dtracer computations
+   (requires new CESM test in POP's cime_config/)
+-- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
+-- Threshold when caco3_bury_thres_opt = 'omega_calc' now tunable
+-- Increase default value for Jint_Ctot_thres_molpm2pyr
+
+potential answer change
+-- Fix computation of POP production term: POP%prod(k) should be non-negative, but negative values were
+   not being properly handled. Also, when setting negative values to zero, need to take phosphate from
+   DOP otherwise mass balance (conservation) checks fail. POP%prod only goes negative in some tests,
+   though, and it is hard to know ahead of time which tests will pass or fail.
+   ```
+#. [not made yet] New trunk tag
    ```
 FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
 
@@ -21,11 +54,20 @@ Wishlist (we probably won't have these done by May 11 in which case we'll wait t
 -- loops should run to kmt, not km
    ```
 
+****
+
+==============
+April 24, 2018
+==============
+
+General discussion
+------------------
+
+#. CESM release update
+
 #. CMIP6 release
 
    * Do we need new column headers on the `project page <https://github.com/NCAR/MARBL/projects/2>`_ to sort the post-CESM2 column into "CMIP6" and "post-CMIP6"? Group input on prioritizing these would be nice
-
-   * Something to think about while sorting tickets: it would be nice if CMIP6 was bit-for-bit with the MARBL1 release, so we can update to full release in CESM 2.1.1 (or whatever they call first update to the CMIP6 version of CESM). That may not be possible given the open issues and whatever the schedule turns out to be.
 
 #. Keith's fun with CESM testing (non-reproducible test failures)
 
@@ -38,38 +80,16 @@ Wishlist (we probably won't have these done by May 11 in which case we'll wait t
 MARBL Software Updates
 ----------------------
 
-#. marbl0.28.8 -- PRs `#262 <https://github.com/NCAR/MARBL/pull/262>`_ and `#263 <https://github.com/NCAR/MARBL/pull/263>`_ address issues `#240 <https://github.com/NCAR/MARBL/issues/240>`_, `#241 <https://github.com/NCAR/MARBL/issues/241>`_, and `#243 <https://github.com/NCAR/MARBL/issues/243>`_
+#. `marbl0.28.8 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.8>`_ -- PRs `#262 <https://github.com/NCAR/MARBL/pull/262>`_ and `#263 <https://github.com/NCAR/MARBL/pull/263>`_ address issues `#240 <https://github.com/NCAR/MARBL/issues/240>`_, `#241 <https://github.com/NCAR/MARBL/issues/241>`_, and `#243 <https://github.com/NCAR/MARBL/issues/243>`_
 
-   * Fix typo in floor for ``POP%prod``
+   * Fix typo in floor for ``POP%prod`` **(Fixing this bug uncovered a mass-balance issue in Jint_Ptot: need to account for increase production somehow!)**
    * Include zooplankton being grazed in ciso tracer tendency computation
    * Clean up interface to ``ciso_set_interior_forcing()`` (significantly reduce size of share types / number of memory copies, sum over all zooplankton before packing ``zooplankton_share_type``, pass ``tracer_local`` instead of recomputing in ``marbl_ciso_mod.F90``, etc)
 
 POP Software Updates
 --------------------
 
-#. marbl_dev_n85 -- bring in latest trunk (April 19)
-#. marbl_dev_n86 and cesm2_0_20180423 use marbl0.28.8
-   ```
-PENULTIMATE MARBL UPDATE BEFORE CESM 2 CODE FREEZE
-
-bit-for-bit changes
--- clean up CISO zooplankton diagnostics (better names & they are not per-zoo diags)
--- add reference to CISO paper in marbl_ciso_mod
--- only apply NHx surface emissions if lapply_nhx_surface_emis is true
--- add biomass-weighted average of limitation factors to diagnostic output
--- instead of full 3D diagnostic field for limitation factors, just return surface value
--- Fix computation of POP production term
--- include grazing of zooplankton terms in ciso dtracer computations
-   (requires new CESM test in POP's cime_config/)
--- Clean up interface to marbl_ciso (reduce duplicate computations in set_interior)
--- Threshold when caco3_bury_thres_opt = 'omega_calc' now tunable
--- Increase default value for Jint_Ctot_thres_molpm2pyr
-
-Fixing computation of POP production term changes answers in some aux_pop tests where BGC is enabled
-(but not all); it is bit-for-bit in aux_pop_MARBL. I don't know if prealpha tests will fail BASELINE
-tests because of it, but if they do it will be round-off level (and Mariana is okay with that)
-   ```
-#. marbl_dev_n87: zig-zag merge (start "new" marbl_dev branch)
+#. `marbl_dev_n85 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n85_cesm_pop_2_1_20180419/>`_ -- bring in latest trunk (April 19)
 
 ****
 
