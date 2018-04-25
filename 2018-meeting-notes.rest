@@ -9,8 +9,10 @@ MARBL releases will be numbered ``X.Y.Z``, where ``X`` is the science version nu
 MARBL development will add a forth digit with the beta prefix, and the location of this digit indicates what tag is being developed:
 
 * ``X.Y.Z.betaN1`` is developing the patch release ``X.Y.Z``
-* ``X.Y.betaN1.N2`` is developing the API release ``X.Y.0``; all ``X.Y.betaN1.*`` tags share the same API
-* ``X.betaN1.N2.N3`` is developing the science release ``X.0.0``; all ``X.betaN1.N2.*`` tags share the same API
+* ``X.Y.betaN1.N2`` is developing the API release ``X.Y.0``; all tags where ``N1`` is the same share the same API
+* ``X.betaN1.N2.N3`` is developing the science release ``X.0.0``; all tags where ``N1`` and ``N2`` are the same share the same API
+
+We will have a very broad definition of API.
 
 ****
 
