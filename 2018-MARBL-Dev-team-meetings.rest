@@ -5,7 +5,7 @@ May 2, 2018
 General discussion
 ------------------
 
-#. 
+#. At CSEG meeting on April 30, Mariana talked about possibility of CESM adopting entirely-open development... she's joining us to talk about implication this has to MARBL's `proposed development process <https://github.com/NCAR/MARBL/wiki/2018-meeting-notes#april-10-2018>`_
 
 MARBL Software Updates
 ----------------------
@@ -15,12 +15,14 @@ MARBL Software Updates
    * Make the threshold when ``caco3_bury_thres_opt = 'omega_calc'`` tunable
    * Raise ``Jint_Ctot_thres_molpm2pyr`` from 1e-10 to 1e-9
 
+#. `marbl0.28.10 <https://github.com/NCAR/MARBL/releases/tag/marbl0.28.10>`_: introduce ``DOP_loss_P_bal`` to account for lost ``P`` when ``POP%prod`` is negative (since setting ``POP%prod = 0`` without accounting for it elsewhere violates mass balance)
+
 POP Software Updates
 --------------------
 
 #. `marbl_dev_n86 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n86_cesm_pop_2_1_20180419/>`_: bump MARBL to 0.28.9, clean up ``build-namelist``
-#. [not made yet] `marbl_dev_n87 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n87_cesm_pop_2_1_20180419/>`_: bump MARBL up to 0.28.10 (negative ``POP%prod`` pulls from ``DOP``)
-#. [not made yet] New trunk tag 
+#. `marbl_dev_n87 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n87_cesm_pop_2_1_20180419/>`_: bump MARBL up to 0.28.10 (negative ``POP%prod`` pulls from ``DOP``)
+#. `cesm_pop_2_1_20180427 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180427/>`_: merge ``marbl_dev_n87`` onto trunk
    ```
 PENULTIMATE MARBL UPDATE BEFORE CESM 2 CODE FREEZE
 
