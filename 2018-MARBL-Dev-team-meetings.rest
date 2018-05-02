@@ -5,7 +5,10 @@ May 2, 2018
 General discussion
 ------------------
 
-#. At CSEG meeting on April 30, Mariana talked about possibility of CESM adopting entirely-open development... she's joining us to talk about implication this has to MARBL's `proposed development process <https://github.com/NCAR/MARBL/wiki/2018-meeting-notes#april-10-2018>`_
+#. At CSEG meeting on April 30, Mariana talked about possibility of CESM adopting entirely-open development... she's joining us to talk about implication this has to MARBL's proposed development process
+
+   * We first talked about this in a `previous meeting <https://github.com/NCAR/MARBL/wiki/2018-meeting-notes#april-10-2018>`_
+   * Details in `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_
 
 MARBL Software Updates
 ----------------------
