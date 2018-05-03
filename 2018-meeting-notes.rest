@@ -1,3 +1,19 @@
+===========
+May 2, 2018
+===========
+
+Discussed potential release paths for two different options:
+
+#. private development repo + public release repo [we have been talking about keeping development private because we are not comfortable with users relying on un-vetted science]
+#. public development and release (two ways to implement)
+
+   #. one repository (``master`` branch for releases, and a ``dev`` branch for development)
+   #. two different repositories (separate development repository that is public, but releases would be mirrored in a separate repository without any of the development branches or tags)
+
+We will need to figure this out soon (between May 11 code freeze and June 1 CESM release)
+
+****
+
 ==============
 April 24, 2018
 ==============
