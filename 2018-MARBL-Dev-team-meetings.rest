@@ -18,7 +18,17 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Upcoming POP trunk tag (still need riverine files)
+
+```
+FINAL MARBL UPDATES FOR CESM 2 CODE FREEZE
+
+Definitely going in:
+-- fix bug where initializing base tracers and ciso tracers from different restart files breaks running means
+-- Add new MARBL diagnostic (calcToFloor)
+-- build-namelist only calls xmlchange for CPL_I2O_PER_CAT if value doesn't match what is in env_build.xml
+-- New riverine forcing files for gx3v7 (to go with new maps)
+```
 
 ****
 
