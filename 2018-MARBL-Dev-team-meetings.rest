@@ -10,6 +10,15 @@ General discussion
    * We first talked about this in a `previous meeting <https://github.com/NCAR/MARBL/wiki/2018-meeting-notes#april-10-2018>`_
    * Details in `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_
 
+#. Documentation
+
+   * Keith pointed out that current use of `github pages <https://marbl-ecosys.github.io>`_ doesn't provide an easy mechanism for publishing multiple versions of documentation at once (we need a page for MARBL in CESM 2.0, MARBL in CESM 2.1, MARBL v1.0.0, etc)
+   * I talked to Bill Sacks:
+
+     #. CTSM is relying on many subdirectories in a single ``master`` branch of github pages repository
+     #. `Read the Docs <https://readthedocs.org/>`_ should do what we want
+     #. CTSM is not using RtD because of limitation in build time (CTSM tech note takes ~1 hr to build and that's right around the RtD limit)
+
 MARBL Software Updates
 ----------------------
 
