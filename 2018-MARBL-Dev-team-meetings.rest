@@ -1,3 +1,27 @@
+============
+May 15, 2018
+============
+
+General discussion
+------------------
+
+#. CESM workshop: a couple of questions
+
+   * The BGCWG meeting is going to be focused on land, right? Ocean BGC talks are in the OMWG section?
+   * OMWG and SEWG meet at same time, so I can't give two talks. Maybe one talk and one poster? (I was thinking OMWG poster with instructions on modifying BGC diagnostic output would be a good reference to for people to look back on.) Another option would be to give an OMWG talk and nothing at SEWG.
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ===========
 May 8, 2018
 ===========
