@@ -9,16 +9,31 @@ General discussion
 
    * The BGCWG meeting is going to be focused on land, right? Ocean BGC talks are in the OMWG section?
    * OMWG and SEWG meet at same time, so I can't give two talks. Maybe one talk and one poster? (I was thinking OMWG poster with instructions on modifying BGC diagnostic output would be a good reference to for people to look back on.) Another option would be to give an OMWG talk and nothing at SEWG.
+#. We still need a plan for releases, which means deciding on public / private development. If we go public development, what if "master" branch is named ``vetted-science`` (default when you clone the repository) and then ``development`` is the main branch for development?
+
+   * Releases would all be on ``vetted-science``, while beta tags would point to ``development``
+   * We could create release branches as needed -- initially CESM 2.0 would point to the ``cesm2.0-v1.0.beta01`` tag of ``vetted-science``, but the ``cesm2.0-rel`` branch can be made in the future if we need ``cesm2.0-v1.0.beta01-patch01`` down the line.
 
 MARBL Software Updates
 ----------------------
 
-#. 
+#. `marbl0.29.0 <https://github.com/NCAR/MARBL/releases/tag/marbl0.29.0>`_: add ``calcToFloor`` diagnostic
+#. I missed getting `#109 <https://github.com/NCAR/MARBL/issues/109>`_ (CISO scale factor) into CESM 2. Known issue? Ask Mariana / Gokhan about updating in a release tag?
 
 POP Software Updates
 --------------------
 
-#. 
+#. `cesm_pop_2_1_20180514 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20180514/>`_: bring latest MARBL developments onto the trunk
+   ```
+-- fix bug where initializing base tracers and ciso tracers from different restart files breaks running means
+-- Add new MARBL diagnostic (calcToFloor)
+-- build-namelist only calls xmlchange for CPL_I2O_PER_CAT if value doesn't match what is in env_build.xml
+-- New riverine forcing files for gx3v7 (to go with new maps)
+-- Better PE layout on hobart (gx3v7 uses 24 cores, which is only half a node)
+-- Add hobart_nag test to prealpha
+-- Add gx1v7 test to aux_pop_MARBL on hobart
+   ```
+#. `marbl_dev_n93 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n93_cesm_pop_2_1_20180514/>`_: identical to above trunk tag
 
 ****
 
