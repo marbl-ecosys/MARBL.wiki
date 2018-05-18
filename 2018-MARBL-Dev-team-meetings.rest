@@ -1,4 +1,47 @@
 ============
+May 22, 2018
+============
+
+General discussion
+------------------
+
+#. Things we need for the CESM 2.0 release
+
+   * Migrate to public repo
+
+     #. Make NCAR/MARBL public (will `lock existing private forks <https://help.github.com/articles/what-happens-to-forks-when-a-repository-is-deleted-or-changes-visibility/#changing-a-private-repository-to-a-public-repository>`_; what happens if we make forks public and then make NCAR/MARBL public?)
+     #. Transfer NCAR/MARBL to marbl-ecosys (will `maintain forks <https://help.github.com/articles/about-repository-transfers/#whats-transferred-with-a-repository>`_)
+
+   * Well-defined workflow for adding new code to the repository
+
+     * I'd like the workflow to be outlined on a wiki page, much like `the steps to accept a pull request <How-the-Gatekeeper-accepts-the-pull-request>`_ (which will also need to be updated to account for new workflow)
+     * Instructions may include some flow-charts from `the workflow jupyter notebook <https://github.com/mnlevy1981/MARBL-workflow/blob/master/MARBL%20workflow.ipynb>`_
+
+   * Well-defined tag name convention
+
+     * In progress in `google doc <https://docs.google.com/document/d/1m2jAbJ77rdbsLEED5FKFZ8P1rb3GZ40WlE_SGl1_qWY/edit>`_
+
+   * Documentation
+
+     * Make sure what exists on current documentation page is accurate
+     * Make sure all critical features are documented
+     * Host our sphinx documentation on `Read The Docs <https://readthedocs.org>`_
+
+   * POP release tag that points to new repository
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+============
 May 15, 2018
 ============
 
