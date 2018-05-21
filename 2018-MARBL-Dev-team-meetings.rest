@@ -9,6 +9,9 @@ General discussion
 
    * Migrate to public repo
 
+     #. Inform users of the changes listed below! (email everyone? Should we start a marbl-dev mailing list?)
+     #. Rename ``master`` branch as ``development``. Also, create a ``stable`` branch from the ``marbl0.29.0`` tag and make a new ``v1.0-beta01`` tag at that point.
+     #. Procedure for `release notes <https://github.com/NCAR/MARBL/releases>`_? I don't think we want full release notes for every development tag we make, but we do need a way to track changes between development tags. Maybe we want to introduce a change log? It could be in the repository or just a separate wiki page. (After we have saved the info from existing release notes, I think we want to delete them and then add a single note for ``v1.0-beta01``.
      #. Make NCAR/MARBL public (will `lock existing private forks <https://help.github.com/articles/what-happens-to-forks-when-a-repository-is-deleted-or-changes-visibility/#changing-a-private-repository-to-a-public-repository>`_; what happens if we make forks public and then make NCAR/MARBL public?)
      #. Transfer NCAR/MARBL to marbl-ecosys (will `maintain forks <https://help.github.com/articles/about-repository-transfers/#whats-transferred-with-a-repository>`_)
 
