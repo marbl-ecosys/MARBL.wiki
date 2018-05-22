@@ -1,3 +1,40 @@
+============
+May 15, 2018
+============
+
+Lots of discussion on branching and tagging. We want a long-lived ``stable`` branch (default when cloning repository), and GCM-specific releases will also have branches that start from a commit on ``stable``.
+
+```
+stable      | cesm2.0     | cesm 2.1
+----------------------------------------
+v1.0.beta01 | cesm2.0_n00 |
+v1.0.beta02 | cesm2.0_n01 |
+v1.0.beta03 |             | cesm2.1_n00
+            | cesm2.0_n02 |
+v1.0.0      |             |
+```
+
+Things we need before going public:
+
+#. License
+#. Accurate documentation
+
+Soon after going public:
+
+#. `TravisCI <https://travis-ci.org/>`_ for testing (python at least) as part of pull request
+#. `ReadtheDocs <>`_ for documentation (want to have multiple versions of documentation available)
+
+We definitely want to use the marbl-ecosys organization rather than just making NCAR/MARBL public (so make NCAR/MARBL public and then transfer)
+
+
+===========
+May 8, 2018
+===========
+
+Discussion around the idea of going public for development -- would we still have separate development and release repositories? Consensus was no, have a single repository that come up with a branch / tag naming convention that (a) gives the user the latest release code by default, and (b) makes it clear that a user is switching to development code.
+
+Also, an open question: do we want the latest release to be able to run with the same scientific configuration as old releases? E.g. should v2.0.0 be able to generate v1.0.0-esque solutions?
+
 ===========
 May 2, 2018
 ===========
