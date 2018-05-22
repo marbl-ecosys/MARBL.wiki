@@ -22,7 +22,7 @@ Things we need before going public:
 Soon after going public:
 
 #. `TravisCI <https://travis-ci.org/>`_ for testing (python at least) as part of pull request
-#. `ReadtheDocs <https://readthedocs.org/>`_ for documentation (want to have multiple versions of documentation available)
+#. `Read the Docs <https://readthedocs.org/>`_ for documentation (want to have multiple versions of documentation available)
 
 We definitely want to use the marbl-ecosys organization rather than just making NCAR/MARBL public (so make NCAR/MARBL public and then transfer)
 
