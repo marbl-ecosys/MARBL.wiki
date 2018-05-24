@@ -1,4 +1,14 @@
 ============
+May 22, 2018
+============
+
+Mike will send everyone with read access to NCAR/MARBL an email informing them of the move to public development and the marbl-ecosys/MARBL repository. Email will go out May 23, and the move to the marbl-ecosys organization will hopefully happen on May 29.
+
+Maintaining a ChangeLog for the development tags is not necessary - developers should be able to rely on ``git diff`` to see what changed between two tags and ``git log`` to see the first tag that contains a specific commit. Moving forward, the metadata Mike was putting in the "release notes" for development tags will go in the commit message when merging a branch onto ``development``. Release notes will only be used for tags on ``stable`` or on release branches.
+
+The frequency of tags on ``development`` has not yet been determined. Perhaps our current "tag every pull request" method is too frequent? We will develop a rule-of-thumb to determine which pull requests should be tagged.
+
+============
 May 15, 2018
 ============
 
