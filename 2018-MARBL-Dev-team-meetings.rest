@@ -1,3 +1,26 @@
+====
+DATE
+====
+
+General discussion
+------------------
+
+#. Gokhan and Mariana - plans for CESM 2.1
+#. Documentation as part of the CESM 2.0 release -- do we need to coordinate with Alice B to get the MARBL settings file documented along side component namelists?
+#. Update on MARBL repo shift
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ============
 May 22, 2018
 ============
