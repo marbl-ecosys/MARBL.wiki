@@ -1,0 +1,178 @@
+================
+Coding Standards
+================
+
+We want the code in MARBL to look uniform across modules and we want developers to be able to easily trace calls throughout the code. This page provides a list of rules developers must follow - we will provide a tool to ensure no rules are broken, and that tool will be run on all pull requests. Pull requests will not be considered for inclusion in the main code base until they pass the following checks.
+
+Note: these rules are based on comments made in issues `#87 <https://github.com/marbl-ecosys/MARBL/issues/87>`_ and `#139 <https://github.com/marbl-ecosys/MARBL/issues/139>`_. Also, this is written with the Fortran code in mind, but we will also come up with similar requirements for python code.
+
+General Formatting
+------------------
+
+#. Indentation
+
+   * No hard tabs
+   * Indentation should be 3 spaces
+   * Indent ``associate`` statements!
+
+#. Even though Fortran is case-insensitive, be sure to use the same case for all references to variables, subroutines, etc 
+
+#. Every module should have a module-level ``implicit none`` statement, so there should not be any at the subroutine-level
+
+#. Lines should not exceed 120 characters (not including continuation character)
+
+   * Continuation characters should be one space after the final character of the line, not necessarily in column 122
+   * Continuation lines should be indented 5 spaces from the beginning of the call
+
+#. Visual dividers, such as between subroutine definitions, should be ``!`` followed by 76 ``*`` (with three-space indenting, the last ``*`` should be in column 80):
+
+   ```
+   end subroutine foo
+
+   !****************************************************************************
+
+   subroutine bar()
+   ```
+
+   * There should be a similar divider between the last subroutine and the ``end module`` statement
+
+   ```
+   end subroutine foo
+
+   !****************************************************************************
+
+end module bar
+   ```
+
+#. Use ``'`` instead of ``"`` around all strings
+
+#. Put a space in all ``end`` statements: ``end if`` rather than ``endif``
+
+Variable Declarations
+---------------------
+
+#. Variable declarations may have multiple variables in a single line, but should never use a continuation character
+
+   Allowed:
+   ```
+integer :: var1, var2, var3
+integer :: var4, var5, var6
+   ```
+
+   Not allowed:
+   ```
+integer :: var1, var2, var3, &
+     var4, var5, var6
+   ```
+
+#. Do not use the ``dimension`` attribute for declaring arrays
+
+   Allowed:
+   ```
+integer :: array(5)
+   ```
+
+   Not allowed:
+   ```
+integer, dimension(5) :: array
+   ```
+
+#. Aligning variable declarations
+
+   * vertically align text for similar attributes (but not for commas)
+
+     ```
+   integer,  allocatable, intent(in)  :: vector1(:)
+   real(r8), allocatable, intent(out) :: array1(:,:)
+     ```
+
+#. Do not explicitly declare array lengths for subroutine arguments
+
+   Allowed:
+   ```
+integer, intent(in) :: array(:)
+   ```
+
+   Not allowed:
+   ```
+integer, intent(in) :: array(5)
+   ```
+
+#. Variables should be named using ``CamelCase`` rather than ``separated_by_underscores``
+
+Associate statements
+--------------------
+
+#. Associate statements should only contain one variable per line, and none on the first or last line (unless there is just one variable association)
+
+   ```
+associate(&
+     var1 => variable1, &
+     var2 => variable2, &
+     var3 => variable3 &
+     )
+   ```
+
+#. Explicitly show array dimensions in associate statement
+
+   ```
+associate(&
+     var1 => variable1, &
+     vec1 => vector1(:), &
+     arr1 => array1(:,:,k) &
+     )
+   ```
+
+Subroutines
+-----------
+
+#. Subroutine calls should only contain one variable per line, and none on the first or last line (unless there is a single argument)
+
+   ```
+call some_subroutine(&
+     var1, &
+     var2, &
+     var3 &
+     )
+   ```
+
+#. Arguments should be organized such that all ``intent(in)``s come first, followed by ``intent(inout)``s and finally ``intent(out)``s
+
+   * Obviously optional arguments come last, but they should also be organized in this manner
+   * Exception: ``marbl_status_log`` is always ``intent(inout)`` but should be the last argument (not counting optional arguments)
+
+#. Subroutine definitions should only contain one variable per line, and none on the first or last line (unless there is a single argument)
+
+   ```
+subroutine some_subroutine(&
+     var1, &
+     var2, &
+     var3 &
+     )
+   ```
+
+Use statements
+--------------
+
+#. ``use`` statements may have multiple variables in a single line, but should never use a continuation character
+
+   Allowed:
+   ```
+use some_module, only : var1, var2, var3
+use some_module, only : var4, var5, var6
+   ```
+
+   Not allowed:
+   ```
+use some_module, only : var1, var2, var3, &
+     var4, var5, var6
+   ```
+
+#. ``use`` statements should only appear at the module level if they are needed by module variables (e.g. kind numbers, derived types), otherwise they should be used in at the subroutine-level.
+
+   Note that this may mean many subroutines in a module use the same variable from another module. That seems like a reasonable trade-off for the ease with which we can move subroutines between modules
+
+Logical comparisons
+-------------------
+
+#. Use ``.[word].`` operators instead of symbolic operators (``.eq.`` instead of ``==``, ``.and.`` instead of ``&&``, etc)
