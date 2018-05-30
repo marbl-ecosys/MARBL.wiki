@@ -1,4 +1,30 @@
 ============
+June 5, 2018
+============
+
+General discussion
+------------------
+
+#. `Strawman set of rules <https://github.com/marbl-ecosys/MARBL/wiki/Code-Formatting-Rules-(STRAWMAN)>`_ for coding standards
+
+   * Will make a bunch of issue tickets once we nail down requirements
+
+#. Some existing tickets fall into bit-for-bit code clean-up, added to "CESM 2.1" column of `MARBL 1.0.0 Release  <https://github.com/marbl-ecosys/MARBL/projects/2>`_ project
+
+MARBL Software Updates
+----------------------
+
+#. Public code, new organization
+#. Github pages forwards to `Read the Docs! <http://marbl-ecosys.github.io/>`_
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+============
 May 29, 2018
 ============
 
