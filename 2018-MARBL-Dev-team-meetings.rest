@@ -17,6 +17,9 @@ MARBL Software Updates
 #. Public code, new organization
 #. Github pages forwards to `Read the Docs! <http://marbl-ecosys.github.io/>`_
 
+   * Also walk through local copy before pushing
+   * Is a single ``cesm2.0`` version enough? Or should we tag each version of MARBL that appears in a CESM 2.0.Z release?
+
 POP Software Updates
 --------------------
 
