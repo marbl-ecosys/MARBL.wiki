@@ -18,7 +18,7 @@ MARBL Software Updates
 #. Github pages forwards to `Read the Docs! <http://marbl-ecosys.github.io/>`_
 
    * Is a single ``cesm2.0`` version enough? Or should we tag each version of MARBL that appears in a CESM 2.0.Z release?
-   * Also walk through local copy before pushing
+   * Also walk through `branch version <https://marbl-levy.readthedocs.io/en/enhancement-improve_documentation/>`_ before pushing
 
 POP Software Updates
 --------------------
