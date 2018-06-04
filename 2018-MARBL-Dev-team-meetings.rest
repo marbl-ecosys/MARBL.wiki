@@ -11,6 +11,8 @@ General discussion
 
 #. Some existing tickets fall into bit-for-bit code clean-up, added to "CESM 2.1" column of `MARBL 1.0.0 Release  <https://github.com/marbl-ecosys/MARBL/projects/2>`_ project
 
+#. Working on the auto-generated documentation of MARBL settings file (for CESM 2.0 web page)
+
 MARBL Software Updates
 ----------------------
 
