@@ -26,7 +26,8 @@ POP Software Updates
 --------------------
 
 #. Alper updated the trunk and release branch to get MARBL from our public repo
-#. Despite an email stating noon on June 6 as deadline for non-source code (documentation) updates, yesterday CSEG meeting declared release code frozen except for CIME bugfixes and possibly a CLM / DART bugfix
+#. Despite an email stating noon on June 6 as deadline for non-source code (documentation) updates, the release code was declared frozen (except for CIME bugfixes and possibly a CLM / DART bugfix) at June 4 CSEG meeting... so any changes now will end up in CESM 2.0.1
+   * On plus side, documentation will end up live on webpage as soon as we push it to github
 
 ****
 
