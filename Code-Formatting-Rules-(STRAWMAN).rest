@@ -12,7 +12,7 @@ General Formatting
 #. Indentation
 
    * No hard tabs
-   * Indentation should be 3 spaces
+   * Indentation should be 2 spaces
    * Indent ``associate`` statements!
 
 #. Even though Fortran is case-insensitive, be sure to use the same case for all references to variables, subroutines, etc 
