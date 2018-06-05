@@ -25,7 +25,8 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. 
+#. Alper updated the trunk and release branch to get MARBL from our public repo
+#. Despite an email stating noon on June 6 as deadline for non-source code (documentation) updates, yesterday CSEG meeting declared release code frozen except for CIME bugfixes and possibly a CLM / DART bugfix
 
 ****
 
