@@ -8,7 +8,7 @@ General discussion
 #. Documentation
 
    * Read The Docs with imperfect (ad-free) sphinx theme vs hosting on github pages with ``sphinx_rtd_theme``
-   * Note: I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, no response
+   * Note: I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, talked to him on Monday... there is an `open PR <https://github.com/rtfd/sphinx_rtd_theme/pull/438>`_ to update the RTD theme to allow the dropdown version number, and he sent me the necessary update
 
 MARBL Software Updates
 ----------------------
