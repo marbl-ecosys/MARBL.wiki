@@ -2,7 +2,7 @@
 June 5, 2018
 ============
 
-Keith and Mike talked about coding requirements, and Mike will update the `strawman rules <../Code-Formatting-Rules-(STRAWMAN)>`_ based on some comments. Also looked through the MARBL documentation for CESM 2.0 and cleaned up quite a bit of it.
+Keith and Mike talked about coding requirements, and Mike will update the `strawman rules <Code-Formatting-Rules-(STRAWMAN)>`_ based on some comments. Also looked through the MARBL documentation for CESM 2.0 and cleaned up quite a bit of it.
 
 ============
 May 29, 2018
