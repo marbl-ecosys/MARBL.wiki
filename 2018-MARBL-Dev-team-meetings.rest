@@ -1,3 +1,28 @@
+=============
+June 13, 2018
+=============
+
+General discussion
+------------------
+
+#. Documentation
+
+   * Read The Docs with imperfect (ad-free) sphinx theme vs hosting on github pages with ``sphinx_rtd_theme``
+   * Note: I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, no response
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. I want to make a new CESM 2.0 release tag with updated documentation and fix to support python3, but waiting to figure out sphinx theme issue
+#. Latest CESM 2.0 release tag will also be starting point for CESM 2.1 release branch
+
+****
+
 ============
 June 5, 2018
 ============
