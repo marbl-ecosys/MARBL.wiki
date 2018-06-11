@@ -1,4 +1,22 @@
 ============
+June 5, 2018
+============
+
+Keith and Mike talked about coding requirements, and Mike will update the `strawman rules <../Code-Formatting-Rules-(STRAWMAN)>`_ based on some comments. Also looked through the MARBL documentation for CESM 2.0 and cleaned up quite a bit of it.
+
+============
+May 29, 2018
+============
+
+Gokhan and Mariana shared timeline for CESM 2.1 -- we were worried about MARBL development stalling, but CESM 2.1 release window is pretty short (mid- or late-September). Also talked about MARBL documentation for CESM 2.0, and Mike will work with Alice B to get that up and running.
+
+To-do:
+
+* clean up developer's guide prior to CESM 2.0 release
+* break up generic "code clean-up" issues into discrete individual tickets
+* Look into TravisCI to enforce code consistency
+
+============
 May 22, 2018
 ============
 
