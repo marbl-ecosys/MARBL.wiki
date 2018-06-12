@@ -56,8 +56,6 @@ end module bar
 
 #. Use ``'`` instead of ``"`` around all strings
 
-#. Put a space in all ``end`` statements: ``end if`` rather than ``endif``
-
 Variable Declarations
 ---------------------
 
