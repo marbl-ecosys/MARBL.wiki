@@ -106,7 +106,20 @@ integer, intent(in) :: array(:)
 integer, intent(in) :: array(5)
    ```
 
-#. Variables should be named using ``CamelCase`` rather than ``separated_by_underscores``
+#. Alwaya specify a ``kind`` number for real variables, but omit the ``kind=`` prefix:
+
+   ```
+  real(r8) :: real_var
+   ```
+
+   * Floating point numeric constants need kind specifier: ``1.0_r8``, not just ``1.0``
+   * Strings should be declared with the explicit ``len=`` prefix:
+
+     ```
+  character(len=char_len) :: string_var
+     ```
+
+#. Variables and subroutines should be named using ``snake_case``, not ``CamelCase``
 
 Associate statements
 --------------------
