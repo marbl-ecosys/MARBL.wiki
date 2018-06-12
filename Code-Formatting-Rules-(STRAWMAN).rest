@@ -9,40 +9,50 @@ Note: these rules are based on comments made in issues `#87 <https://github.com/
 General Formatting
 ------------------
 
-#. Indentation
+#. White space / Indentation
 
    * No hard tabs
    * Indentation should be 2 spaces
    * Indent contents of ``associate`` blocks
+   * Continuation lines should be indented 5 spaces from the beginning of the call
+   * No trailing white space
+   * Spaces on both sides of operators (``c = a + b``, not ``c=a+b``). EXCEPTION: no space around ``=`` for named arguments in function call: ``call foo(bar=4)``
+   * Spaces after all commas (multiple arguments to functions, ``do`` loops, etc)
+   * Spaces in all ``end`` lines: ``end module``, ``end if``, etc
+   * Spaces in ``else *`` statements: ``else if`` and ``else where``
 
 #. Even though Fortran is case-insensitive, be sure to use the same case for all references to variables, subroutines, etc 
 
 #. Every module should have a module-level ``implicit none`` statement, so there should not be any at the subroutine-level
 
-#. Lines should not exceed 120 characters (not including continuation character)
+#. Lines should not exceed 120 characters, not including continuation character
 
-   * Continuation characters should be one space after the final character of the line, not necessarily in column 122
-   * Continuation lines should be indented 5 spaces from the beginning of the call
+   * Continuation characters should be one space after the final character of the line (not necessarily in column 122)
+   * This includes comments!
 
-#. Visual dividers, such as between subroutine definitions, should be ``!`` followed by 76 ``*`` (with three-space indenting, the last ``*`` should be in column 80):
+#. Visual dividers:
+
+   * Between subroutine definitions, divider should be ``!`` followed by 77 ``*`` (with two-space indenting, the last ``*`` should be in column 80):
 
    ```
-   end subroutine foo
+  end subroutine foo
 
-   !****************************************************************************
+  !*****************************************************************************
 
-   subroutine bar()
+  subroutine bar()
    ```
 
    * There should be a similar divider between the last subroutine and the ``end module`` statement
 
    ```
-   end subroutine foo
+  end subroutine foo
 
-   !****************************************************************************
+  !*****************************************************************************
 
 end module bar
    ```
+
+   * Dividers inside functions and subroutines should use the same definition: ``!`` in the correct column given the current indentation, and the last ``*`` in column 80.
 
 #. Use ``'`` instead of ``"`` around all strings
 
