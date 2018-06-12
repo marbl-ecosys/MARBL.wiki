@@ -13,13 +13,14 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. 
+#. Testing via `Travis CI <https://travis-ci.org/marbl-ecosys/MARBL>`_ seems to be working
 
 POP Software Updates
 --------------------
 
 #. I want to make a new CESM 2.0 release tag with updated documentation and fix to support python3, but waiting to figure out sphinx theme issue
-#. Latest CESM 2.0 release tag will also be starting point for CESM 2.1 release branch
+#. After making one more CESM 2.0 release tag, we can start focusing on CESM 2.1
+#. Keith: best way forward with global sums / open-ocean sums
 
 ****
 
