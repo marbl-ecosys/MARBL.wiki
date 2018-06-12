@@ -2,14 +2,14 @@
 Coding Standards
 ================
 
-We want the code in MARBL to look uniform across modules and we want developers to be able to easily trace calls throughout the code. This page provides a list of rules developers must follow - we will provide a tool to ensure no rules are broken, and that tool will be run on all pull requests. Pull requests will not be considered for inclusion in the main code base until they pass the following checks.
+We want the code in MARBL to look uniform across modules and we want developers to be able to easily trace calls throughout the code. This page provides a list of rules developers must follow - we will provide a tool to ensure no rules are broken (or at least to check the "easy to check" rules), and that tool will be run on all pull requests. Pull requests will not be considered for inclusion in the main code base until they pass the following checks.
 
 Note: these rules are based on comments made in issues `#87 <https://github.com/marbl-ecosys/MARBL/issues/87>`_ and `#139 <https://github.com/marbl-ecosys/MARBL/issues/139>`_. Also, this is written with the Fortran code in mind, but we will also come up with similar requirements for python code.
 
 General Formatting
 ------------------
 
-#. White space / Indentation
+#. White space and indentation
 
    * No hard tabs
    * Indentation should be 2 spaces
@@ -21,7 +21,9 @@ General Formatting
    * Spaces in all ``end`` lines: ``end module``, ``end if``, etc
    * Spaces in ``else *`` statements: ``else if`` and ``else where``
 
-#. Even though Fortran is case-insensitive, be sure to use the same case for all references to variables, subroutines, etc 
+#. Even though Fortran is case-insensitive, be sure to use the same case for all references to variables, subroutines, etc
+
+#. Fortran intrinsics should be in all lowercase: ``implicit none``, ``sqrt(...)``, ``null()``, etc
 
 #. Every module should have a module-level ``implicit none`` statement, so there should not be any at the subroutine-level
 
@@ -147,30 +149,26 @@ associate(&
 Subroutines
 -----------
 
-#. Subroutine calls should only contain one variable per line, and none on the first or last line (unless there is a single argument)
-
-   ```
-call some_subroutine(&
-     var1, &
-     var2, &
-     var3 &
-     )
-   ```
-
 #. Arguments should be organized such that all ``intent(in)``s come first, followed by ``intent(inout)``s and finally ``intent(out)``s
 
    * Obviously optional arguments come last, but they should also be organized in this manner
    * Exception: ``marbl_status_log`` is always ``intent(inout)`` but should be the last argument (not counting optional arguments)
 
-#. Subroutine definitions should only contain one variable per line, and none on the first or last line (unless there is a single argument)
+#. Subroutine definitions and subroutine calls should use the same formatting for line breaks in the argument list:
 
    ```
-subroutine some_subroutine(&
-     var1, &
-     var2, &
-     var3 &
-     )
+subroutine some_subroutine(var1, var2, &
+     var3, var4)
    ```
+
+should be called with
+
+   ```
+call some_subroutine(var1, var2, &
+     var3, var4)
+   ```
+
+#. When feasible, a subroutine with array arguments should also take the array length as an ``intent(in)``. Declaring arguments to be dimension ``(:)`` is allowed as a last resort but discouraged.
 
 Use statements
 --------------
@@ -196,4 +194,4 @@ use some_module, only : var1, var2, var3, &
 Logical comparisons
 -------------------
 
-#. Use ``.[word].`` operators instead of symbolic operators (``.eq.`` instead of ``==``, ``.and.`` instead of ``&&``, etc)
+#. Use symbols instead of ``.[word].`` operators for numerical comparisons: `` >= `` rather than `` .ge. ``, `` == `` rather than `` .eq. ``, etc.
