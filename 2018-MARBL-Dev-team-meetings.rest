@@ -17,6 +17,7 @@ MARBL Software Updates
 ----------------------
 
 #. Testing via `Travis CI <https://travis-ci.org/marbl-ecosys/MARBL>`_ seems to be working
+#. I still need to send email out to development mailing list
 
 POP Software Updates
 --------------------
