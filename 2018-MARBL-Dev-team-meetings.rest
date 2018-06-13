@@ -7,8 +7,11 @@ General discussion
 
 #. Documentation
 
-   * `Read The Docs with imperfect (ad-free) sphinx theme <https://marbl-levy.readthedocs.io/en/enhancement-no-rtd-ads2/>`_ vs `hosting on github pages <http://marbl-ecosys.github.io/>`_ with ``sphinx_rtd_theme``
-   * Note: I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, talked to him on Monday... there is an `open PR <https://github.com/rtfd/sphinx_rtd_theme/pull/438>`_ to update the RTD theme to allow the dropdown version number, and he sent me the necessary update
+   * I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, talked to him on Monday... there is an `open PR <https://github.com/rtfd/sphinx_rtd_theme/pull/438>`_ to update the RTD theme to allow the dropdown version number, and he sent me the necessary update
+   * `Read The Docs with imperfect (ad-free) sphinx theme <https://marbl-levy.readthedocs.io/en/enhancement-no-rtd-ads2/>`_ vs `hosting on github pages <http://marbl-ecosys.github.io/>`_ with ``sphinx_rtd_theme``; downsides to hosting ourselves:
+
+     #. Extra work to manage the `repo containing different versions <https://github.com/marbl-ecosys/marbl-ecosys.github.io>`_ (vs RTD auto-generating the documentation for us)
+     #. Using an older version of the RTD theme until the above-mentioned pull request is accepted
 
 MARBL Software Updates
 ----------------------
