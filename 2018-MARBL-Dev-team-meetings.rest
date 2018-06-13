@@ -5,6 +5,11 @@ June 13, 2018
 General discussion
 ------------------
 
+#. Upcoming meeting dates
+
+   * No meeting next week (CESM workshop)
+   * Skip next week? Reschedule for Monday (June 25)? Mike out Tues - Fri
+
 #. Documentation
 
    * I called Ryan May (`MetPy <https://unidata.github.io/MetPy/latest/>`_, `siphon <https://unidata.github.io/siphon/latest/>`_) on Friday, talked to him on Monday... there is an `open PR <https://github.com/rtfd/sphinx_rtd_theme/pull/438>`_ to update the RTD theme to allow the dropdown version number, and he sent me the necessary update
