@@ -11,7 +11,7 @@ General discussion
    * `Read The Docs with imperfect (ad-free) sphinx theme <https://marbl-levy.readthedocs.io/en/enhancement-no-rtd-ads2/>`_ vs `hosting on github pages <http://marbl-ecosys.github.io/>`_ with ``sphinx_rtd_theme``; downsides to hosting ourselves:
 
      #. Extra work to manage the `repo containing different versions <https://github.com/marbl-ecosys/marbl-ecosys.github.io>`_ (vs RTD auto-generating the documentation for us)
-     #. Using an older version of the RTD theme until the above-mentioned pull request is accepted
+     #. Using an older version of the RTD theme (0.2.5b1; current is 0.4.0 and I think conda provides 0.3.1?) until the above-mentioned pull request is accepted
 
 MARBL Software Updates
 ----------------------
