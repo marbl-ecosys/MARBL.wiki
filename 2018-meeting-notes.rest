@@ -1,3 +1,9 @@
+=============
+June 13, 2018
+=============
+
+We will host the documentation on github pages, renaming ``sphinx_requirements.txt`` to ``py_requirements.txt`` and making sure we pull in correct version of the theme. Also, Travis CI can run ``pip install -r docs/py_requirements.txt`` so we can test the documentation built as part of our continuous integration. This means accepting `#284 <https://github.com/marbl-ecosys/MARBL/pull/284>`_ and closing `#285 <https://github.com/marbl-ecosys/MARBL/pull/285>`_.
+
 ============
 June 5, 2018
 ============
