@@ -1,3 +1,28 @@
+=============
+July 10, 2018
+=============
+
+General discussion
+------------------
+
+#. Catch-up since it's been 4 weeks since last meeting
+#. State of CESM 2.1 spin-up?
+
+MARBL Software Updates
+----------------------
+
+#. A couple of PRs are ready
+
+   * `#297 <https://github.com/marbl-ecosys/MARBL/pull/297>`_ provides mechanism for multiple default settings files
+   * `#296 <https://github.com/marbl-ecosys/MARBL/pull/296>`_ is a small update to account for changes to the hobart modules (stand-alone driver scripts load the same modules as CESM 2.0.1; the modules from 2.0.0 have been removed)
+
+POP Software Updates
+--------------------
+
+#. There are some POP changes corresponding to #297 above
+
+****
+
 ===========
 No Meetings
 ===========
