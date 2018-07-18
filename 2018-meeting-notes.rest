@@ -1,4 +1,12 @@
 =============
+July 10, 2018
+=============
+
+Once the CMIP6 tunings are finished, those will get merged onto MARBL's ``development`` and POP's ``trunk``. `#297 <https://github.com/marbl-ecosys/MARBL/pull/297>`_ will go on top of that.
+
+Meanwhile, Mike will work on a code consistency checker -- focus will be on the easy tests (line length, white space, etc) rather than getting bogged down by harder tests (indentation). After CMIP6 is setup and CESM 2.0 defaults are available, we'll focus on cleaning up as much code as possible ahead of the CESM 2.1 release. This puts the single time-step test on the back-burner until after the release.
+
+=============
 June 13, 2018
 =============
 
