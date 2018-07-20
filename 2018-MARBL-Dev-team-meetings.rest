@@ -19,6 +19,8 @@ General discussion
 MARBL Software Updates
 ----------------------
 
+#. `marbl0.30.0 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.30.0>`_ -- CMIP6 parameter defaults
+#. `marbl0.31.0 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.31.0>`_ -- Keep CMIP6 default values, but allow easy way to switch to CESM 2.0 defaults
 #. Using ``pylint`` to enforce python coding conventions
 
    * By default, assumes `PEP 8 <https://www.python.org/dev/peps/pep-0008/>`_ convention (PEP = Python Enhancement Proposal)... we can use it out-of-the-box or set up our own conventions
@@ -30,6 +32,9 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
+#. `cesm_pop_2_1_20180716 <https://svn-ccsm-models.cgd.ucar.edu/pop2//trunk_tags/cesm_pop_2_1_20180716>`_ -- update out-of-the-box tuning for CMIP6 (misleading name, actually made on July 19)
+#. `cesm_pop_2_1_20180720 <https://svn-ccsm-models.cgd.ucar.edu/pop2//trunk_tags/cesm_pop_2_1_20180720>`_ -- add ability to run with CESM 2.0 tuning
+#. `marbl_dev_n96 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n96_cesm_pop_2_1_20180720/>`_ -- identical to ``cesm_pop_2_1_20180720`` trunk tag.
 #. Should we fix Robert Filter bug on CESM 2.0? How about the passive tracer tavg bug? [step towards having ``OCN_BGC_CONFIG=cesm2.0`` actually match CESM 2.0 results]
 
 ****
