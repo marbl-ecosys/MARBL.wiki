@@ -25,10 +25,12 @@ MARBL Software Updates
    * `Biggest change to our code <https://www.python.org/dev/peps/pep-0008/#maximum-line-length>`_: "Limit all lines to a maximum of 79 characters" and "For flowing long blocks of text with fewer structural restrictions (docstrings or comments), the line length should be limited to 72 characters." (Though in actuality default from ``pylint`` is 100 character max...)
    * I'll talk to CIME folks about how they use this tool
 
+#. Should we fix the "`cksi` -> `cks`" bug on CESM 2.0? [step towards having ``OCN_BGC_CONFIG=cesm2.0`` actually match CESM 2.0 results]
+
 POP Software Updates
 --------------------
 
-#. 
+#. Should we fix Robert Filter bug on CESM 2.0? How about the passive tracer tavg bug? [step towards having ``OCN_BGC_CONFIG=cesm2.0`` actually match CESM 2.0 results]
 
 ****
 
