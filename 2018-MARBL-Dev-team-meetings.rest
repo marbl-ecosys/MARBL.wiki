@@ -28,6 +28,7 @@ MARBL Software Updates
    * I'll talk to CIME folks about how they use this tool
 
 #. Should we fix the "``cksi`` -> ``cks``" bug on CESM 2.0? [step towards having ``OCN_BGC_CONFIG=cesm2.0`` actually match CESM 2.0 results]
+   * Maybe have a ``lfix_known_bugs`` flag that is ``.false.`` by default to maintain consistency with the CESM 2.0 control run?
 
 POP Software Updates
 --------------------
