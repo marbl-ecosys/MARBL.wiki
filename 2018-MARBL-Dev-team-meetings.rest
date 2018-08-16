@@ -1,7 +1,50 @@
+===============
+August 16, 2018
+===============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 3 PRs since last meeting
+
+   * `#298 <https://github.com/marbl-ecosys/MARBL/pull/298>`_: code consistency tests as part of Travis CI
+   * `#302 <https://github.com/marbl-ecosys/MARBL/pull/302>`_ and `#306 <https://github.com/marbl-ecosys/MARBL/pull/306>`_: clean up all ``gfortran`` warnings, have gfortran elevate warnings -> errors (so Travis CI will fail if code mods introduce something gnu warns about). Not automated, but we're currently error-free with NAG as well -- common warning that ``nagfor`` throws and ``gfortran`` doesn't is ``use marbl_foo_mod, only : bar`` without any actual use of ``bar`` in the scope of the ``use`` statement... so keeping those from creeping in would be nice.
+
+#. Current open PR (`#308 <https://github.com/marbl-ecosys/MARBL/pull/308>`_) for changing "surface forcing" to "surface flux" and "interior forcing" to "interior tendency"
+
+   * Lots of refactoring code: ``marbl_mod.F90`` split to ``marbl_surface_flux_mod.F90`` and ``marbl_interior_tendency_mod.F90`` (similar split for ``marbl_ciso_mod.F90``), and CISO diagnostics pulled into new ``marbl_ciso_diagnostics_mod.F90``. Several new ``share`` modules as a result.
+   * Try to limit where ``ciso_on`` is used. Ideally we always call ``marbl_ciso_`` routines, but they return immediately if ``ciso_on == .false.``; exceptions are things like index constructors, where we don't have a ``ciso`` equivalent.
+   * Besides modules, some changes to interface subroutine names: ``set_surface_forcing`` -> ``surface_flux_compute``, ``set_interior_forcing`` -> ``interior_tendency_compute`` and so on
+   * Lots of variable name changes; variables with ``forcing`` in their name are related to the forcings provided by the GCM!
+
+POP Software Updates
+--------------------
+
+#. ``marbl_dev`` is one commit behind the trunk (Keith's ``final_CMIP6_BGC`` tag):
+
+```
+Tag Summary: Merge latest final_CMIP6_BGC_tags branch tag (n13) onto trunk
+
+correct IAGE reset when lrobert_filter=.true., add CMIP tracer budget diagnostics
+move submeso and diag_gm_bolus-dependent tavg vars into separate tavg_contents files
+update 1850 Ndep forcing from recent coupled B1850 WACCM run
+correct EBM tavg vars, enable some 2D EBM tavg vars by default
+```
+
+#. Current MARBL PR will require [small] POP update due to interface name changes
+
+****
+
 ===========
 No Meetings
 ===========
 
+* Aug 7, 2018 (Keith L out of town)
 * July 31, 2018 (Matt L out of town)
 * July 24, 2018 (Matt L out of town)
 
