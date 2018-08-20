@@ -16,6 +16,11 @@ MARBL Software Updates
 
 #. Update on `#308 <https://github.com/marbl-ecosys/MARBL/pull/308>`_: cleaned up all usage of the term ``surface_forcing``. Either ``surface_flux`` or ``surface_flux_forcing`` now. Working on ``interior_forcing``
 
+   * Variable rename options: what to call ``intent(in)`` to ``marbl_surface_flux_compute()`` and ``interior_tendency_compute()``? Currently ``surface_vals`` and ``column_tracers``, respectively (`link to interface code <https://github.com/marbl-ecosys/MARBL/pull/308/files#diff-309131cd128491d24cf63bd50ec9fba1>`_). Options:
+
+     #. ``tracers_at_surface`` and ``tracers``
+     #. ``tracer_surface_vals`` and ``tracer_vals``
+
 POP Software Updates
 --------------------
 
