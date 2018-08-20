@@ -1,4 +1,27 @@
 ===============
+August 21, 2018
+===============
+
+General discussion
+------------------
+
+#. Upcoming priorities:
+
+   * Finish open pull request, get changes onto ``marbl_dev`` and the POP trunk
+   * Either fix issues in IOMB or get enough info to have N. Collier know what needs to be fixed
+   * Keith has mentioned getting MARBL restoring fix onto ``development`` (ensure conservation in open ocean when restoring in marginal seas?)
+
+MARBL Software Updates
+----------------------
+
+#. Update on `#308 <https://github.com/marbl-ecosys/MARBL/pull/308>`_: cleaned up all usage of the term ``surface_forcing``. Either ``surface_flux`` or ``surface_flux_forcing`` now. Working on ``interior_forcing``
+
+POP Software Updates
+--------------------
+
+#. 
+
+===============
 August 16, 2018
 ===============
 
