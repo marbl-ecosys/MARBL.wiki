@@ -11,6 +11,8 @@ General discussion
    * Either fix issues in IOMB or get enough info to have N. Collier know what needs to be fixed
    * Keith has mentioned getting MARBL restoring fix onto ``development`` (ensure conservation in open ocean when restoring in marginal seas?)
 
+#. Rolling CESM 2.1 releases -- sounds like 2.1.0 is coming "soon" (October-ish?), but there will also be 2.1.1 and 2.1.2 releases as more CMIP experiments are run and compsets are added to the code base. So should we keep the focus on bit-for-bit code cleanup as long as possible? Lots to do according to the `projects page <https://github.com/marbl-ecosys/MARBL/projects/2>`_, so I think that's a reasonable path forward.
+
 MARBL Software Updates
 ----------------------
 
