@@ -1,4 +1,32 @@
 ===============
+August 28, 2018
+===============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Final touches for PR `#308 <https://github.com/marbl-ecosys/MARBL/pull/308>`_:
+
+   * Code review finished
+   * Revisions stemming from review finished
+   * Running ``aux_pop_MARBL`` as we speak => new tag coming tonight or tomorrow (assuming no surprises in testing)
+
+POP Software Updates
+--------------------
+
+#. New MARBL tag will be brought into ``marbl_dev``
+#. ``marbl_dev`` is behind POP trunk, will merge that on as well
+#. I want to bring this POP tag to trunk and add to CESM 2.1 and 2.2 alpha tags
+#. "zig-zag" merge to make a new ``marbl_dev`` tag with latest POP ``ChangeLog`` (and updated trunk tag in branch tag name)
+
+****
+
+===============
 August 21, 2018
 ===============
 
