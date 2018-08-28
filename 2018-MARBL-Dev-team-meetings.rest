@@ -22,9 +22,9 @@ MARBL Software Updates
 
 #. Lots of new small issues (mostly things Keith and I noticed while reviewing #308):
 
-   * `#312 <https://github.com/marbl-ecosys/MARBL/issues/312>`_: Jessica's work highlighted a bug in routines called from `set_interior` (`autotroph_secondary_species` argument was `intent(out)` in a few places where it should have been `intent(inout)`; caused issues when she added an allocatable array to the type)
+   * `#312 <https://github.com/marbl-ecosys/MARBL/issues/312>`_: Jessica's work highlighted a bug in routines called from ``set_interior`` (``autotroph_secondary_species`` argument was ``intent(out)`` in a few places where it should have been ``intent(inout)``; caused issues when she added an allocatable array to the type)
    * `#313 <https://github.com/marbl-ecosys/MARBL/issues/313>`_: Keith pointed out that we should revisit what POC remin term gets sent to the carbon isotope computation -- currently, the remin term given to ciso does not include sediment flux
-   * `#314 <https://github.com/marbl-ecosys/MARBL/issues/314>`_: future code clean-up reducing how many variables and datatypes use the `marbl_` prefix
+   * `#314 <https://github.com/marbl-ecosys/MARBL/issues/314>`_: future code clean-up reducing how many variables and datatypes use the ``marbl_`` prefix
    * `#315 <https://github.com/marbl-ecosys/MARBL/issues/315>`_: we are not consistent in how we name similar method objects across multiple classes (constructors, etc)
 
 POP Software Updates
