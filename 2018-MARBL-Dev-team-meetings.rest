@@ -16,6 +16,10 @@ MARBL Software Updates
    * Revisions stemming from review finished
    * Running ``aux_pop_MARBL`` as we speak => new tag coming tonight or tomorrow (assuming no surprises in testing)
 
+#. Next up: Keith working on `#272 <https://github.com/marbl-ecosys/MARBL/issues/272>`_? [``ladjust_bury_coeff`` drifting due to marginal seas]
+
+   * Mike will spend a few days on the IOMB stuff, come back to MARBL next week? 
+
 POP Software Updates
 --------------------
 
