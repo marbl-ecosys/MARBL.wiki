@@ -1,3 +1,34 @@
+=================
+September 4, 2018
+=================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Email from Keith asks about notifying users re: new tags
+
+    I see on github that you made a new MARBL tag yesterday.
+    While I do get emails from github when there is action on pull requests and issues, I did not get a message for the tag.
+    I think we should consider posting a message to the MARBL developers mailing list when tags are made.
+    This suggestion could be refined by restricting what levels of tags are announced
+    (e.g., for tags of the form x.y.z, only announce if x or y change).
+
+#. Priorities now that ``marbl_mod`` refactor is done?
+
+   * I was thinking about `#68 <https://github.com/marbl-ecosys/MARBL/issues/68>`_, `#311 <https://github.com/marbl-ecosys/MARBL/issues/311>`_, and `#314 <https://github.com/marbl-ecosys/MARBL/issues/314>`_: clean up types split between ``marbl_interface_public`` and ``marbl_interface_private``, including better type names and proper ``public`` / ``private`` attributes in ``marbl_interface_class``
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ===============
 August 28, 2018
 ===============
