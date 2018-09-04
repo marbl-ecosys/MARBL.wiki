@@ -1,3 +1,37 @@
+===============
+August 28, 2018
+===============
+
+Keith's focusing on some CAM issues that need to be resolved for CMIP development, so work on `#272 <https://github.com/marbl-ecosys/MARBL/issues/272>`_ is not a priority right now. Mike will spend 8 - 12 hours getting up to speed on the IOMB process.
+
+===============
+August 21, 2018
+===============
+
+Mike will spend a little bit of time getting spun up with the IOMB workflow on cheyenne, but it's not as high a priority as MARBL clean-up. There are also some science changes for MARBL in the pipeline:
+
+* Keith's work on shadow tracers for Newton-Krylov spin-up
+* Some infrastructure changes that could make it easier for Jessica to bring in size-structured PFTs
+* Making it easier to enable coccolithophores as a fourth autotroph
+
+We need to work out how / when those will be brought in (probably after the CESM 2.1.Z release used for the majority of CMIP6 runs is out)
+
+===============
+August 16, 2018
+===============
+
+Discussed proper place for the comments that outlined the different `ecosys_mod.F90` versions -- rather than keep these comments in the Fortran code, new pages should be added to the sphinx documentation. (Issue `#310 <https://github.com/marbl-ecosys/MARBL/issues/310>`_.)
+
+This also raised the issue of "what comments do we want in the Fortran module header?" MOM6 uses doxygen to generate API documentation, and they put the comments regarding the general purpose of the module in the footer of the `F90` file. We'd like a better way to tie the API documentation to the sphinx documentation page, though - maybe there is a doxygen extension for sphinx?
+
+=============
+July 20, 2018
+=============
+
+Mike will prioritize the bit-for-bit changes we want to make so that the differences between the version of MARBL in CESM 2.1 and the eventual MARBL 1.0.0 release are minimal. We expect a lot of community-provided pull requests to be based off CESM 2.1, and hope to minimize conflicts in accepting those changes.
+
+After the meeting, Mike talked to Gokhan -- answer-changing bug fixes (such as fixing issues with the Robert Filter in POP or the `cksi` bug in MARBL) will NOT be back-ported to CESM 2.0. So CESM 2.1 won't be able to reproduce CESM 2.0 results in a bit-for-bit fashion, even though MARBL provides the old tunings.
+
 =============
 July 10, 2018
 =============
