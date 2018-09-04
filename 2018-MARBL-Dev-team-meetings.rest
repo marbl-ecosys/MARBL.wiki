@@ -5,7 +5,9 @@ September 4, 2018
 General discussion
 ------------------
 
-#. IOMB update: the python stack is broken; Alice walked me through everything but until she (or someone in CISL) fixes how a package is installed I can't actually do anything.
+#. IOMB update: the python stack is broken on cheyenne; Alice walked me through everything but until she (or someone in CISL) fixes how a package is installed I can't actually do anything.
+
+   * Workflow requires CESM post processing tools (namely time slices -> time series conversion) before even using the IOMB code so it's hard to set up a pure IOMB environment
 
 MARBL Software Updates
 ----------------------
