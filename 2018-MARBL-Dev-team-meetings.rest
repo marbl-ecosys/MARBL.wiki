@@ -23,7 +23,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. Small change to python support scripts dealing with name-changes in MARBL settings file
+#. Small change to python support scripts dealing with name-changes in MARBL settings file as part of #318
    ```
 Index: MARBL_scripts/MARBL_wrappers/MARBL_settings.py
 ===================================================================
