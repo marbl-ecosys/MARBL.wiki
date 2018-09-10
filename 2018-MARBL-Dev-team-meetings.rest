@@ -1,3 +1,58 @@
+==================
+September 11, 2018
+==================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_ update:
+
+   * "Interface" change: renamed lots of parameters found in the settings file:
+
+     * ``autotrophs`` -> ``autotroph_settings``
+     * ``zooplankton`` -> ``zooplankton_settings``
+     * ``grazing`` -> ``grazer_settings``
+
+   * Lots of types have been renamed as well (and moved from `marbl_pft_mod` -> `marbl_interface_private_type`)
+
+POP Software Updates
+--------------------
+
+#. Small change to python support scripts dealing with name-changes in MARBL settings file
+   ```
+Index: MARBL_scripts/MARBL_wrappers/MARBL_settings.py
+===================================================================
+--- MARBL_scripts/MARBL_wrappers/MARBL_settings.py	(.../marbl_dev_levy_n198_marbl_dev_n99_cesm_pop_2_1_20180830)	(revision 89882)
++++ MARBL_scripts/MARBL_wrappers/MARBL_settings.py	(.../marbl_dev_levy_n199_marbl_dev_n99_cesm_pop_2_1_20180830)	(revision 89882)
+@@ -86,9 +86,9 @@
+         """
+         autotroph_list = []
+         for n in range(1, self._MARBL_settings.settings_dict['autotroph_cnt']+1):
+-            autotroph_name = self._MARBL_settings.settings_dict['autotrophs(%d)%%sname' % n].strip('"')
+-            imp_calcifier = (self._MARBL_settings.settings_dict['autotrophs(%d)%%imp_calcifier' % n].strip('"') == '.true.')
+-            exp_calcifier = (self._MARBL_settings.settings_dict['autotrophs(%d)%%exp_calcifier' % n].strip('"') == '.true.')
++            autotroph_name = self._MARBL_settings.settings_dict['autotroph_settings(%d)%%sname' % n].strip('"')
++            imp_calcifier = (self._MARBL_settings.settings_dict['autotroph_settings(%d)%%imp_calcifier' % n].strip('"') == '.true.')
++            exp_calcifier = (self._MARBL_settings.settings_dict['autotroph_settings(%d)%%exp_calcifier' % n].strip('"') == '.true.')
+             if imp_calcifier or exp_calcifier or (not calcifier_only):
+                 autotroph_list.append(autotroph_name)
+         return autotroph_list
+@@ -100,7 +100,7 @@
+         """
+         zooplankton_list = []
+         for n in range(1, self._MARBL_settings.settings_dict['zooplankton_cnt']+1):
+-            zooplankton_name = self._MARBL_settings.settings_dict['zooplankton(%d)%%sname' % n].strip('"')
++            zooplankton_name = self._MARBL_settings.settings_dict['zooplankton_settings(%d)%%sname' % n].strip('"')
+             zooplankton_list.append(zooplankton_name)
+         return zooplankton_list
+   ```
+****
+
 =================
 September 4, 2018
 =================
