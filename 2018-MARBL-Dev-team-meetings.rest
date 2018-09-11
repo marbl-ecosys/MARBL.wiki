@@ -5,7 +5,284 @@ September 11, 2018
 General discussion
 ------------------
 
-#. 
+#. Previous discussion: how can we make it easy for developers to track changes to MARBL?
+
+   * Given how we have been doing merges since `marbl0.26.2 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.26.2>`_, ``git log --first-parent`` will only show the merge commits. Up until `marbl0.28.6 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.28.6>`_ these are just the default merge commit messages, though:
+
+   ```
+$ git log marbl0.26.2..marbl0.28.6 --first-parent
+commit 2baf3db628bcd3e7c57417b047239c6523bc8a23 (tag: marbl0.28.6)
+Merge: 759dad7 f5a2a7a
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Apr 10 13:42:32 2018 -0600
+
+    Fix lcompute_nhx_surface_emis
+
+    Only call marbl_comp_nhx_surface_emis if lcompute_nhx_surface_emis ==
+    .true.. Also, set all components of marbl_surface_forcing_internal_type
+    to 0 at construction (if lcompute_nhx_surface_emis == .false. then
+    nhx_surface_emis is never set; the same may be true for other components
+    as well).
+
+    All POP tests run with lcompute_nhx_surface_emis = .true., so this
+    should not change answers in our test suite... but I think we should add
+    a lcompute_nhx_surface_emis = .false. test to POP.
+
+commit 759dad7a425b646ac35a668a38d8e7272d62bd60
+Merge: 467daa7 455569a
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Apr 10 13:33:21 2018 -0600
+
+    Add reference to Jahn, et al. 2015
+
+    The header for marbl_ciso_mod.F90 now includes a reference to the paper
+    written in conjunction with the original ecosys_ciso_mod.F90 in POP.
+
+commit 467daa75de31d20b20cafc6a6c8ebe34700b834c
+Merge: 21f77a2 866e885
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Apr 10 13:23:23 2018 -0600
+
+    Rename zoo1[34]C to zoo1[34]Ctot
+
+    Also updated default_settings because this is NOT a per-zooplankton
+    tracer.
+
+    Note that this requires a POP update to handle the tracer name change.
+
+commit 21f77a27ffa36aa1f6ee27e69ff238d7dd8c9608 (tag: marbl0.28.5)
+Merge: 5ce7fe9 b986d61
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Thu Apr 5 15:47:23 2018 -0600
+
+    Merge remote-tracking branch 'klindsay/bugfix/253'
+
+commit 5ce7fe91cf35baf081f5710d230fe68ad4c491cc (tag: marbl0.28.4)
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Mar 27 17:12:04 2018 -0600
+
+    Bugfix: indices of diag%field_3d were wrong
+
+    New FESEDFLUX diagnostic was writing diags%field_3d(1,:) when it needed to
+    write to diags%field_3d(:,1)
+
+commit 13a4d57d487544f913e063368c83918f438396a4 (tag: marbl0.28.3)
+Merge: 15c0cbc 80d689f
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Thu Mar 22 14:51:19 2018 -0600
+
+    Merge branch 'bugfix/dust_units'
+
+commit 15c0cbcfb96581c9d3a71072d0651dc10798fa11 (tag: marbl0.28.2)
+Merge: fb88957 d6b74b9
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Wed Mar 21 15:57:25 2018 -0600
+
+    Merge branch 'enhancement/check_flux_units'
+
+commit fb88957365a965d6dc5fad79958afc40e47b49a3 (tag: marbl0.28.1)
+Merge: f932aae 9920895
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Mon Mar 19 21:14:36 2018 -0600
+
+    Merge remote-tracking branch 'klindsay/bugfix/1'
+
+commit f932aae0b842452ca8348b066a04e8a62fbef74c (tag: marbl0.28.0)
+Merge: 539e270 a1ffaaf
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Mar 13 10:42:28 2018 -0600
+
+    Merge remote-tracking branch 'klindsay/bugfix/215'
+
+commit 539e2700c36a71839769ce3562f675a9a156d720 (tag: marbl0.27.0)
+Merge: 934a045 1b95f4b
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Mar 6 14:20:24 2018 -0700
+
+    Merge remote-tracking branch 'klindsay/enhancment/C_budget_diags'
+   ```
+
+   * I talked to Bill Sacks, who showed me some git tools that might be useful
+
+     * We could start using annotated tags, though I don't see much purpose now that I've started replacing the default merge commit message with something more descriptive. Seems to be recommended practice without any real reason why
+
+     ```
+$ git help tag
+...
+       Annotated tags are meant for release while lightweight tags are meant for private or temporary object
+       labels. For this reason, some git commands for naming objects (like git describe) will ignore
+       lightweight tags by default.
+...
+     ```
+
+     * ``git show [tag name]`` will show commit message for an individual tag:
+
+     ```
+$ git show marbl0.28.5
+commit 21f77a27ffa36aa1f6ee27e69ff238d7dd8c9608 (tag: marbl0.28.5)
+Merge: 5ce7fe9 b986d61
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Thu Apr 5 15:47:23 2018 -0600
+
+    Merge remote-tracking branch 'klindsay/bugfix/253'
+
+[mlevy@prima ~/codes/MARBL]$ git show marbl0.28.6
+commit 2baf3db628bcd3e7c57417b047239c6523bc8a23 (tag: marbl0.28.6)
+Merge: 759dad7 f5a2a7a
+Author: Michael Levy <mike.levy.work@gmail.com>
+Date:   Tue Apr 10 13:42:32 2018 -0600
+
+    Fix lcompute_nhx_surface_emis
+
+    Only call marbl_comp_nhx_surface_emis if lcompute_nhx_surface_emis ==
+    .true.. Also, set all components of marbl_surface_forcing_internal_type
+    to 0 at construction (if lcompute_nhx_surface_emis == .false. then
+    nhx_surface_emis is never set; the same may be true for other components
+    as well).
+
+    All POP tests run with lcompute_nhx_surface_emis = .true., so this
+    should not change answers in our test suite... but I think we should add
+    a lcompute_nhx_surface_emis = .false. test to POP.
+     ```
+
+     * ``git tag -n999 [tag names]`` will show commit message of each tag:
+
+     ```
+$ git tag -n999  marbl0.2[89]* marbl0.3[0-9].*
+marbl0.28.0     Merge remote-tracking branch 'klindsay/bugfix/215'
+marbl0.28.1     Merge remote-tracking branch 'klindsay/bugfix/1'
+marbl0.28.10    Merge remote-tracking branch 'klindsay/bugfix/268'
+marbl0.28.2     Merge branch 'enhancement/check_flux_units'
+marbl0.28.3     Merge branch 'bugfix/dust_units'
+marbl0.28.4     Bugfix: indices of diag%field_3d were wrong
+
+    New FESEDFLUX diagnostic was writing diags%field_3d(1,:) when it needed to
+    write to diags%field_3d(:,1)
+marbl0.28.5     Merge remote-tracking branch 'klindsay/bugfix/253'
+marbl0.28.6     Fix lcompute_nhx_surface_emis
+
+    Only call marbl_comp_nhx_surface_emis if lcompute_nhx_surface_emis ==
+    .true.. Also, set all components of marbl_surface_forcing_internal_type
+    to 0 at construction (if lcompute_nhx_surface_emis == .false. then
+    nhx_surface_emis is never set; the same may be true for other components
+    as well).
+
+    All POP tests run with lcompute_nhx_surface_emis = .true., so this
+    should not change answers in our test suite... but I think we should add
+    a lcompute_nhx_surface_emis = .false. test to POP.
+marbl0.28.7     Update limitation diagnostics (and other diags)
+
+    * add diagnostics of biomass weighted average of limitation factors
+    * change (non-vertical average) limitation diagnostics to surface only
+    * correct units on some diagnostics
+marbl0.28.8     Merge branch 'bugfix/241'
+marbl0.28.9     Merge remote-tracking branch 'origin/bugfix/lower_Jint_thresh'
+
+    Change default value for Jint_Ctot_thres_molpm2pyr from 1e-10 to 1e-9
+marbl0.29.0     Merge remote-tracking branch 'klindsay/enhancement/calcToFloor_diag'
+marbl0.29.1     Add documentation to main MARBL repository
+
+    Ahead of the move to marbl-ecosys organization, need to copy the documentation
+    already in marbl-ecosys back to what is currently NCAR/MARBL
+marbl0.29.2     Improve documentation
+
+    Lots of cleanup in documentation:
+
+    1. Update copyright to 2018 and switch to ReadTheDocs default theme
+       (sphinx_rtd_theme)
+    2. All links to github repository point to marbl-ecosys organization instead of
+       NCAR
+    3. Make sure current MARBL interface is shown on interface page
+    4. Default parameters listed in documentation now match the code
+    5. Update stand-alone test output on lots of pages
+    6. Add description of shutdown()
+    7. Clean up README (update dirtree, link to documentation, mention mailing list)
+       and move installation instructions to INSTALL
+    8. Update the instructions for adding a new diagnostic, parameter, or tracer
+marbl0.29.3     Improve Travis CI usage
+
+    Introduced MARBL_tools/run_test_suite.sh, a bash script that runs a series of
+    tests; Travis CI now tries to build the sphinx documentation and then runs this
+    test script. A few improvements to some python scripts along the way:
+
+    1. added a --no_pause option to bld_lib.py and bld_exe.py; if run with that
+       flag, the user will not be prompted to press [return] between compilers
+    2. If a build fails, bld_lib.py and bld_exe.py exit immediately (rather than
+       attempting to build with the next compiler and eventually returning a status
+       of 0)
+    3. marbl_with_restore.input reflects tracers that are restored in POP
+marbl0.30.0     Tune MARBL for CMIP6
+
+    Changes the default value of several MARBL settings parameters, and also
+    converts some Fortran parameters to MARBL settings parameters. Adds two new
+    options:
+
+    * lp_remin_scalef -- control whether particulate remin is scaled
+    * lo2_consumption_scalef -- control whether oxygen consumption is scaled
+
+    (For the CESM CMIP6 runs, we will scale oxygen consumption in the deep
+    Pacific.)
+
+    Several new diagnostics were added as well.
+marbl0.31.0     Introduce multiple default settings files
+
+    The CESM 2.1 release will use CMIP6 tunings by default, but needs to be able to
+    reproduce the CESM 2.0 results as well. To do that, we introduced multiple
+    default settings files and a mechanism to select which is used. The default is
+    to use settings_latest.json, but there is also a settings_cesm2.0.json file.
+
+    default_diagnostics has also been renamed to diagnostics_latest, but at this
+    time MARBL does not support multiple possible default diagnostic files.
+marbl0.31.1     New python script to ensure code quality
+
+    code_consistency.py makes sure Fortran code adheres to the following:
+
+    1. No hard tabs
+    2. No trailing white space
+    3. No lines longer than 132 characters
+    4. Module statements like "implicit none" and "private" are all lower-case
+
+    Also has tests for the following that are not currently run (because code would
+    fail):
+
+    1. Spaces between all statements like "end if", "else if", etc
+    2. All strings wrapped in single quotes, not double quotes ('string', not
+       "string")
+    3. Use logical symbols, not .word. (== instead of .eq.)
+    4. All real decimal numbers should be appended _r8
+
+    This python script is checked by pylint, but currently no other scripts are.
+    Also, this script is run as part of the Travis CI testing so PR that violate
+    these standards will be flagged.
+marbl0.31.2     Add -Wextra -Wno-compare-reals gfortran flags
+
+    -Wall does not actually turn on ALL warnings, so we include -Wextra as well.
+    However, -Wextra flags checking for equality between two reals with the warning
+
+    Equality comparison for REAL(8) at (1)
+
+    And we want to allow those checks, so we also include -Wno-compare-reals.
+
+    These extra checks picked up on a few unused parameters (mostly "subname" being
+    declared in a subroutine and then never used).
+marbl0.32.0     Major refactor of marbl_mod
+
+    Separate the initialization, surface flux computation, and interior tendency
+    computation in marbl_mod (move some routines to marbl_init_mod; create
+    marbl_surface_flux_mod and marbl_interior_tendency_mod) and marbl_ciso_mod
+    (create marbl_ciso_surface_flux_mod and marbl_ciso_interior_tendency_mod).
+
+    Also give more descriptive names to variables and subroutines.
+    set_surface_forcing() and set_interior_forcing() are now surface_flux_compute()
+    and interior_tendency_compute(), respectively. On the interface, variable names
+    should be based on surface_flux and interior_tendency rather than the _forcing
+    varieties. The actual forcings are surface_flux_forcings and
+    interior_tendency_forcings.
+     ```
+
+   * I emailed Nate Wilhelmi to see if CISL still has a backup of the old release notes from NCAR/MARBL; if so, we could create a ChangeLog post on the wiki (either just for old tags, or to keep up-to-date with new tags as well; I prefer the former). I could probably create a changelog even without the old release notes, but that doesn't seem like a good use of my time right now.
+
+   * Regardless of the decision on the ChangeLog, a wiki page about best practices / how to determine what changed between tags seems useful
 
 MARBL Software Updates
 ----------------------
