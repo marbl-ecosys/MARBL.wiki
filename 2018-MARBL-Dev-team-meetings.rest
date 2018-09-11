@@ -43,6 +43,17 @@ $ git tag -n999  marbl0.2[89]* marbl0.3[0-9].*
 
    * Regardless of the decision on the ChangeLog, a wiki page about best practices / how to determine what changed between tags seems useful
 
+   * Template(s) for issue tickets and PRs? I like the idea of being able to copy the first comment in a Pull Request to use as the commit message, or at least the basis for a commit message, when doing the merge. Starting with the `CTSM example <https://github.com/ESCOMP/ctsm/blob/master/.github/PULL_REQUEST_TEMPLATE.md>`_, I think key points we want available to people trying to figure out what is in a tag:
+
+     #. Summary of changes
+     #. Summary of testing performed
+     #. Link to github issue(s) fixed by PR, and maybe also issues addressed but not fully fixed
+     #. Did the interface change at all? We have a pretty loose definition of "interface", this is asking if the GCM driver layer or scripts will need to change. Renaming a variable that appears in the MARBL input file is an interface change.
+     #. Scenarios where we expect answers to change, e.g. "new science in ``marbl_ciso_*_mod`` will only change answers when running with the carbon isotope tracer module enabled"
+
+   * Not related to people learning more about a specific tag, but we also need to know if we need to update the documentation web page following a pull request
+
+
 MARBL Software Updates
 ----------------------
 
