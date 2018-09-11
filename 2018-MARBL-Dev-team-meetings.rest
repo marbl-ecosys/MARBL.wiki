@@ -54,7 +54,7 @@ MARBL Software Updates
      * ``zooplankton`` -> ``zooplankton_settings``
      * ``grazing`` -> ``grazer_settings``
 
-   * Lots of types have been renamed as well (and moved from `marbl_pft_mod` -> `marbl_interface_private_type`)
+   * Lots of types have been renamed as well (and moved from ``marbl_pft_mod`` -> ``marbl_interface_private_type``)
 
 POP Software Updates
 --------------------
