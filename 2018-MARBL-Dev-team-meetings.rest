@@ -1,4 +1,44 @@
 ==================
+September 18, 2018
+==================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Thoughts on `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_
+
+   * Getting ``k``-loop out of ``marbl_interior_tendency_compute()`` will require thought re: ``update_particulate_terms_from_prior_level()``
+   * Refactor idea: instead of blocks of code like
+   ```
+        !-----------------------------------------------------------------------
+        ! compute zooplankton loss routing
+        !-----------------------------------------------------------------------
+        do zoo_ind = 1, zooplankton_cnt
+          zoo_loss_poc(zoo_ind,k) = f_zoo_detr(zoo_ind,k) * zoo_loss(zoo_ind,k)
+          zoo_loss_doc(zoo_ind,k) = (c1 - parm_labile_ratio) * (c1 - f_zoo_detr(zoo_ind,k)) * zoo_loss(zoo_ind,k)
+          zoo_loss_dic(zoo_ind,k) = parm_labile_ratio * (c1 - f_zoo_detr(zoo_ind,k)) * zoo_loss(zoo_ind,k)
+        end do
+   ```
+   Maybe that could be a method object on ``zooplankton_derived_terms_type``?
+   ```
+        call zooplankton_derived_terms%compute_routing_loss()
+   ```
+   (Is this a good idea? Is it worth doing in current pull request or should it be a new issue ticket?)
+
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==================
 September 11, 2018
 ==================
 
