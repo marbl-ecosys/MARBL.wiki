@@ -13,8 +13,18 @@ MARBL Software Updates
 #. Thoughts on `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_
 
    * More datatypes being refactored & added to interface instead of remaining local variables in ``interior_tendency_compute()`` (``dissolved_organic_matter`` is the latest)
+   * Issue pulling ``compute_scavenging()`` out of ``k``-loop:
+     ```
+        sinking_mass = (POC%sflux_in(k)     + POC%hflux_in(k)    ) * (3.0_r8 * 12.01_r8) &
+                     + (P_CaCO3%sflux_in(k) + P_CaCO3%hflux_in(k)) * P_CaCO3%mass &
+                     + (P_SiO2%sflux_in(k)  + P_SiO2%hflux_in(k) ) * P_SiO2%mass &
+                     + (dust%sflux_in(k)    + dust%hflux_in(k)   ) * dust_Fe_scavenge_scale
+
+     ```
+     but ``sflux_in`` hasn't been computed yet (``compute_particulate_terms()``)
+
    * Refactor idea: instead of blocks of code like
-   ```
+     ```
         !-----------------------------------------------------------------------
         ! compute zooplankton loss routing
         !-----------------------------------------------------------------------
@@ -23,12 +33,12 @@ MARBL Software Updates
           zoo_loss_doc(zoo_ind,k) = (c1 - parm_labile_ratio) * (c1 - f_zoo_detr(zoo_ind,k)) * zoo_loss(zoo_ind,k)
           zoo_loss_dic(zoo_ind,k) = parm_labile_ratio * (c1 - f_zoo_detr(zoo_ind,k)) * zoo_loss(zoo_ind,k)
         end do
-   ```
-   Maybe that could be a method object on ``zooplankton_derived_terms_type``?
-   ```
+     ```
+     Maybe that could be a method object on ``zooplankton_derived_terms_type``?
+     ```
         call zooplankton_derived_terms%compute_routing_loss()
-   ```
-   (Is this a good idea? Is it worth doing in current pull request or should it be a new issue ticket?)
+     ```
+     (Is this a good idea? Is it worth doing in current pull request or should it be a new issue ticket?)
 
 
 POP Software Updates
