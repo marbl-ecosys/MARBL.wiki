@@ -12,7 +12,7 @@ MARBL Software Updates
 
 #. Thoughts on `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_
 
-   * Getting ``k``-loop out of ``marbl_interior_tendency_compute()`` will require thought re: ``update_particulate_terms_from_prior_level()``
+   * More datatypes being refactored & added to interface instead of remaining local variables in ``interior_tendency_compute()`` (``dissolved_organic_matter`` is the latest)
    * Refactor idea: instead of blocks of code like
    ```
         !-----------------------------------------------------------------------
