@@ -11,6 +11,7 @@ Once a developer has issued a pull request and the code has been reviewed, the g
     1. on `development`, `git log --first-parent` should show the merge commit message followed by the previous head of `development`
 1. delete `branch` (locally)
 1. If necessary, make a new development tag (`marbl[X].[Y].[Z]`)
+   * Note that not every PR will be tagged - the hope is that `git log --first-parent` can be used to give a reasonable approximation of a ChangeLog to help determine what changed between tags and specific commit IDs can be used to check out desired versions.
 1. Push `development` (and `marbl[X].[Y].[Z]`, if applicable) back to marbl-ecosys/MARBL
 1. Close any tickets addressed by new tag
 1. Update [Release Notes](../releases) for the new tag
