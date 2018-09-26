@@ -1,3 +1,25 @@
+==================
+September 18, 2018
+==================
+
+Mike brought up the possibility of using method objects rather than subroutines in ``marbl_interior_tendencies_mod`` to compute intermediate values used for the local tendency computation. Decided not to do so -- from a code-readability standpoint, it's nice having everything contained in ``marbl_interior_tendencies_mod`` rather than spread across multiple modules. So that will not be incorporated in `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_.
+
+==================
+September 11, 2018
+==================
+
+More discussion re: ``Externals_POP.cfg`` and the PR template. Also, Mike will get in touch with CGD's ISG group to talk about backing up the `marbl-ecosys/MARBL <https://github.com/marbl-ecosys/MARBL>`_ repository (wiki, issue tickets / PRs, release notes, etc)
+
+=================
+September 4, 2018
+=================
+
+We should make fewer ``development`` tags, but send more emails when we do make tags. One possibility would be to have ``Externals_POP.cfg`` on the ``marbl_dev`` branch of POP point to specific git commit ids instead of tags -- tags would only be made before updating the version of MARBL used by the POP trunk. Mike will look into whether ``manage_externals`` can do that (and if not, he'll submit an issue ticket).
+
+Also, we'll look into adding a template for pull requests that will also be used as the merge commit message. This will improve the messages in ``git log --first-parent``, making it more like a change log.
+
+Development priority is `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_ -- pushing the ``k`` loop from ``marbl_interior_tendencies_compute()`` into each of the ``compute_*()`` subroutines.
+
 ===============
 August 28, 2018
 ===============
