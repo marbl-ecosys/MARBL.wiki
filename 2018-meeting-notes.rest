@@ -4,6 +4,8 @@ September 18, 2018
 
 Mike brought up the possibility of using method objects rather than subroutines in ``marbl_interior_tendencies_mod`` to compute intermediate values used for the local tendency computation. Decided not to do so -- from a code-readability standpoint, it's nice having everything contained in ``marbl_interior_tendencies_mod`` rather than spread across multiple modules. So that will not be incorporated in `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_.
 
+Most subroutines are coming out of the do loop easily, but ``compute_scavenging()``, ``compute_large_detritus_prod()``, ``compute_particulate_terms()``, and ``update_particulate_terms_from_prior_level()`` need to be combined into a single subroutine before pulling out of the ``k``-loop.
+
 ==================
 September 11, 2018
 ==================
