@@ -19,6 +19,7 @@ Once a developer has issued a pull request and the code has been reviewed, the g
 
 Notes:
 
+1. PRs that fail the Travis-CI testing will not be accepted
 1. If the PR updated the documentation (changes to files in `docs/`), then [the github.io repo](https://github.com/marbl-ecosys/marbl-ecosys.github.io) needs to be updated as well
    * Run `make clean html` from `docs/src/` in the main MARBL repo
    * Delete `versions/latest/*` from the MARBL github.io repo
