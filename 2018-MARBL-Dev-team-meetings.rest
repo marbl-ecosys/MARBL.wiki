@@ -18,7 +18,7 @@ MARBL Software Updates
 POP Software Updates
 --------------------
 
-#. Some changes to MARBL variables will trickle down to `MARBL_scripts/MARBL_wrappers/MARBL_settings.py` and all NLCOMP tests will fail if `marbl_in` is generated, but nothing intrusive
+#. Some changes to MARBL variables will trickle down to ``MARBL_scripts/MARBL_wrappers/MARBL_settings.py`` and all NLCOMP tests will fail if ``marbl_in`` is generated, but nothing intrusive
 
 ****
 
