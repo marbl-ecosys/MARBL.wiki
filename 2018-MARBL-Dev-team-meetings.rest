@@ -1,4 +1,38 @@
 ================
+October 23, 2018
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Accepted `#318 <https://github.com/marbl-ecosys/MARBL/pull/318>`_! (Most of the way to ``k``-loop being out of ``interior_tendency_compute()``)
+
+   * Closed `#317 <https://github.com/marbl-ecosys/MARBL/issues/317>`_ (rename datatypes / variables)
+   * Still some work to do on `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_ (finishing ``k``-loop migration in particulate term computations)
+
+#. Merged ``development`` onto ``stable``
+#. Two new tags (both point to same commit): `cesm2.1-n00 <https://github.com/marbl-ecosys/MARBL/releases/tag/cesm2.1-n00>`_ and `marbl0.33.0 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.33.0>`_
+
+   * I think we talked about only making tags when updating the trunk / release branches... but I think of ``cesm2.1-n00`` tag as being on ``stable`` (or a ``cesm2.1`` release branch) and the ``marbl0.33.0`` tag being on ``development``
+
+POP Software Updates
+--------------------
+
+#. New MARBL tag requires a small change in the POP python scripts (that interact with MARBL's python scripts). Also need to update ``Externals_POP.cfg``.
+
+   * `cesm_pop_2_1_20181022 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20181022/>`_
+   * `marbl_dev_n102 <https://svn-ccsm-models.cgd.ucar.edu/pop2/branch_tags/marbl_dev_tags/marbl_dev_n102_cesm_pop_2_1_20181022/>`_ (zig-zag merge, identical to ``marbl_dev_n101`` except for ``ChangeLog``; will make bringing future trunk tags onto ``marbl_dev`` easier)
+
+****
+
+***
+
+================
 October 16, 2018
 ================
 
