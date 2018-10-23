@@ -20,6 +20,8 @@ MARBL Software Updates
 
    * I think we talked about only making tags when updating the trunk / release branches... but I think of ``cesm2.1-n00`` tag as being on ``stable`` (or a ``cesm2.1`` release branch) and the ``marbl0.33.0`` tag being on ``development``
 
+#. Next task: finish ``k``-loop?
+
 POP Software Updates
 --------------------
 
