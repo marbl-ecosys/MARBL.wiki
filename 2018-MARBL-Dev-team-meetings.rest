@@ -1,3 +1,39 @@
+=================
+November 27, 2018
+=================
+
+General discussion
+------------------
+
+#. Diagnostics update: created `a new repository <https://github.com/marbl-ecosys/marbl-diags>`_ for python-based diagnostic scripts (based on Matt's sandbox)
+
+MARBL Software Updates
+----------------------
+
+#. New pull request (`#328 <https://github.com/marbl-ecosys/MARBL/pull/328>`_): Jessica's SPECTRA model (PR is bit-for-bit out of the box, but changes some diagnostics and makes it easier to change some settings)
+
+   * Would be a good time to fix `#231 <https://github.com/marbl-ecosys/MARBL/issues/231>`_ (Jessica is using SourceMods with her SPECTRA model, it would be better if everything could go in ``user_nl_marbl``)
+ 
+#. Should we also bring in Kristen's explicit-calcifier code? We don't need to add coccolithophores to the default autotroph settings, or even make it easy to run with coccolithophores out of the box, but getting explicit calcification working will add another avenue of exploration with SPECTRA (see above)
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+===========
+No Meetings
+===========
+
+* November 20, 2018: (Lots of people out ahead of Thanksgiving)
+* November 13, 2018: (BGC science meeting, no software discussion)
+* November 6, 2018: (BGC science meeting, no software discussion)
+* October 30, 2018: (Matt L out of town)
+
+****
+
 ================
 October 23, 2018
 ================
