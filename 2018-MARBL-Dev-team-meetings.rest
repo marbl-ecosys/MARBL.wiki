@@ -13,6 +13,7 @@ MARBL Software Updates
 #. New pull request (`#328 <https://github.com/marbl-ecosys/MARBL/pull/328>`_): Jessica's SPECTRA model (PR is bit-for-bit out of the box, but changes some diagnostics and makes it easier to change some settings)
 
    * Would be a good time to fix `#231 <https://github.com/marbl-ecosys/MARBL/issues/231>`_ (Jessica is using SourceMods with her SPECTRA model, it would be better if everything could go in ``user_nl_marbl``)
+   * Should SPECTRA also be a repository in the `marbl-ecosys <https://github.com/marbl-ecosys/>`_ organization?
  
 #. Should we also bring in Kristen's explicit-calcifier code? We don't need to add coccolithophores to the default autotroph settings, or even make it easy to run with coccolithophores out of the box, but getting explicit calcification working will add another avenue of exploration with SPECTRA (see above)
 
