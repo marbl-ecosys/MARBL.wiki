@@ -18,8 +18,9 @@ MARBL Software Updates
 
 #. DOIs: after setting up a DOI for Kristen, went ahead and got DOIs for MARBL in CESM 2.x releases:
 
-   * 2.0.0:
-   * 2.1.0: 
+   * 2.0.0: `doi:10.5281/zenodo.2541008 <http://doi.org/10.5281/zenodo.2541008>`_
+   * 2.0.1: `doi:10.5281/zenodo.2541009 <http://doi.org/10.5281/zenodo.2541009>`_
+   * 2.1.0: `doi:10.5281/zenodo.2541010 <http://doi.org/10.5281/zenodo.2541010>`_
 
 #. Documentation: I think this should get bumped up in priority -- our `github.io <https://marbl-ecosys.github.io/versions/latest/index.html>`_ page is missing the CESM 2.1 documentation (and there have been several interface changes so some pages are out of date)
 
