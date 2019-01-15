@@ -6,6 +6,7 @@
 
 #. `Dev meeting agenda / rough notes <https://github.com/NCAR/MARBL/wiki/MARBL-Dev-meeting-agendas>`_
 
+   * `2019 meetings (agendas) <https://github.com/NCAR/MARBL/wiki/2019-MARBL-Dev-team-meetings>`_
    * `2018 meetings (agendas) <https://github.com/NCAR/MARBL/wiki/2018-MARBL-Dev-team-meetings>`_
    * `2018 meeting  (notes) <https://github.com/NCAR/MARBL/wiki/2018-meeting-notes>`_
    * `2017 meetings (agendas) <https://github.com/NCAR/MARBL/wiki/2017-MARBL-Dev-team-meetings>`_
