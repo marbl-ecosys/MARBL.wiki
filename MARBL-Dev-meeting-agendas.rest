@@ -36,5 +36,5 @@ Notes from Prior Years
 Notes from the MARBL development team meetings are organized by year.
 Meetings prior to May 30, 2017 are not included in this wiki.
 
-`2017 meetings <2017-MARBL-Dev-team-meetings>`_
-`2018 meetings <2018-MARBL-Dev-team-meetings>`_
+* `2017 meetings <2017-MARBL-Dev-team-meetings>`_
+* `2018 meetings <2018-MARBL-Dev-team-meetings>`_
