@@ -19,3 +19,9 @@ POP Software Updates
 #. 
 
 ****
+
+==========
+No Meeting
+==========
+
+* January 1, 2019 (NCAR closed for New Year's Day)
