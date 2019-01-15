@@ -1,3 +1,14 @@
+===========
+No Meetings
+===========
+
+* December 25, 2018 (NCAR closed for Christmas)
+* December 18, 2018 (Mike on PTO)
+* December 11, 2018 (Keith and Matt at AGU, Mike on PTO)
+* December 4, 2018 (BGC science meeting, no software discussion)
+
+****
+
 =================
 November 27, 2018
 =================
@@ -28,10 +39,10 @@ POP Software Updates
 No Meetings
 ===========
 
-* November 20, 2018: (Lots of people out ahead of Thanksgiving)
-* November 13, 2018: (BGC science meeting, no software discussion)
-* November 6, 2018: (BGC science meeting, no software discussion)
-* October 30, 2018: (Matt L out of town)
+* November 20, 2018 (Lots of people out ahead of Thanksgiving)
+* November 13, 2018 (BGC science meeting, no software discussion)
+* November 6, 2018 (BGC science meeting, no software discussion)
+* October 30, 2018 (Matt L out of town)
 
 ****
 
@@ -90,6 +101,16 @@ POP Software Updates
 --------------------
 
 #. Some changes to MARBL variables will trickle down to ``MARBL_scripts/MARBL_wrappers/MARBL_settings.py`` and all NLCOMP tests will fail if ``marbl_in`` is generated, but nothing intrusive
+
+****
+
+===========
+No Meetings
+===========
+
+* October 9, 2018 (Mike on paternity leave)
+* October 2, 2018 (Mike on paternity leave)
+* September 25, 2018 (Mike WFH and waiting for kiddo to arrive)
 
 ****
 
