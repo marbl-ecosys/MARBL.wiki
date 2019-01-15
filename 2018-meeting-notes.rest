@@ -1,3 +1,37 @@
+=================
+November 27, 2018
+=================
+
+Suggestions for cleaning up the `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_ repository:
+
+* Rename ``AnalysisElement``? The term "element" is misleading, but no better suggestion came up
+* Defining a ``Dataset``:
+
+  #. do not need to be on same grid
+  #. do need to have same variables
+  #. similar time dimension
+
+* ``reference`` as a property of the ``AnalysisElement`` instead of in the ``DataSet`` (why have ``role`` at all?)
+* Look into using cf names for ``variable_list``
+* ``variable_dict`` could be hard-coded in class definitions
+* Is there a way to provide depth-dependent contour levels?
+
+Also talked a little bit about `#327 <https://github.com/marbl-ecosys/MARBL/pull/327>`_: plan is to accept the PR after CIME is updated to use PGI 18.10 or later on ``hobart``. Assumption is that the DOE machines running CESM are using the latest PGI compiler so this won't be in an issue, but that should be verified.
+
+================
+October 23, 2018
+================
+
+Per `this comment <https://github.com/marbl-ecosys/MARBL/issues/53#issuecomment-431983953>`_, all that remains in `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_ is to rewrite the particulate computation routines... there is some `k`-level dependency between ``compute_scavenging()``, ``compute_large_detritus_prod()``, and ``compute_particulate_terms()`` so the plan is to combine those three routines will into one. This marks the last merged pull request before CESM 2.1.0 is released, though the documentation still needs to be updated.
+
+================
+October 16, 2018
+================
+
+For the rest of 2018, we'll set aside one meeting a month to talk science rather than software. Beginning in January, 2019, the software meeting will be biweekly, and weeks without a software meeting will have a science meeting. Notes from the science meetings will not be posted on this wiki.
+
+Code-wise, getting close to being done with ``k``-loop migration.
+
 ==================
 September 18, 2018
 ==================
