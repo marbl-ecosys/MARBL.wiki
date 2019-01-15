@@ -5,13 +5,23 @@ January 15, 2019
 General discussion
 ------------------
 
-#. Diagnostics
+#. Update on `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_ and `CESM_postprocessing <https://github.com/NCAR/CESM_postprocessing/>`_:
+
+   * Working on a branch with a goal of recreating ecosys sections of `CESM 1.3 diags <http://webext.cgd.ucar.edu/GIAF/GECO/g.e13b13.GECO_Bforced.f09_g16.20TR_SPIN.010/ocn/pd.71_80/popdiag.html>`_
+   * First step: `Ecosystem: Maps at Depth` section, goal is plots similar to `NO3 an 0m <http://webext.cgd.ucar.edu/GIAF/GECO/g.e13b13.GECO_Bforced.f09_g16.20TR_SPIN.010/ocn/pd.71_80/mod_obs_map_NO3_0m.png>`_ and `Fe at 0m <http://webext.cgd.ucar.edu/GIAF/GECO/g.e13b13.GECO_Bforced.f09_g16.20TR_SPIN.010/ocn/pd.71_80/map_Fe_0m.png>`_
+   * Second step: I don't think the current workflow in ``marbl-diags`` will play nicely with the way ``CESM_postprocessing`` parallelizes tasks, so it might be worth rethinking workflow. It shouldn't be too hard to introduce a new interface that lets us loop over variables to plot at the driver layer, which I think is the goal.
+   * Still unclear of how to generate HTML (Alice B has been working remotely and I've been focusing on the plot  generation, but pretty soon I'll be ready to make the web pages)
+   * Planning to compare to WOA 2013 -- I originally wanted to also include WOA2005 to make sure statistics are being computed correctly, but ``/glade/p/cesm/bgcwg/obgc_diag/data/obs_data/WOA2005/WOA05_ann_avg_gx1v6.nc`` doesn't match the min / max from the links above and I don't know if it's worthwhile to track down the dataset used in those original plots.
 
 MARBL Software Updates
 ----------------------
 
-#. DOIs
-#. Documentation
+#. DOIs: after setting up a DOI for Kristen, went ahead and got DOIs for MARBL in CESM 2.x releases:
+
+   * 2.0.0:
+   * 2.1.0: 
+
+#. Documentation: I think this should get bumped up in priority -- our `github.io <https://marbl-ecosys.github.io/versions/latest/index.html>`_ page is missing the CESM 2.1 documentation (and there have been several interface changes so some pages are out of date)
 
 POP Software Updates
 --------------------
