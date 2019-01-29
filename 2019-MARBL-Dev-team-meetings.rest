@@ -1,4 +1,43 @@
 ================
+January 29, 2019
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Stand-alone driver:
+
+   * Adding a regression test that calls ``surface_flux_compute()`` and ``interior_tendency_compute()`` is top priority
+
+     * Planning on pulling initial conditions / forcing data from a single column of POP, as I am not aware of any applicable analytic test case
+     * up for debate: driver can read a netcdf file, or I can hard-code values in Fortran (downside to netcdf is the need to make it available for anyone running the test)
+     * I like the idea of hard-coding values from a shallow-ish (5 - 10 level?) column if no 
+
+   * Will need to update documentation to refer back to this test
+   * This test will be a good launching point for a true stand-alone driver that includes time-stepping
+
+     * No need for that driver to be Fortran -- maybe take advantage of python ODE solvers?
+     * Another advantage to python-based driver: jupyter could incorporate a simple test case AND generate plots
+
+#. Diagnostics:
+
+   * Did a little more tweaking to plot generation, see `PR #11 <https://github.com/marbl-ecosys/marbl-diags/pull/11>`_
+   * Currently on back-burner waiting for Alice B to come back and answer some questions (I have local copy of text document, no need to get into details of what the questions are)
+   * When I come back to this, will work closely with Matt to ensure we're on the same page
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+================
 January 15, 2019
 ================
 
