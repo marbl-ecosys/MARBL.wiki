@@ -7,7 +7,7 @@ General discussion
 
 #. Diagnostics
 
-   * Current work:
+   * Current work -- (a) & (b) done a few minutes ago, I'd like to review; (c) not yet started:
 
      #. Restructure YAML configuration files for better extensibility
      #. Update existing annual climatology plots
