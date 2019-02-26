@@ -1,3 +1,53 @@
+=================
+February 26, 2019
+=================
+
+General discussion
+------------------
+
+#. Diagnostics
+
+   * Current work:
+
+     #. Restructure YAML configuration files for better extensibility
+     #. Update existing annual climatology plots
+
+        * add contour lines
+        * better colormaps (`rainbow <https://matplotlib.org/_images/sphx_glr_colormaps_007.png>`_ for tracer values (?), definitely need improved scaling for non-uniform scales; `bwr <https://matplotlib.org/_images/sphx_glr_colormap_reference_004.png>`_, centered at 0, for difference plots)
+
+     #. Additional diagnostic plot options
+
+        * E.g. fields Keith looked at in comparing JRA & CORE: nitrogen fixation and other fields under the heading "Ecosystem: Maps" in `CESM 1.3 BGC diags <http://webext.cgd.ucar.edu/GIAF/GECO/g.e13b13.GECO_Bforced.f09_g16.20TR_SPIN.010/ocn/pd.71_80/popdiag.html>`_
+
+   * I talked with Alice, have a much better grasp on how ``marbl-diags`` will interact with ``CESM_postprocessing``
+
+#. MARBL-adjacent projects
+
+   * Kristen is looking for a way to smooth SSH before computing some correlations, Matt asked me to investigate Loess filter as option. I found an existing python package, but have some concerns:
+
+     #. I'm not sure I can shoehorn in global data (was thinking about applying filter region-by-region, using POP's region mask)
+     #. It's an expensive method (filter weights at a grid point are based on distance to nearest neighbors)
+     #. I need to read up a little more on the parameters controlling the filter (first attempt at filtering a global dataset didn't come out looking so great)
+
+MARBL Software Updates
+----------------------
+
+#. New PR: `#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_ has Kristen's explicit calcifier updates to allow adding coccolithophores
+
+   * Also have open PRs for `Jessica's size-resolved plankton model <https://github.com/marbl-ecosys/MARBL/pull/328>`_ and a `PGI compiler bugfix <https://github.com/marbl-ecosys/MARBL/pull/327>`_ that is hard to test because PGI's latest community compiler doesn't run on the latest macOS (10.14 / Mojave)
+
+#. Single column testing update: mostly stalled as I focus on other work
+
+   * Decent notes should allow me to pick it back up again when I have the time
+   * I'd like to get the explicit calcifiers and size-resolved plankton settings onto ``development`` before coming back to the single-column tests (requires code review and more thorough CESM test suite; I think both PRs can be done in a bit-for-bit manner but that might require moving Fortran parameters into MARBL's input settings file)
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ================
 January 29, 2019
 ================
