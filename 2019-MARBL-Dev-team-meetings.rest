@@ -19,7 +19,7 @@ General discussion
 
         * E.g. fields Keith looked at in comparing JRA & CORE: nitrogen fixation and other fields under the heading "Ecosystem: Maps" in `CESM 1.3 BGC diags <http://webext.cgd.ucar.edu/GIAF/GECO/g.e13b13.GECO_Bforced.f09_g16.20TR_SPIN.010/ocn/pd.71_80/popdiag.html>`_
 
-   * I talked with Alice, have a much better grasp on how ``marbl-diags`` will interact with ``CESM_postprocessing``
+   * I talked with Alice, have a much better grasp on how ``marbl-diags`` will interact with ``CESM_postprocessing``. In the meantime, ``jinja2`` in ``marbl-diags`` to generate stand-alone HTML?
 
 #. MARBL-adjacent projects
 
