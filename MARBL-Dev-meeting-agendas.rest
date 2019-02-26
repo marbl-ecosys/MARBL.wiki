@@ -5,9 +5,9 @@ Template
 Meeting agendas should follow the following template:
 
 ```
-====
-DATE
-====
+============
+MMM DD, YYYY
+============
 
 General discussion
 ------------------
