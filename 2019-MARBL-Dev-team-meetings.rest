@@ -1,3 +1,37 @@
+=============
+April 9, 2019
+=============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Merged `#328 <https://github.com/marbl-ecosys/MARBL/pull/328>`_, which adds Arrhenius temperature scaling option and finer-grained grazing diagnostics (Jessica's SPECTRA code should run out-of-the-box now)
+
+POP Software Updates
+--------------------
+
+#. `cesm_pop_2_1_20190322 <https://svn-ccsm-models.cgd.ucar.edu/pop2/trunk_tags/cesm_pop_2_1_20190322/>`_ has changes necessary to run SPECTRA (larger max tavg count, different initial condition file when running SPECTRA)
+#. Working on updates to both CESM 2.1 release branch and CESM 2.2 development to run with poorly-balanced PE layouts
+
+   * Run when ``nblocks_clinic < max_blocks_clinic`` on some tasks
+   * Run in the special case of above when ``nblocks_clinic = 0`` on some tasks
+
+   Note that this issue affect the base POP code as well as the MARBL driver... so Keith fixed the base code and I'm getting the C1850ECO tests to pass
+
+****
+
+===========
+No Meetings
+===========
+
+* March 26, 2019 (everyone out of town for local school spring break)
+* March 12, 2019 (goodbye party for J. Luo)
+
 =================
 February 26, 2019
 =================
