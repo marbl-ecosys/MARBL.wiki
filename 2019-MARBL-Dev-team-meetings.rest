@@ -11,6 +11,10 @@ MARBL Software Updates
 ----------------------
 
 #. Merged `#328 <https://github.com/marbl-ecosys/MARBL/pull/328>`_, which adds Arrhenius temperature scaling option and finer-grained grazing diagnostics (Jessica's SPECTRA code should run out-of-the-box now)
+#. Upcoming work:
+
+   * After ``cesm2_2_beta02`` tag is made, Kristen and I will work on getting her explicit calcifier work onto `development` (`#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_)
+   * Sounds like `#146 <https://github.com/marbl-ecosys/MARBL/issues/146>`_ (adding ``latitude`` and other variables to ``marbl_domain_type``) is a priority now as well
 
 POP Software Updates
 --------------------
