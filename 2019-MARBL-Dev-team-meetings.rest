@@ -11,6 +11,9 @@ MARBL Software Updates
 ----------------------
 
 #. Merged `#328 <https://github.com/marbl-ecosys/MARBL/pull/328>`_, which adds Arrhenius temperature scaling option and finer-grained grazing diagnostics (Jessica's SPECTRA code should run out-of-the-box now)
+
+   * Answer-changing on some compilers (including intel), so only available in CESM 2.2 or later (not in 2.1)
+
 #. Upcoming work:
 
    * After ``cesm2_2_beta02`` tag is made, Kristen and I will work on getting her explicit calcifier work onto `development` (`#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_)
