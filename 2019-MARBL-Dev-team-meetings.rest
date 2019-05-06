@@ -1,3 +1,51 @@
+===========
+May 6, 2019
+===========
+
+General discussion
+------------------
+
+#. Diagnostics: I have a notebook to compare JRA and CORE: `a few time series of global means <https://github.com/mnlevy1981/MARBL-notebooks/blob/master/hindcast_JRA_vs_CORE.ipynb>`_
+
+   #. What variables would be useful to look at in this framework? (adding additional 2D fields is trivial, adding 3D fields will just require a vertical integral that I assume ``esmlab`` can do)
+   #. Should we generate these plots in `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_?
+   #. I converted Who's single cycle of the JRA-forced hindcast to time series in order to make these plots -- should I copy them from my scratch space into ``/glade/p/cgd/oce/projects/JRA55/IAF`` so they don't get scrubbed? It's roughly 1 TB of data.
+
+MARBL Software Updates
+----------------------
+
+#. Single column test progress
+
+   * more robust build system (for turning on netCDF support if needed)
+   * not sure of the best way to store input data, tempted to just keep it in the MARBL repo (current version is a 2-column file and 98 KB, so even adding 4 or 5 more columns is probably not a burden for git). Test currently fails on TravisCI due to lack of file to read:
+
+     ```
+(run_exe): Running following command:
+(run_exe): /home/travis/build/mnlevy1981/MARBL/tests/driver_exe/marbl.exe -n test.nml
+Beginning compute_cols test...
+MARBL ERROR (marbl_io_mod:netcdf_check): netCDF error: No such file or directory
+MARBL ERROR (marbl_io_mod:marbl_io_open): Error reported from nf90_open(marbl.nc)
+MARBL ERROR (marbl_compute_cols_drv:initalize): Error reported from marbl_io_open
+MARBL ERROR (marbl_compute_cols_drv:test): Error reported from initialize
+     ```
+
+#. Kristen is happy with her update to make her coccolithophore branch CESM 2.1 compatible (and that's been tagged), but we haven't found time to bring her up to date with the latest MARBL ``development``: that's holding up `#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_
+
+POP Software Updates
+--------------------
+
+#. Keith and I talked about what moving POP to git means for MARBL development -- will abandon the idea of a ``marbl_dev`` branch and just push our changes directly to ``master``. This is in line with the typical git workflow, and I think MARBL is stable enough that we've outgrown the need for ``marbl_dev`` anyway.
+
+****
+
+==========
+No Meeting
+==========
+
+* April 23, 2019 (Mike home with a sick kid)
+
+****
+
 =============
 April 9, 2019
 =============
