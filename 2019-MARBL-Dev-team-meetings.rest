@@ -33,7 +33,7 @@ MARBL ERROR (marbl_compute_cols_drv:test): Error reported from initialize
 
 #. Kristen is happy with her update to make her coccolithophore branch CESM 2.1 compatible (and that's been tagged), but we haven't found time to bring her up to date with the latest MARBL ``development``: that's holding up `#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_
 
-#. PGI latest community edition (i.e. free version) is available - [19.4](https://www.pgroup.com/products/community.htm) includes macos mojave support (18.10, the last community edition, runs on macos 10.13 but not 10.14). No issues building out of the box with it.
+#. PGI latest community edition (i.e. free version) is available - `PGI 19.4 <https://www.pgroup.com/products/community.htm>`_ includes macos mojave support (18.10, the last community edition, runs on macos 10.13 but not 10.14). No issues building out of the box with it.
 
 POP Software Updates
 --------------------
