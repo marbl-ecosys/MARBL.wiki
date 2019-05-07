@@ -11,6 +11,8 @@ General discussion
    #. Should we generate these plots in `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_?
    #. I converted Who's single cycle of the JRA-forced hindcast to time series in order to make these plots -- should I copy them from my scratch space into ``/glade/p/cgd/oce/projects/JRA55/IAF`` so they don't get scrubbed? It's roughly 1 TB of data.
 
+#. MOM driver as a priority ahead of A. Shao visit this summer?
+
 MARBL Software Updates
 ----------------------
 
