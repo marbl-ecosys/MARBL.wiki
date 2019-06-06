@@ -1,3 +1,47 @@
+============
+July 2, 2019
+============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Kristen's PR (`#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_) to bring in explicit calcifiers:
+
+   * Up to date with ``development``
+   * Reviewed with Keith and Mike
+   * Mike doing some updates to general infrastructure, then Kristen has some work to do
+
+POP Software Updates
+--------------------
+
+#. Updates needed to go with explicit calcifier work:
+
+   * Add a new test to the test suite
+   * Question: what's the best way to initialize data? Three options, ranked from Mike's most- to least-preferred
+
+     #. Create a new initial data set that is just a copy of the current ``init_ecosys_init_file`` (for both ``x1`` and ``x3`` grids) but also containing ``cocco`` tracers (that are copies of the ``sp`` tracer values), use it when running with Kristen's tracers
+     #. Same as above, but make it the default init file for running regardless of whether user wants cocco tracers or not
+     #. Use ``io_read_fallback`` to initialize the cocco tracers, don't modify initial condition file at all
+
+#. Updates on `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_
+
+   * Worked on it at the early June hackathon
+
+MOM Software Updates
+--------------------
+
+#. Mike started work on the MOM driver
+
+   #. Alper's fork of `CESM <https://github.com/alperaltuntas/cesm>`_ now includes MARBL as an external
+   #. The ``buildlib`` script in the `MOM6 interface <https://github.com/ESCOMP/MOM_interface>`_ builds MARBL
+
+****
+
 ===========
 No Meetings
 ===========
