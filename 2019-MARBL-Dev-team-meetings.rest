@@ -14,7 +14,7 @@ MARBL Software Updates
 
    * Up to date with ``development``
    * Reviewed with Keith and Mike
-   * Mike doing some updates to general infrastructure, then Kristen has some work to do
+   * Mike made some updates to general infrastructure, now Kristen has some work to do (after OCB)
 
 POP Software Updates
 --------------------
@@ -39,6 +39,11 @@ MOM Software Updates
 
    #. Alper's fork of `CESM <https://github.com/alperaltuntas/cesm>`_ now includes MARBL as an external
    #. The ``buildlib`` script in the `MOM6 interface <https://github.com/ESCOMP/MOM_interface>`_ builds MARBL
+   #. Setting ``USE_MARBL_TRACERS = True`` runs ``marbl_instances%init()`` and registers the 32 resulting tracers
+
+      * No initial conditions provided, so tracers are all set to 0
+      * Need a namelist flag somewhere to set ``num_PAR_subcols`` (current init sets value to 1)
+      * Need to figure out how many active cells can be passed to ``surface_flux_compute()`` at a time (i.e. the MOM6 equivalent to the number of active cells on a POP block)
 
 ****
 
