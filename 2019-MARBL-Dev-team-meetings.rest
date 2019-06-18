@@ -16,6 +16,8 @@ MARBL Software Updates
    * Reviewed with Keith and Mike
    * Mike made some updates to general infrastructure, now Kristen has some work to do (after OCB)
 
+#. Single column test progress
+
 POP Software Updates
 --------------------
 
