@@ -1,6 +1,6 @@
-============
-July 2, 2019
-============
+=============
+July 16, 2019
+=============
 
 General discussion
 ------------------
@@ -12,23 +12,18 @@ MARBL Software Updates
 
 #. Kristen's PR (`#330 <https://github.com/marbl-ecosys/MARBL/pull/330>`_) to bring in explicit calcifiers:
 
-   * Up to date with ``development``
-   * Reviewed with Keith and Mike
-   * Mike made some updates to general infrastructure, now Kristen has some work to do (after OCB)
+   * Merged onto ``development``!
 
 #. Single column test progress
+
+   * Should I add ``MARBL_TEND_[tracer_sname]`` and ``MARBL_SFLUX_[tracer_sname]`` to diagnostics? I have `a notebook <https://nbviewer.jupyter.org/github/mnlevy1981/MARBL-notebooks/blob/master/Compare%20stand-alone%20to%20POP.ipynb>`_ that compares diagnostic output from single column test with a single timestep of POP... but variables like ``TEND_NO3`` in POP contain lots more than just the MARBL contribution (horizontal operators, vertical mixing, etc)
 
 POP Software Updates
 --------------------
 
-#. Updates needed to go with explicit calcifier work:
+#. Kristen's explicit calcifier branch: POP `pull request #13 <https://github.com/ESCOMP/POP2-CESM/pull/13>`_
 
-   * Add a new test to the test suite
-   * Question: what's the best way to initialize data? Three options, ranked from Mike's most- to least-preferred
-
-     #. Create a new initial data set that is just a copy of the current ``init_ecosys_init_file`` (for both ``x1`` and ``x3`` grids) but also containing ``cocco`` tracers (that are copies of the ``sp`` tracer values), use it when running with Kristen's tracers
-     #. Same as above, but make it the default init file for running regardless of whether user wants cocco tracers or not
-     #. Use ``io_read_fallback`` to initialize the cocco tracers, don't modify initial condition file at all
+   * There's another PR open, waiting to hear from Alper about the right order to merge the PRs
 
 #. Updates on `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_
 
@@ -53,6 +48,7 @@ MOM Software Updates
 No Meetings
 ===========
 
+* July 2, 2019 (Matt out of town; Keith and Mike chatted informally)
 * June 18, 2019 (CESM Workshop)
 * June 4, 2019 (Python hackathon at NCAR)
 * May 21, 2019 (Mike out of town)
