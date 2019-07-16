@@ -8,7 +8,7 @@ General discussion
 #. Updates on `marbl-diags <https://github.com/marbl-ecosys/marbl-diags>`_
 
    * Worked on it at the early June hackathon
-   * Uses latest ``esmlab``: I found a bug in the latest release (Apr 27, 2019); Anderson and I fixed it, but until another release is made the diagnostic tools require ``master``
+   * Uses latest ``esmlab``: I found `a bug <https://github.com/NCAR/esmlab/issues/137>`_ in the latest release (Apr 27, 2019); Anderson and I fixed it, but until another release is made the diagnostic tools require ``master``
 
 MARBL Software Updates
 ----------------------
