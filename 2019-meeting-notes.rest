@@ -1,4 +1,25 @@
 ================
+January 29, 2019
+================
+
+Lots of discussion on what a stand-alone test for the interior tendency and surface flux ``compute()`` subroutines should look like. Some decisions:
+
+#. Test will need to read in initial state and forcings, and provide output (diagnostics, tendencies, and surface fluxes)
+#. Extract above data from a POP run
+#. Test will run on multiple columns. Some possible choices:
+
+   #. OMZ column (eq. Pacific)
+   #. multiple PAR columns (Southern Ocean)
+   #. Some functional groups = 0 (e.g. high-latitude => no diaz)
+   #. Arctic vs Antarctic @ Jan 1 [darkness vs ice]?
+   #. Subtropical Atlantic (high Fe)
+
+#. Ability to run with multiple instances & multiple columns per instance would be valuable for documenting the process
+#. Test written in Fortran to provide additional example for GCM developers
+
+****
+
+================
 January 15, 2019
 ================
 
