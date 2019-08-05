@@ -1,3 +1,35 @@
+===========
+May 7, 2019
+===========
+
+
+****
+
+=============
+April 9, 2019
+=============
+
+1. Talk to Kristen about getting her branch onto CESM 2.1 in addition to ``development`` / ``stable``
+
+   * alternatively, if Kristen's work only goes on ``development`` / ``stable``, can a sandbox based on CESM 2.1 use ``development`` tag? (Or use Kristen's branch directly at a commit compatible with 2.1)
+
+2. Guiding principle: ``cesm2.1`` branch is primarily for bugfixes (that will also go on ``development``); bit-for-bit refactors can be decided on a case-by-case basis (some might be useful to have in 2.1). Feature of spin-up mods is also necessary for 2.1 release.
+
+3. Finding nearest neighbor (for Loess filter): take dot products, look for largest (i.e. largest cos theta)
+
+   * basin mask to avoid mixing atlantic and pacific?
+
+4. Diagnostics: still haven't vetted JRA runs
+
+   * are we the hold up on JRA progress?
+
+5. Should we start with the MOM coupling soon?
+
+   * aim to have MARBL implementation by end of 2019
+   * having it prior to MARBL 1.0.0 release will raise confidence in MARBL interface
+
+****
+
 =================
 February 26, 2019
 =================
