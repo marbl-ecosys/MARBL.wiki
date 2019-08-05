@@ -1,3 +1,21 @@
+=================
+February 26, 2019
+=================
+
+Lots of talk about the diagnostics package. Some thoughts:
+
+#. Have ``datasets.yml`` be a curated list of datasets, while ``user_datasets.yml`` can be used for one-off experiments
+#. Remove variable names from defaults in analysis elements block (user must specify variables to look at)
+#. Analysis can be based on python-defined categories (e.g. ``3d_maps_on_levels``, ``surface_processes``, ``biological_pump_processes``, ``oxygen_cycle``, ``forcing``)
+
+   * Would need to track what operators are needed by each category, preferably not hard-coded in python
+
+#. replace ``MidPointNorm`` with other class from ``matplotlib`` (binned colorbar?)
+#. ``stats_in_title`` should be ``True`` by default
+
+
+****
+
 ================
 January 29, 2019
 ================
