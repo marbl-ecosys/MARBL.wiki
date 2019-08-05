@@ -17,6 +17,16 @@ Lots of discussion on what a stand-alone test for the interior tendency and surf
 #. Ability to run with multiple instances & multiple columns per instance would be valuable for documenting the process
 #. Test written in Fortran to provide additional example for GCM developers
 
+Thoughts on a python version of the test. Something like
+
+```
+>>> import MARBL
+>>> MARBL.init() ...
+```
+
+#. How to deal with diagnostics? black-box ODE solvers might not be compatible with how we typically think of diagnostics
+#. Possibility: ``marbl.F90`` -> python, replace ``marbl_driver_nml`` with python options (argparse? pytest?) and then keep everything called in the ``select case (trim(testname))`` block in Fortran
+
 ****
 
 ================
