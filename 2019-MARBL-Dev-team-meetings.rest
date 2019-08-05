@@ -1,3 +1,43 @@
+===============
+August 13, 2019
+===============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Testing the ``compute()`` routines with Travis uncovered an old GNU compiler bug
+
+   * Similar to [a bug that Keith reported](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=68546) (which I don't actually think has been fixed)
+   * ``gfortran`` 4.8, which is what we have access to on TravisCI, messes up ``marbl_co2calc_mod.F90`` subroutines due to ``associate`` statements pointing to derived type elements
+   * Problem was resolved in 4.9 and beyond
+   * I don't see an easy way to update gfortran version on Travis without breaking netCDF (also needed for stand-alone test of ``compute()`` routines
+   * See [a quick repo I put together](https://github.com/mnlevy1981/gfort_bug)
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
+****
+
+==========
+No Meeting
+==========
+
+* July 30, 2019: (Matt out of town; Keith and Mike chatted informally)
+
 =============
 July 16, 2019
 =============
