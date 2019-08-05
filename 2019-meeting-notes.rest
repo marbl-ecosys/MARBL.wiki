@@ -2,6 +2,42 @@
 May 7, 2019
 ===========
 
+Single column test notes: picked some POP grid points to potentially use:
+
+* OMZ -- (264, 230): 257.6 E, 11.5 N
+* Arctic Circle (no sunlight, near-zero diazC?) -- (195, 360): 216.7 E, 81.9 N
+* Low KMT (sediment burial with non-trivial biomass) -- (158, 148): 138.3 E, -10.3 N
+* Negative diazCHL (update this coordinate?) -- (202, 68)
+* Multiple PAR columns (largest QSW_BIN_06) -- (157, 37): 137.2 E, -59.5 N
+* High Iron (two possibilities)
+
+  * (288, 297): 285.2 E, 38.6 N
+  * (288, 294): 285.1 E, 37.2 N
+
+* Extreme Latitudes (two possibilities)
+
+  * (174, 365): 217 E, 87.3 N
+  * (210, 2): 196.8 E, -78.2 N
+
+More thoughts on diagnostics:
+
+#. Definitely want time series / global averages in MARBL diags
+
+   * vars to include: get list from Keith (it's a lot)
+
+#. No need to put time series of Who's run in ``/glade/p`` -- setting up a new hindcast (will start after cheyenne comes back up)
+
+#. Eventually get from an upcoming hindcast (or PI control)
+
+#. Regression testing: write a ``cprnc``-esque python script using ``numpy`` and ``allclose``
+
+#. Look at docker (Anderson) as a way to generate consistent environment across machines
+
+#. instead of marbl-diags framework, can we combine notebooks and ``sphinx`` to make an easy-to-browse set of plots?
+
+#. diagnostics: better use of collections (``xcollections`` was an early attempt); tell the class "I want the average of years 5 - 7 of variable X" and it looks to see if it exists, then looks to see if annual averages of years 5, 6, and 7 exist, then just computes the annual averages of those years and averages them together. Need flag to cache specific steps?
+   * maybe team up with Anderson?
+   * maybe limp along with ad-hoc diagnostics and then work towards more optimal solution laid out above
 
 ****
 
