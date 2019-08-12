@@ -1,3 +1,17 @@
+=============
+July 16, 2019
+=============
+
+In the MOM driver, Mike will look into moving the ``marbl_instance%init()`` call from ``register_tracers()`` to ``init_MARBL_tracers()``. And for the MARBL diagnostics, he'll spend a few days ironing out the interface / tying in to ``pop-tools`` and ``intake-esm`` (either mid-August or sometime in September).
+
+For MARBL, we discussed dropping the ``Jint_*tot`` diagnostics altogether. `PR #247 <https://github.com/marbl-ecosys/MARBL/pull/247>`_ addressed `issue #1 <https://github.com/marbl-ecosys/MARBL/issues/1>`_, and MARBL will now abort if mass is not conserved. One idea that was floated was to include an option to turn off the abort, and only provide the diagnostic output if the abort is turned off.
+
+We also noticed that ``lecovars_full_depth_tavg`` only applies to tracers, not to other truncated diagnostics. To make it live up to its name, this variable should be used to determine ``truncate`` for variables like ``PAR_avg`` and ``graze_auto_TOT``. Also, there is no need for a separate ``ciso`` version -- the carbon isotope diagnostics should behave the same way as the base tracer diagnostics.
+
+Lastly, the stand-alone driver that Mike is using should mimic POP diagnostic names for the surface flux and interior tendencies. This means outputting ``STF_[tracer]`` instead of ``[tracer]_SFLUX`` and ``J_[tracer]`` instead of ``TEND_[tracer]``. This will just make it easier to compare output from the test with data extracted from a POP run.
+
+****
+
 ===========
 May 7, 2019
 ===========
