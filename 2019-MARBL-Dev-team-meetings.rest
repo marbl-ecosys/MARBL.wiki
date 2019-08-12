@@ -5,7 +5,7 @@ August 13, 2019
 General discussion
 ------------------
 
-#. 
+#. Follow-up: I asked why MARBL and CVMix are in the CESM ``Externals.cfg`` file in the CESM branch that also provides MOM as an active component (rather than letting MOM and POP each decide on their own what version to use)
 
 MARBL Software Updates
 ----------------------
