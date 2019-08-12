@@ -36,6 +36,7 @@ More thoughts on diagnostics:
 #. instead of marbl-diags framework, can we combine notebooks and ``sphinx`` to make an easy-to-browse set of plots?
 
 #. diagnostics: better use of collections (``xcollections`` was an early attempt); tell the class "I want the average of years 5 - 7 of variable X" and it looks to see if it exists, then looks to see if annual averages of years 5, 6, and 7 exist, then just computes the annual averages of those years and averages them together. Need flag to cache specific steps?
+
    * maybe team up with Anderson?
    * maybe limp along with ad-hoc diagnostics and then work towards more optimal solution laid out above
 
