@@ -1,4 +1,37 @@
 ===============
+August 27, 2019
+===============
+
+General discussion
+------------------
+
+#. Kristen's up and running with preformed tracers
+
+   * Kludgy addition to POP, rather than new tracer module in MARBL
+   * Will be a good resource when finally tackling relevant issue ticket (`#85 <https://github.com/marbl-ecosys/MARBL/issues/85>`_)
+
+MARBL Software Updates
+----------------------
+
+#. Started review process for testing the ``compute()`` functions (PR `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_) by looking at the Fortran code
+
+   * Some small changes in the library itself
+   * New code I introduced to handle netCDF I/O in the driver needs more attention
+   * Future reviews will look at the infrastructure changes that support the Fortran (done) and updates to the documentation ("in progress" is a generous statement, but documentation is not done yet)
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. Will get back to this towards the end of the week, and plan on making MOM driver my focus for September while A. Shao is here
+
+****
+
+===============
 August 13, 2019
 ===============
 
