@@ -19,6 +19,24 @@ MARBL Software Updates
    * New code I introduced to handle netCDF I/O in the driver needs more attention
    * Future reviews will look at the infrastructure changes that support the Fortran (done) and updates to the documentation ("in progress" is a generous statement, but documentation is not done yet)
 
+#. Need to update tolerances in ``netcdf_comparison.py``, hobart (with nag) exceeds current threshold (cheyenne with intel)
+
+   ```
+   $ ./netcdf_comparison.py -b ../tests/input_files/baselines/compute_cols.history.nc -n ../tests/regression_tests/compute_cols/history_1inst.nc --strict loose
+   Comparing ../tests/regression_tests/compute_cols/history_1inst.nc to the baseline ../tests/input_files/baselines/compute_cols.history.nc
+
+   Variable: CaCO3_ALT_CO2_REMIN
+   ... Max relative error (1.269977619739531e-12) exceeds 1e-12
+
+   Variable: CaCO3_REMIN
+   ... Max relative error (1.269977619739531e-12) exceeds 1e-12
+
+   Variable: J_diatChl
+   ... Max relative error (1.3781065128061617e-12) exceeds 1e-12
+
+   Differences found between files!
+   ```
+
 POP Software Updates
 --------------------
 
