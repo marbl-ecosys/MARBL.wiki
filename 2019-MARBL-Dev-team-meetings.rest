@@ -1,8 +1,48 @@
+==================
+September 24, 2019
+==================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Close to finished with stand-alone test of compute subroutines
+
+   * Code has been reviewed, post-review clean-up done as well
+   * Still need to update documentation
+   * Still need to include scripts for generating initial conditions / forcing fields from a POP run
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. Lots of infrastructure updates
+
+   * New ``C1850MOMECO`` and ``G1850MOMECO`` compsets that turn MARBL on out of the box
+   * Updated PE layouts for ``cheyenne`` to reduce runtime
+   * ``buildnml`` runs MARBL scripts to generate ``marbl_in``, which is read by MOM
+
+     * Currently using default settings for ``CESM_x1`` grid
+
+#. Working on initial condition file / forcings
+
+   * Both generating the files and figuring out how MOM6 reads them in
+
+****
+
 ==========
 No Meeting
 ==========
 
-* September 10, 2019: (CGD town hall during regular meeting time)
+* September 10, 2019 (CGD town hall during regular meeting time)
 
 ****
 
@@ -95,7 +135,7 @@ MOM Software Updates
 No Meeting
 ==========
 
-* July 30, 2019: (Matt out of town; Keith and Mike chatted informally)
+* July 30, 2019 (Matt out of town; Keith and Mike chatted informally)
 
 ****
 
