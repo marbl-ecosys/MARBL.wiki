@@ -5,7 +5,12 @@ September 24, 2019
 General discussion
 ------------------
 
-#. 
+#. `SIParCS <https://www2.cisl.ucar.edu/siparcs>`_ student? (Summer Internships in Parallel Computational Science)
+
+   * PRO: Would be nice to get a student involved in MARBL development
+   * CON: I don't know what issue(s) would be appropriate for a student in this program
+   * Requires a co-sponsor in CISL
+   * 2020 Internship Statements of Work - due by October 9, 2019
 
 MARBL Software Updates
 ----------------------
@@ -28,6 +33,7 @@ MOM Software Updates
 
    * New ``C1850MOMECO`` and ``G1850MOMECO`` compsets that turn MARBL on out of the box
    * Updated PE layouts for ``cheyenne`` to reduce runtime
+   * Write MARBL log to ``stdout``
    * ``buildnml`` runs MARBL scripts to generate ``marbl_in``, which is read by MOM
 
      * Currently using default settings for ``CESM_x1`` grid
