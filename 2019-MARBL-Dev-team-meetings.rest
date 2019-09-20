@@ -40,7 +40,7 @@ MOM Software Updates
 
 #. Working on initial condition file / forcings
 
-   * Both generating the files and figuring out how MOM6 reads them in
+   * Both `generating the files <https://nbviewer.jupyter.org/github/mnlevy1981/marbl-forcing/blob/MOM_ic/initial_conditions/gen_mom6_omip_IC.ipynb>`_ and figuring out how MOM6 reads them in
 
 ****
 
