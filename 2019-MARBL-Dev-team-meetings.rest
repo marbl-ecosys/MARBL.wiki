@@ -1,3 +1,39 @@
+================
+October 22, 2019
+================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. Update on `#156 <https://github.com/marbl-ecosys/MARBL/issues/156>`_
+
+   * `Kanban board <https://github.com/mnlevy1981/MARBL/projects/1>`_ shows we're almost done
+   * Still need to finish documentation, but that's close
+   * Still need to document how the initial condition file was created
+   * Probably going to skip the Travis CI cleanup
+
+#. Question for Keith: what needs to be done for CESM 2.1.2?
+
+   * Column of `MARBL 1.0.0 project <https://github.com/marbl-ecosys/MARBL/projects/2>`_ still accurate?
+   * Anything I can do to help?
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
 ==================
 September 24, 2019
 ==================
