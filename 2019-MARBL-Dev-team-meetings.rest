@@ -30,7 +30,10 @@ POP Software Updates
 MOM Software Updates
 --------------------
 
-#. 
+#. Not much progress, as I realized I wanted to finish the stand-alone driver first
+
+   * I think I'll want to update the documentation (especially `How to Use MARBL in a GCM <https://marbl-ecosys.github.io/versions/latest/usr-guide/GCM-interface/index.html>`_)
+   * I do have a `kanban board <https://github.com/mnlevy1981/MOM6/projects/1>`_ to track progress of the MOM driver
 
 ****
 
