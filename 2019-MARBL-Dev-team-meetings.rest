@@ -2,10 +2,13 @@
 October 22, 2019
 ================
 
-General discussion
-------------------
+MOM Software Updates
+--------------------
 
-#. 
+#. Not much progress, as I realized I wanted to finish the stand-alone driver first
+
+   * I think I'll want to update the documentation (especially `How to Use MARBL in a GCM <https://marbl-ecosys.github.io/versions/latest/usr-guide/GCM-interface/index.html>`_)
+   * I do have a `kanban board <https://github.com/mnlevy1981/MOM6/projects/1>`_ to track progress of the MOM driver
 
 MARBL Software Updates
 ----------------------
@@ -22,18 +25,10 @@ MARBL Software Updates
    * Column of `MARBL 1.0.0 project <https://github.com/marbl-ecosys/MARBL/projects/2>`_ still accurate?
    * Anything I can do to help?
 
-POP Software Updates
---------------------
+General discussion
+------------------
 
-#. 
-
-MOM Software Updates
---------------------
-
-#. Not much progress, as I realized I wanted to finish the stand-alone driver first
-
-   * I think I'll want to update the documentation (especially `How to Use MARBL in a GCM <https://marbl-ecosys.github.io/versions/latest/usr-guide/GCM-interface/index.html>`_)
-   * I do have a `kanban board <https://github.com/mnlevy1981/MOM6/projects/1>`_ to track progress of the MOM driver
+#. I added this to the `science group agenda <https://docs.google.com/document/d/1VqsezXKXn3RwALnPiXyN3ontxhcv_qCyXsq747-Jv9E/edit>`_ as well, but should we be concerned about the trouble Magdalena reproducing her CESM 1 results in CESM 2? My concern is that it's a sign of poor tuning or something else going wrong in the current code base.
 
 ****
 
