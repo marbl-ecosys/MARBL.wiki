@@ -28,7 +28,7 @@ MARBL Software Updates
 General discussion
 ------------------
 
-#. I added this to the `science group agenda <https://docs.google.com/document/d/1VqsezXKXn3RwALnPiXyN3ontxhcv_qCyXsq747-Jv9E/edit>`_ as well, but should we be worried about the trouble Magdalena reproducing her CESM 1 results in CESM 2? My concern is that it's a sign of poor tuning or something else going wrong in the current code base.
+#. I added this to the `science group agenda <https://docs.google.com/document/d/1VqsezXKXn3RwALnPiXyN3ontxhcv_qCyXsq747-Jv9E/edit>`_ as well, but should we be worried about how Magdalena can't reproduce her CESM 1 results in CESM 2? My concern is that it's a sign of poor tuning or something else going wrong in the current code base.
 
 ****
 
