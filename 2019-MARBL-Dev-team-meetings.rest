@@ -15,6 +15,8 @@ General discussion
      * I've asked the data task force team for guidance on where to keep the output
      * For now we'll require ``cesm2-marbl`` users to run on ``casper``, which can access campaign storage directly
 
+#. Kristen's tuning runs (status update from Matt?)
+
 MARBL Software Updates
 ----------------------
 
