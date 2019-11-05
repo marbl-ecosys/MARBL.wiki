@@ -5,6 +5,7 @@ November 5, 2019
 General discussion
 ------------------
 
+#. Kristen's tuning runs (status update from Matt?)
 #. `MARBL paper for CESM 2 Special Edition <https://github.com/marbl-ecosys/cesm2-marbl>`_
 
    * Finalizing ``intake-esm`` collections for various datasets
@@ -15,8 +16,6 @@ General discussion
      * `ocn/proc` only, right? (No need for other output from other components?)
      * I've asked the data task force team for guidance on where to keep the output
      * For now we'll require ``cesm2-marbl`` users to run on ``casper``, which can access campaign storage directly
-
-#. Kristen's tuning runs (status update from Matt?)
 
 MARBL Software Updates
 ----------------------
