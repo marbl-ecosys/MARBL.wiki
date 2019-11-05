@@ -12,6 +12,7 @@ General discussion
 
      * Definitely moving ``historical`` (``b40.20th.1deg.bdrd.001``)
      * Any other datasets useful to have?
+     * `ocn/proc` only, right? (No need for other output from other components?)
      * I've asked the data task force team for guidance on where to keep the output
      * For now we'll require ``cesm2-marbl`` users to run on ``casper``, which can access campaign storage directly
 
