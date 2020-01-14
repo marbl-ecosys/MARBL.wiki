@@ -5,35 +5,7 @@ No Meetings
 * December 31, 2019 (New Year's Eve)
 * December 17, 2019 (CGD Holiday Party)
 * December 3, 2019 (Conflict with another NCAR meeting)
-
-****
-
-=================
-November 19, 2019
-=================
-
-General discussion
-------------------
-
-#. Where things are with `cesm2-marbl <https://github.com/marbl-ecosys/cesm2-marbl>`_ (figures and plots for the CESM2 MARBL paper)
-
-   * `Iron Flux notebook <https://github.com/marbl-ecosys/cesm2-marbl/blob/master/notebooks/forcing_iron_flux.ipynb>`_ is on master (proof of concept -- latest ``intake-esm`` and a couple of plots). `Note discrepency between member id and case name for SSP.`
-   * Working on recreating global table of values from Moore et al. (2013). `Still in progress <https://github.com/mnlevy1981/cesm2-marbl/blob/global_table/notebooks/Global%20Flux%20Table.ipynb>`_ (maybe better to look at via `JupyterHub <https://jupyterhub.ucar.edu/>`_).
-
-MARBL Software Updates
-----------------------
-
-#. 
-
-POP Software Updates
---------------------
-
-#. 
-
-MOM Software Updates
---------------------
-
-#. 
+* November 19, 2019
 
 ****
 
