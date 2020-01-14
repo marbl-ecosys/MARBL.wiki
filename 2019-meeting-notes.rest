@@ -1,4 +1,14 @@
 ===============
+August 27, 2019
+===============
+
+One thing to talk to Kristen about: resetting to wrong time level at the moment (using ``oldtime`` instead of average of ``oldtime`` and ``curtime``) [coming back to these notes a little late, but I believe that's the correct time level)
+
+Also, I should run the netCDF comparison tests for the stand-alone driver on izumi in addition to hobart
+
+****
+
+===============
 August 13, 2019
 ===============
 
