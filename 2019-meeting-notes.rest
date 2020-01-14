@@ -1,3 +1,33 @@
+================
+November 5, 2019
+================
+
+Lots of discussion on the CESM2 special edition paper:
+
+#. Keith has a `script <https://github.com/klindsay28/CESM2_coup_carb_cycle_JAMES/blob/master/get_atm_cmip5_files.sh>`_ for pulling data off of HPSS -- can be modified for ocean needs
+
+   * Data should be stored in ``/glade/p/cgd/oce/projects/cesm2-marbl/intake-esm-data/``
+
+#. Once data is on ``/glade/p``, I need to set up ``intake-esm`` catalog for it
+#. Keith also has a script (``/glade/work/klindsay/analysis/CESM2_coup_carb_cycle_JAMES/run_nb_ocn.csh``) to re-run notebooks from a shell that may prove useful. Main line is
+
+   ```
+       jupyter nbconvert --to notebook --inplace \
+           --ExecutePreprocessor.kernel_name=python \
+           --ExecutePreprocessor.timeout=3600 \
+           --execute $NOTEBOOK_FILENAME
+   ```
+
+****
+
+================
+October 22, 2019
+================
+
+No notes from this meeting available...
+
+****
+
 ==================
 September 24, 2019
 ==================
