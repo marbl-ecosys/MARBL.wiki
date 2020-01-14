@@ -7,6 +7,16 @@ General discussion
 
 #. Progress on tables / plots for CESM2 papers
 
+   * `cesm2-marbl <https://github.com/marbl-ecosys/cesm2-marbl/tree/master/notebooks>`_
+
+     #. Using ``xpersist`` to store time series of global averages in flux table (will also be used for time series plots)
+     #. Nutrient plots need to use the ``pop-tools`` region mask
+
+   * Keith update?
+
+#. Working with Precious to get him using ``intake-esm`` for LENS study
+#. Been talking to Matt about how to turn the cesm2-marbl repository into a more general analysis package (or packages)
+
 MARBL Software Updates
 ----------------------
 
