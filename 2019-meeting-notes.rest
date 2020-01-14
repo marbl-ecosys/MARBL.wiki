@@ -1,3 +1,23 @@
+===============
+August 13, 2019
+===============
+
+Got some tips on reworking MOM driver and some `co2calc` code:
+
+#. add a block with comment ``! initialize configurable tracer packages`` above
+
+   ```
+   !    Add other user-provided calls to register tracers for restarting here. Each
+   !  tracer package registration call returns a logical false if it cannot be run
+   !  for some reason.  This then overrides the run-time selection from above.
+   ```
+
+#. short-term: ``co2calc_coeffs_type`` has arrays rather than scalars, memory allocation done in ``init`` (max of ``num_columns`` and ``num_levels`` so surface and interior can both use it)
+
+Regarding gnu bug: Support 4.8 because it seems like it might be necessary for mex and python drivers?
+
+****
+
 =============
 July 16, 2019
 =============
