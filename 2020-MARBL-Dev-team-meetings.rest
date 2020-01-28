@@ -1,4 +1,38 @@
 ================
+January 28, 2020
+================
+
+General discussion
+------------------
+
+#. More talk about CESM2 papers
+
+   * Updated nutrient plots (using different region mask for zonal means)
+   * ``xpersist``: caching data in ``/glade/p/cgd/oce/projects/cesm2-marbl``
+
+#. Geocat hack-a-thon
+
+   * Produce python notebooks to mimic popular examples from http://ncl.ucar.edu
+   * Lots of plots `here <https://geocat-examples.readthedocs.io/en/latest/>`_ (code in `NCAR/GeoCAT-examples <https://github.com/NCAR/GeoCAT-examples/>`_)
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
+================
 January 14, 2020
 ================
 
