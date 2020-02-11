@@ -1,3 +1,36 @@
+=================
+February 11, 2020
+=================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ is the stand-alone test of the `compute()` functions, just needs more `documentation <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/>`_
+
+   * Read through `user guide <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/usr-guide/index.html>`_, make sure it is all up-to-date with examples from the stand-alone driver (I think I finished this section last fall)
+   * Link to a page with details of POP's saved state implementation from the `general saved state <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/usr-guide/GCM-interface/GCM_requirements/saved_state.html#saved-state>`_ page?
+   * `unit testing <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/implementations/standalone/unit_tests.html>`_: need more detail on what the tests are doing
+   * Write up `regression testing <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/implementations/standalone/regression_tests.html>`_ page
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. Putting together `slides <https://docs.google.com/presentation/d/15itl-HajwbkauWkphAWDxlK63DMDA0QxuR3-XSnn6ZQ/edit?usp=sharing>`_ on the process
+
+   * Still waiting on `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ before making more progress
+
+****
+
 ================
 January 28, 2020
 ================
