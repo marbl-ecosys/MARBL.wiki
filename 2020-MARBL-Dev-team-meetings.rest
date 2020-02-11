@@ -10,7 +10,7 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ is the stand-alone test of the `compute()` functions, just needs more `documentation <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/>`_
+#. `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ is the stand-alone test of the ``compute()`` functions, just needs more `documentation <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/>`_
 
    * Read through `user guide <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/usr-guide/index.html>`_, make sure it is all up-to-date with examples from the stand-alone driver (I think I finished this section last fall)
    * Link to a page with details of POP's saved state implementation from the `general saved state <https://marbl-levy.readthedocs.io/en/enhancement-test_set_interior/usr-guide/GCM-interface/GCM_requirements/saved_state.html#saved-state>`_ page?
