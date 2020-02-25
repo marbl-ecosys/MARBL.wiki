@@ -1,3 +1,37 @@
+============
+MMM DD, YYYY
+============
+
+General discussion
+------------------
+
+#. PR `#27 <https://github.com/marbl-ecosys/cesm2-marbl/pull/27>`_ in CESM2 paper repo
+
+   * Suggestions for plots in `Chl Plots.ipynb <https://github.com/mnlevy1981/cesm2-marbl/blob/interpolate_chl_data/notebooks/Chl%20plots.ipynb>`_?
+   * How to average SeaWiFS data in areas with missing data? [off coast of Antarctica vs sites not in valid range]
+   * Similarly, talk through best mapping techniques to handle missing data. Are missing values treated like 0 in a conservative remap? (what if I do something like a patch map from SeaWiFS grid to itself to fill missing values? This will probably affect border of seasonal masking unless I'm smart about it)
+
+#. Volcano project
+
+   * Lots of questions, mostly on the division of labor for the project
+
+MARBL Software Updates
+----------------------
+
+#. Still working on documentation for the new test case
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. I did generate initial conditions for tracers on the MOM grid last summer, and updated `the slides from two weeks ago <https://docs.google.com/presentation/d/15itl-HajwbkauWkphAWDxlK63DMDA0QxuR3-XSnn6ZQ/edit?usp=sharing>`_ accordingly
+
+****
+
 =================
 February 11, 2020
 =================
