@@ -1,4 +1,12 @@
 ================
+January 28, 2019
+================
+
+Clean up zonal mean function -- rather than a clunky logical flag, just let user pass location of ``rmask_file``. Note that the logical can still exist in the `notebook <https://github.com/marbl-ecosys/cesm2-marbl/blob/master/notebooks/nutrient%20plots.ipynb>`_, just move the definition of the regional mask file into the notebook as well.
+
+****
+
+================
 January 14, 2019
 ================
 
