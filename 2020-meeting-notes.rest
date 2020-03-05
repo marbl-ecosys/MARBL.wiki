@@ -2,4 +2,11 @@
 January 14, 2019
 ================
 
-TBD
+Lots of suggestions for improving the `Global Flux Table <https://github.com/marbl-ecosys/cesm2-marbl/blob/master/notebooks/Global%20Flux%20Table.ipynb>`_ notebook. Biggest improvement: ``O2_under_#uM`` with ``O2_under_thres`` that has a ``thres`` dimension!
+
+Also, it would be useful to write up documentation on changing MARBL output in a POP run:
+
+#. POP changes to stream frequency
+#. MARBL changes to default stream recommendation
+
+(This comes from discussions setting up the CESM2 large ensemble)
