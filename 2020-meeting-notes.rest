@@ -1,3 +1,26 @@
+=================
+February 11, 2019
+=================
+
+Thoughts on MARBL documentation:
+
+#. Can RST import other files? (can we automate pulling in the Fortran examples?)
+#. Can we call ``marbl_io_read`` into local arrays, and then just copy into expected marbl array (rather than hiding it in the wrapped subroutine)
+
+   * Also improve comment in the `code <https://github.com/mnlevy1981/MARBL/blob/7307ab766f9af46c1adce000a896e77966aeb290/tests/driver_src/marbl_call_compute_subroutines_drv.F90#L105>`_
+
+#. Scope out single column MOM test for bringing in MARBL
+
+   * Can it run on a laptop for rapid development?
+
+#. Other MARBL / MOM driver thoughts
+
+   * double check MOM6 initial conditions (did I already map these?)
+   * set iron forcing to zero for now, read it in later
+   * Mike will offer to give OMWG talk in March: what is MARBL? progress on MOM6 implementation
+
+****
+
 ================
 January 28, 2019
 ================
