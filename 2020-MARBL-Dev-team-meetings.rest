@@ -9,6 +9,7 @@ General discussion
 
    * Hopefully `#25 <https://github.com/ESCOMP/POP2-CESM/pull/25>`_ has been merged by meeting time; will let us start out of ``cesm2_2_beta04`` (need to add ``_HR`` compset, put together emissions dataset, etc)
    * Discuss output for the project
+   * Stretch goal: is this a good project to try to get CESM to generate an `intake-esm` catalog for each run?
 
 MARBL Software Updates
 ----------------------
