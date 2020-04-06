@@ -1,33 +1,44 @@
-==============
-March 24, 2020
-==============
+=============
+April 7, 2020
+=============
 
 General discussion
 ------------------
 
-#. Volcano project
-
-   * Lots of questions, mostly on the division of labor for the project
-
 #. Hi-res + BGC
 
-   * Same as above
+   * Hopefully `#25 <https://github.com/ESCOMP/POP2-CESM/pull/25>`_ has been merged by meeting time; will let us start out of ``cesm2_2_beta04`` (need to add ``_HR`` compset, put together emissions dataset, etc)
+   * Discuss output for the project
 
 MARBL Software Updates
 ----------------------
 
-#. `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ update (hopefully merged by now!)
+#. `#338 <https://github.com/marbl-ecosys/MARBL/pull/338>`_ has been merged.
+
+   * Yay!
+   * Three issues that were waiting for single-column test:
+
+     #. `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_: migrate `k` loop (mostly done, three or four more function calls)
+     #. `#176 <https://github.com/marbl-ecosys/MARBL/issues/176>`_: loop to `kmt` instead of `k`
+     #. `#336 <https://github.com/marbl-ecosys/MARBL/issues/336>`_: clean up stand-alone timer results
+
+     I could see spending some time on #53 and / or #176, though my feeling is that it's a low priority. #336 is a wishlist issue item, not something that needs attention right now
 
 POP Software Updates
 --------------------
 
-#. 
+#. Not BGC related: I was asked to help create a new compset for extending SSP runs
+
+   * Not too much work to put together PR `#27 <https://github.com/ESCOMP/POP2-CESM/pull/27>`_
+   * Testing uncovered issue `#28 <https://github.com/ESCOMP/POP2-CESM/issues/28>`_
+
+   I don't want to fall down this rabbit hole, though I'm probably now in a better spot to clean this up than Alper
 
 MOM Software Updates
 --------------------
 
 #. I did generate initial conditions for tracers on the MOM grid last summer, and updated `the slides from previous meeting <https://docs.google.com/presentation/d/15itl-HajwbkauWkphAWDxlK63DMDA0QxuR3-XSnn6ZQ/edit?usp=sharing>`_ accordingly
-#. Hopefully more progress to report
+#. Not much progress to report, but I really want to stop putting out small fires and attack the big fire
 
 ****
 
@@ -35,6 +46,7 @@ MOM Software Updates
 No Meetings
 ===========
 
+* March 24, 2020
 * March 10, 2020 (No urgent need to meet, other projects taking precedence)
 * February 25, 2020 (CGD Town Hall)
 
