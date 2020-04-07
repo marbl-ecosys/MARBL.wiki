@@ -9,6 +9,9 @@ General discussion
 
    * `#25 <https://github.com/ESCOMP/POP2-CESM/pull/25>`_ has been merged (brings Keith's CESM 2.1 updates for JRA to POP master) and the tag is in the plans for ``cesm2_2_alpha04f``; this will let us start out of ``cesm2_2_beta04`` (need to add ``_HR`` compset, put together emissions dataset, etc)
    * Keith asked to discuss output for the project
+
+#. Removing Pinatubo (CHAP proposal)
+
    * Random thought from Mike: is this a good project to try to get CESM to generate an ``intake-esm`` catalog for each run? Weighing pros and cons seems like the answer is "no" but I wanted to bring it up
 
      * Pro: an ensemble seems like a good testbed to make sure we can combine multiple small catalogs
