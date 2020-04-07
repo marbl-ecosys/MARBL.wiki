@@ -18,8 +18,8 @@ MARBL Software Updates
    * Yay!
    * Three issues that were waiting for single-column test:
 
-     #. `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_: migrate `k` loop (mostly done, three or four more function calls)
-     #. `#176 <https://github.com/marbl-ecosys/MARBL/issues/176>`_: loop to `kmt` instead of `k`
+     #. `#53 <https://github.com/marbl-ecosys/MARBL/issues/53>`_: migrate ``k`` loop (mostly done, three or four more function calls)
+     #. `#176 <https://github.com/marbl-ecosys/MARBL/issues/176>`_: loop to ``kmt`` instead of ``k``
      #. `#336 <https://github.com/marbl-ecosys/MARBL/issues/336>`_: clean up stand-alone timer results
 
      I could see spending some time on #53 and / or #176, though my feeling is that it's a low priority. #336 is a wishlist issue item, not something that needs attention right now
