@@ -1,3 +1,44 @@
+==============
+April 21, 2020
+==============
+
+General discussion
+------------------
+
+#. JRA high-res
+
+   * Division of labor for forcing / initial condition files? I'm happy to take some pre-existing scripts for generating x1 files and modify them for use w/ 0.1 degree, but don't want to duplicate labor if others are already on it
+
+#. More glade corruption?
+
+   * Mike Mills was running into file-system troubles that seemed reminiscent of errors I saw last month when testing merge of single-column MARBL branch in CESM
+   * CISL has re-opened `my original ticket <https://helpdesk.ucar.edu/plugins/servlet/desk/portal/3/RC-2415>`_ (if that link doesn't work, perhaps `this one will <https://helpdesk.ucar.edu/browse/RC-2415>`_)
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. Tracking progress via `github project board <https://github.com/mnlevy1981/MOM6/projects/1>`_
+
+   * To-do: break down these big tasks into many smaller tasks. E.g. instead of `add MARBL output to history file <https://github.com/mnlevy1981/MOM6/issues/10>`_, create issues for
+
+     #. running MARBL python script to generate diag list
+     #. adding MARBL list to diag_table
+     #. modifying fortran in driver to accumulate desired diagnostics correctly
+
+#. Emailed Alistair and Andrew about bringing in MARBL as git submodule rather than using generic tracer
+
+****
+
 =============
 April 7, 2020
 =============
