@@ -1,3 +1,40 @@
+===========
+May 5, 2020
+===========
+
+General discussion
+------------------
+
+#. JRA high-res
+
+   * Trying to track progress in real-time on Zulip
+   * CICE and CIME pull requests handle a few minor issues in those components
+   * Run is throwing errors in POP
+
+     1. `NaN`s in tracer tendencies was traced to bad copy of `DZT` with partial bottom cells
+     1. something in PFTs? `NaN` in `diazChl` but really small values in all PFT fields...
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. Cleaned up configuration of MARBL per call with GFDL folks
+#. Pulled MARBL out of submodules
+
+   * This caused Travis CI failures (building without access to MARBL), so I added the `_USE_MARBL_TRACERS` cpp
+   * Currently, CESM interface always builds with `-D_USE_MARBL_TRACERS`; will put in logic to be smarter about that (and to only build MARBL itself) towards end of project
+
+****
+
 ==============
 April 21, 2020
 ==============
