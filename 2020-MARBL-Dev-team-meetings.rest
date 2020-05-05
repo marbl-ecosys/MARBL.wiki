@@ -11,8 +11,11 @@ General discussion
    * CICE and CIME pull requests handle a few minor issues in those components
    * Run is throwing errors in POP
 
-     1. `NaN`s in tracer tendencies was traced to bad copy of `DZT` with partial bottom cells
-     1. something in PFTs? `NaN` in `diazChl` but really small values in all PFT fields...
+     #. ``NaN`` in tracer tendencies was traced to bad copy of ``DZT`` with partial bottom cells
+     #. something in PFTs? ``NaN`` in ``diazChl`` but really small values in all PFT fields... (see `#50 <https://github.com/marbl-ecosys/MARBL/issues/50>`_) -- few possibilities for fixing this to discuss:
+
+        * Keith's suggestion (if so, can we remove ``PAR_threshold``?)
+        * Move ``PAR_threshold`` to settings file, and make it resolution-dependent?
 
 MARBL Software Updates
 ----------------------
@@ -30,8 +33,60 @@ MOM Software Updates
 #. Cleaned up configuration of MARBL per call with GFDL folks
 #. Pulled MARBL out of submodules
 
-   * This caused Travis CI failures (building without access to MARBL), so I added the `_USE_MARBL_TRACERS` cpp
-   * Currently, CESM interface always builds with `-D_USE_MARBL_TRACERS`; will put in logic to be smarter about that (and to only build MARBL itself) towards end of project
+   * This caused Travis CI failures (building without access to MARBL), so I added the ``_USE_MARBL_TRACERS`` cpp
+   * Currently, CESM interface always builds with ``-D_USE_MARBL_TRACERS``; will put in logic to be smarter about that (and to only build MARBL itself) towards end of project
+
+#. Have registered diagnostics with the model, though I may need to be smarter about pointing out 2D variables?
+
+   ```
+"ocean_model", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean zl:mean area:mean
+"ocean_model", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: zl:mean
+"ocean_model_z", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean z_l:mean area:mean
+"ocean_model_z", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: z_l:mean
+"ocean_model_rho2", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean rho2_l:mean area:mean
+"ocean_model_rho2", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: rho2_l:mean
+"ocean_model_d2", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean zl:mean area:mean
+"ocean_model_d2", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: zl:mean
+"ocean_model_z_d2", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean z_l:mean area:mean
+"ocean_model_z_d2", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: z_l:mean
+"ocean_model_rho2_d2", "ECOSYS_IFRAC"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+    ! cell_methods: xh:mean yh:mean rho2_l:mean area:mean
+"ocean_model_rho2_d2", "ECOSYS_IFRAC_xyave"  [Unused]
+    ! long_name: Ice Fraction for ecosys fluxes
+    ! units: fraction
+   ```
 
 ****
 
