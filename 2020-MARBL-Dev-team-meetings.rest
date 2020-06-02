@@ -55,6 +55,7 @@ POP Software Updates
      ```
 
    * Number above is a single day run with no output (I also ran for two days to verify initialization isn't included).
+   * CICE is running at 1.7 SYPD (23 nodes); would need to increase task count there as well to get any faster
 
 MOM Software Updates
 --------------------
