@@ -24,9 +24,11 @@ POP Software Updates
 
        ```
   <compset>
-    <alias>G1850ECOIAF</alias>
-    <lname>1850_DATM%IAF_SLND_CICE_POP2%ECO_DROF%IAF_SGLC_WW3</lname>
+    <!-- latest JRA forcing -->
+    <alias>G1850ECOIAF_JRA</alias>
+    <lname>1850_DATM%JRA-1p4-2018_SLND_CICE_POP2%ECO_DROF%JRA-1p4-2018_SGLC_WW3</lname>
   </compset>
+
        ```
 
      * I think that means we really want our compset to be
