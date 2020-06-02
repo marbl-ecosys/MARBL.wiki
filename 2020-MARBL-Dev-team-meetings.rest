@@ -7,8 +7,16 @@ POP Software Updates
 
 #. Status for CESM 2.2 release
 
+   * Plans call for several new tags
+
+     #. WW3 entrainment update (Alper's responsibility)
+     #. iron flux forcing bug (see below)
+     #. new tunings for BGC (Kristen is waiting on iron flux forcing bug fix)
+     #. new compset for high-res w/ BGC (see below; will include new tunings from Kristen but I have other aspects to attend to as well)
+     #. bug in selecting ``dt_count`` default (POP issue `#28 <https://github.com/ESCOMP/POP2-CESM/issues/28>`_)
+
    * Open PR: `update iron flux forcing <https://github.com/ESCOMP/POP2-CESM/pull/33>`_ (tied to PR in `marbl-forcing <https://github.com/marbl-ecosys/marbl-forcing/pull/8>`_)
-   * I'd really like to get the `GIAFECO_JRA_HR <https://github.com/ESCOMP/POP2-CESM/issues/30>`_ compset
+   * `high-res compset <https://github.com/ESCOMP/POP2-CESM/issues/30>`_
 
      * Current definition:
 
@@ -55,7 +63,8 @@ POP Software Updates
      ```
 
    * Number above is a single day run with no output (I also ran for two days to verify initialization isn't included).
-   * CICE is running at 1.7 SYPD (23 nodes); would need to increase task count there as well to get any faster
+   * Just got text file from him outlining other task counts to try
+   * Do we have a target SYPD? CICE is running at 1.7 SYPD (23 nodes); would need to increase task count there as well to get any faster
 
 MOM Software Updates
 --------------------
