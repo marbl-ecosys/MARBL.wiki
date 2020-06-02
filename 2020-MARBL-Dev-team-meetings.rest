@@ -41,6 +41,20 @@ POP Software Updates
   </compset>
        ```
 
+#. ``JRA_HR`` w/ MARBL
+
+   * using three autotrophs (no coccolithophores yet), seeing 0.77 SYPD (260k pe-hrs / simulated_year) on largest task count Alper provided:
+
+     ```
+  <decomp nproc="7507" res="tx0.1v3" >
+    <maxblocks >1</maxblocks>
+    <bsize_x   >25</bsize_x>
+    <bsize_y   >32</bsize_y>
+    <decomptype>spacecurve</decomptype>
+  </decomp>
+     ```
+
+   * Number above is a single day run with no output (I also ran for two days to verify initialization isn't included).
 
 MOM Software Updates
 --------------------
