@@ -1,3 +1,84 @@
+============
+June 2, 2020
+============
+
+POP Software Updates
+--------------------
+
+#. Status for CESM 2.2 release
+
+   * Open PR: `update iron flux forcing <https://github.com/ESCOMP/POP2-CESM/pull/33>`_ (tied to PR in `marbl-forcing <https://github.com/marbl-ecosys/marbl-forcing/pull/8>`_)
+   * I'd really like to get the `GIAFECO_JRA_HR <https://github.com/ESCOMP/POP2-CESM/issues/30>`_ compset
+
+     * Current definition:
+
+       ```
+  <compset>
+    <!-- latest JRA forcing, ecosys, high-res -->
+    <alias>GIAFECO_JRA_HR</alias>
+    <lname>2000_DATM%JRA-1p4-2018_SLND_CICE%CICE4_POP2%ECO_DROF%JRA-1p4-2018_SGLC_SWAV</lname>
+  </compset>
+       ```
+
+     * The existing eco + interannual forcing compset is
+
+       ```
+  <compset>
+    <alias>G1850ECOIAF</alias>
+    <lname>1850_DATM%IAF_SLND_CICE_POP2%ECO_DROF%IAF_SGLC_WW3</lname>
+  </compset>
+       ```
+
+     * I think that means we really want our compset to be
+
+       ```
+  <compset>
+    <!-- latest JRA forcing, ecosys, high-res -->
+    <alias>G1850ECOIAF_JRA_HR</alias>
+    <lname>1850_DATM%JRA-1p4-2018_SLND_CICE%CICE4_POP2%ECO_DROF%JRA-1p4-2018_SGLC_SWAV</lname>
+  </compset>
+       ```
+
+
+MOM Software Updates
+--------------------
+
+#. Still struggling with two issues in surface flux forcing
+
+   #. With surface tracer values set to 0, I tried to set forcing fields to the following (unlisted forcings set to 0):
+
+      ```
+u10_sqr = 2.5e5
+atm_press = 1
+xco2 = 284.7
+xco2_alt_co2 = 284.7
+sss = 35
+      ```
+
+      But the run crashes during day 5; setting ``sss = 0`` instead lets me run for a full month.
+
+   #. Setting surface tracer values to "true" values (``CS%tr(i,j,1,m)``) causes run to crash in day 7 (assuming ``sss=0```)
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+****
+
+==========
+No Meeting
+==========
+
+* May 19, 2020: Matt unavailable
+
+****
+
 ===========
 May 5, 2020
 ===========
