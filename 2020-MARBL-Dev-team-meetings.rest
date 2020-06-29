@@ -18,7 +18,13 @@ POP Software Updates
    #. `Qing's entrainment update <https://github.com/ESCOMP/POP2-CESM/pull/31>`_ but keep default scheme in place (``langmuir_opt = 'vr12-ma'``)
    #. `New tunings <https://github.com/ESCOMP/POP2-CESM/pull/35>`_ (need to verify that above PR doesn't require re-tuning: another cycle? Shorter run?)
    #. `JRA / BGC high-res run <https://github.com/ESCOMP/POP2-CESM/pull/34>`_
+
+      * Hoping to run a couple of 1-month simulations (one using new compset out of the box, other configured for our experiment)
+      * Do we need to figure out ``langmuir_opt`` first, or is that only going to affect the 1 degree?
+
    #. If ``langmuir_opt = 'lf17'`` is back on the table, it should be re-tested after the tuning update
+
+      * Listed last only because I'm uncertain if it's necessary; can be done ahead of high-res compset (that may actually be preferable)
 
 #. CESM 2.1.4 release still needs a few things from POP
 
