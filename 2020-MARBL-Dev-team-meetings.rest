@@ -1,4 +1,51 @@
 ============
+MMM DD, YYYY
+============
+
+POP Software Updates
+--------------------
+
+#. Upcoming CESM 2.2 freeze: need to figure out order of POP tags
+
+   #. `New tunings <https://github.com/ESCOMP/POP2-CESM/pull/35>`_
+   #. `JRA / BGC high-res run <https://github.com/ESCOMP/POP2-CESM/pull/34>`_
+   #. `Qing's entrainment update <https://github.com/ESCOMP/POP2-CESM/pull/31>`_
+
+#. Added complication, the entrainment update may be more than just round-off level changes
+
+#. My preferred path forward
+
+   #. `Qing's entrainment update <https://github.com/ESCOMP/POP2-CESM/pull/31>`_ but keep default scheme in place (``langmuir_opt = 'vr12-ma'``)
+   #. `New tunings <https://github.com/ESCOMP/POP2-CESM/pull/35>`_ (need to verify that above PR doesn't require re-tuning: another cycle? Shorter run?)
+   #. `JRA / BGC high-res run <https://github.com/ESCOMP/POP2-CESM/pull/34>`_
+   #. If ``langmuir_opt = 'lf17'`` is back on the table, it should be re-tested after the tuning update
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
+==========
+No Meeting
+==========
+
+* June 16, 2020: CESM Workshop
+
+****
+
+============
 June 2, 2020
 ============
 
