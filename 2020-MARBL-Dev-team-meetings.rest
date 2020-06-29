@@ -1,6 +1,6 @@
-============
-MMM DD, YYYY
-============
+=============
+June 30, 2020
+=============
 
 POP Software Updates
 --------------------
@@ -20,18 +20,26 @@ POP Software Updates
    #. `JRA / BGC high-res run <https://github.com/ESCOMP/POP2-CESM/pull/34>`_
    #. If ``langmuir_opt = 'lf17'`` is back on the table, it should be re-tested after the tuning update
 
-General discussion
-------------------
+#. CESM 2.1.4 release still needs a few things from POP
 
-#. 
+   #. `Update namelist defaults to use cdf5 files rather than netcdf-4 files <https://github.com/ESCOMP/POP2-CESM/pull/27>`_
+   #. `Update dt_count for SSP extension compsets <https://github.com/ESCOMP/POP2-CESM/pull/27>`_
+   #. I'm hoping to avoid thinking about these until after my MOM6 webinar talk in August (the first is actually ready to be merged, but the second may need a little more testing); I think the 2.1.4 code freeze won't happen until after the 2.2.0 release, but I'm not 100% certain about that.
 
 MARBL Software Updates
 ----------------------
 
-#. 
+#. POP PR for updated tunings is waiting on corresponding `MARBL PR <https://github.com/marbl-ecosys/MARBL/pull/353>`_
+#. Will also need to `update the stable branch <https://github.com/marbl-ecosys/MARBL/pull/352>`_
 
 MOM Software Updates
 --------------------
+
+#. Can run a full month with reasonable surface forcings (includes using ``T`` and ``S`` from the model physics) with correct surface values of tracers
+#. Starting to put together talk for MOM6 webinar, but mostly focused on CESM 2.2 release
+
+General discussion
+------------------
 
 #. 
 
