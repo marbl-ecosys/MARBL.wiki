@@ -1,4 +1,53 @@
 =============
+July 14, 2020
+=============
+
+POP Software Updates
+--------------------
+
+#. High-res run
+
+   * Have one month with two different output sets (one with a 5-day stream, one with most of those fields in monthly stream instead)
+
+     * Can I do anything to help analyze this output? It's available on the CGD machine in ``/project/oce02/mlevy/high-res_BGC_1mo/``
+
+   * Looks like 0.68 SYPD including output, which is 124 simulated days per twelve hours [max cheyenne walltime]
+
+     * rather than push the limits with a 4-month run, I'm thinking 3-month runs with 10 hour walltime?
+     * 3-month runs means 264 job submissions to get through 66 years, which is 2x 5-year with different initial condtions then continuing one of them for the last 56 years
+     * Any possibility of getting extension on the computer allocation? Even with a dedicated chunk of the machine there's not enough time to finish before September 30 (75-ish days remaining once Cheyenne maintenance period ends)
+
+#. Release update
+
+   * Kristen's tuning updates are on ``master``
+   * For the high-res compset, I need to
+
+     #. Move inputdata to correct location (currently in a ``tmp/`` directory)
+     #. Run ``aux_pop`` and ``aux_pop_MARBL``
+     #. **Question:** the 1-month test is using ``settings_latest+cocco.yaml``; do we need a 1-month run with ``settings_latest.yaml`` before creating the compset?
+
+General discussion
+------------------
+
+#. Xdev update: we're trying to highlight issues in the `backlog queue <https://github.com/NCAR/xdev/projects/1>`_ that should be easy fixes; two issues from ``pop-tools`` appear to fit the mold. Would it be useful if xdev tackled these in a hackathon next week:
+
+   * `#45 <https://github.com/NCAR/pop-tools/issues/45>`_: ``get_grid`` returns a file that cannot be written to netCDF (would use Keith's proposal from the `most recent comment <https://github.com/NCAR/pop-tools/issues/45#issuecomment-632951676>`_)
+   * `#49 <https://github.com/NCAR/pop-tools/issues/49>`_: non-default ``tol`` value not propagated through fill call tree
+
+MARBL Software Updates
+----------------------
+
+#. `marbl0.39.0 <https://github.com/marbl-ecosys/MARBL/releases/tag/marbl0.39.0>`_ contains latest tunings (Kristen's ``005`` run)
+#. Nothing else in the pipeline for the CESM 2.2.0 release
+
+MOM Software Updates
+--------------------
+
+#. I don't think I have much progress to report (with ``glade`` down I can't log in to see where things stand, but I've been focused on the CESM 2.2.0 freeze)
+
+****
+
+=============
 June 30, 2020
 =============
 
