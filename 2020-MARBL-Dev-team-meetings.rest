@@ -12,6 +12,25 @@ General discussion
       * Increased node count, getting 3 months in a little over 8 hours of wallclock (should I push my luck and go for 4 months / 12 hours?)
       * ``003`` is through June 0002, ``004`` is through May 0002
 
+   #. Permanent location for output?
+
+      * Each run is using 11 TB of scratch space; ~5 TB for history (including CICE) and the rest are restarts
+
+        * POP history files reach 200 TB total
+        * CICE history files will be another 28 TB
+        * January 1st restarts are 350 GB, 1st of other months are 429 GB (due to POP annual stream; once we add 5-day output that'll affect some months as well)
+
+      * I only have 20 TB free on scratch
+      * Does ``/glade/campaign/cesm`` make sense for it?
+
+        ```
+          Space                                      Used       Quota    % Full      # Files
+        --------------------------------------- ----------- ----------- --------- -----------
+        /glade/campaign/collections/cmip/CMIP6   3016.69 TB  4096.00 TB   73.65 %     5871031
+        /glade/campaign/cesm                     4300.58 TB  5120.00 TB   84.00 %     8123020
+        /glade/campaign/cgd/oce                   444.54 TB   550.00 TB   80.82 %     1141773
+        ```
+
    #. Diagnostics
 
       * I submitted a PR to `improve testing <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/17>`_: encourages users to setup ``pre-commit`` to run ``black``; adds Github Actions for ``black`` and ``pytest``
