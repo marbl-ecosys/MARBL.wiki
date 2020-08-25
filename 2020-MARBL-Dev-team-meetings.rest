@@ -5,22 +5,39 @@ August 25, 2020
 General discussion
 ------------------
 
-#. 
+#. Hi-res runs
 
-MARBL Software Updates
-----------------------
+   #. Progress report
 
-#. 
+      * Increased node count, getting 3 months in a little over 8 hours of wallclock (should I push my luck and go for 4 months / 12 hours?)
+      * ``003`` is through June 0002, ``004`` is through May 0002
 
-POP Software Updates
---------------------
+   #. Diagnostics
 
-#. 
+      * I submitted a PR to `improve testing <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/17>`_: encourages users to setup ``pre-commit`` to run ``black``; adds Github Actions for ``black`` and ``pytest``
+      * Keith is working on a PR to `add more plots <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/21>`_: he's pointed out that the notebooks are getting extremely large, maybe I should get ``papermill`` running to break up the notebooks?
+
+#. ``pop-tools``
+
+   * Kevin P asked me to give an update on this repo in next week's Xdev meeting (this came up while I was on the MOM call, so I'm not totally sure what he's expecting the update to look like :)
+   * There's an Xdev mini-hack session to tackle low-hanging fruit tomorrow afternoon, I was going to try to fix `#45 <https://github.com/NCAR/pop-tools/issues/45>`_ (``get_grid()`` does not return something that can be written to netCDF)
+   * After helping Frank get his new fill tool merged and then updating the tests, I'm starting to find my way around the code... hoping to keep that momentum going by trying to tackle the occasional issue ticket or PR
+
 
 MOM Software Updates
 --------------------
 
-#. 
+#. I've emailed Andrew S to try to set up a meeting later this week or next week to `answer some questions <https://github.com/mnlevy1981/MOM6/issues/27>`_
+
+   * I'd like to finish up the ``surface_flux_compute()`` call, which still needs
+
+     * Read some forcing fields from files
+     * Apply computed surface fluxes in MOM
+
+   * Once those questions are answered, I think ``interior_tendency_compute()`` will get implemented much faster
+   * I also need to update the call to ``surface_flux_compute()`` so it's done once per task rather than column by column (don't need Andrew's help for this)
+
+#. Should I also use my branch to set up CESM-MOM to build / run cobalt? I was thinking this could be useful for the FEISTY work
 
 ****
 
@@ -43,21 +60,6 @@ General discussion
       * `Python package <https://github.com/marbl-ecosys/HiRes-CESM-analysis/>`_ for development
       * I'm doing lots of infrastructure, Keith has started making plots
       * Current issue: binning ``ocn.log`` output by model day
-
-MARBL Software Updates
-----------------------
-
-#. 
-
-POP Software Updates
---------------------
-
-#. 
-
-MOM Software Updates
---------------------
-
-#. 
 
 ****
 
