@@ -1,3 +1,74 @@
+===============
+August 25, 2020
+===============
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
+===============
+August 11, 2020
+===============
+
+General discussion
+------------------
+
+#. Hi-res runs
+
+   #. Slow progress
+
+      * 1 mo per 7 wallclock hours is tedious (``003`` and ``004`` just finished Nov 0001), should up increase PE count?
+      * Long queue waits are terrible; spending days in the queue to get 7 hours on the machine
+
+   #. Diagnostics
+
+      * `Python package <https://github.com/marbl-ecosys/HiRes-CESM-analysis/>`_ for development
+      * I'm doing lots of infrastructure, Keith has started making plots
+      * Current issue: binning ``ocn.log`` output by model day
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
+==========
+No Meeting
+==========
+
+* July 28, 2020: Matt out of town
+
+****
+
 =============
 July 14, 2020
 =============
