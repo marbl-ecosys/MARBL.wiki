@@ -1,3 +1,41 @@
+=================
+September 8, 2020
+=================
+
+General discussion
+------------------
+
+#. Hi-res run
+
+   * Keith and I decided to put run output in ``/glade/campaign/cesm/development/bgcwg/projects/hi-res_JRA``
+   * Still need to reach out to Gary S about best way to move / reshape / compress data
+   * ``004`` is through August 0005, but we're back to waiting in the queue
+   * Update on analysis tools? I'm a little behind
+
+#. ``pop-tools``
+
+   * Lots of discussion on zulip re: budget
+   * I could reach out to Riley and Anna-Lena, but haven't yet
+
+MOM Software Updates
+--------------------
+
+#. I opened PRs for both `NCAR/MOM6 <https://github.com/NCAR/MOM6/pull/157>`_ and `ESCOMP/MOM_interface <https://github.com/ESCOMP/MOM_interface/pull/75>`_
+
+   * Former is to show Andrew S where things stand, latter is to keep the NCAR MOM6 devs in the loop
+   * Neither is ready to be merged yet
+
+#. Driver progress:
+
+   * Almost done at first pass of loading `surface flux forcing fields <https://github.com/NCAR/MOM6/blob/fb0898347302167bc58ace507c418cc20a30c863/src/tracer/MARBL_tracers.F90#L504>`_
+   * Still need to add saved state to restart files
+   * Second pass clean-up (I think I'll do this after getting the call to ``interior_tendency_compute()``)
+
+     * call ``surface_flux_compute()`` for multiple columns instead of one at a time
+     * back-up options for forcing fields (some can come from namelist or coupler, others from coupler or file; hard-coding in primary option first)
+
+****
+
 ===============
 August 25, 2020
 ===============
