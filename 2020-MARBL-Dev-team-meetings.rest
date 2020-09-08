@@ -9,7 +9,7 @@ General discussion
 
    * Keith and I decided to put run output in ``/glade/campaign/cesm/development/bgcwg/projects/hi-res_JRA``
    * Still need to reach out to Gary S about best way to move / reshape / compress data
-   * ``004`` is through August 0005, but we're back to waiting in the queue
+   * ``004`` is through August 0005, latest run died in September 0005 but `I think it's machine issues <https://zulip2.cloud.ucar.edu/#narrow/stream/20-0.2E1.C2.B0-JRA.20BGC.20Run/topic/Run.20Status/near/16918>`_
    * Update on analysis tools? I'm a little behind
 
 #. ``pop-tools``
