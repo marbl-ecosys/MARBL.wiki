@@ -16,6 +16,7 @@ General discussion
 
    * Lots of discussion on zulip re: budget (I could reach out to Riley and Anna-Lena, but haven't done so yet)
    * Kevin Paul has a fix for the issue with writing grids to netCDF: `PR #64 <https://github.com/NCAR/pop-tools/pull/64>`_
+   * Frank asked for a new release
 
 MOM Software Updates
 --------------------
