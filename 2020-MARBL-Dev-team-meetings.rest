@@ -21,7 +21,7 @@ General discussion
 MOM Software Updates
 --------------------
 
-#. Saved state is in restart files and pass ERS tests
+#. Saved state is in restart files and my branch passes ERS tests
 #. Surface fluxes are applied in call to ``tracer_vertdiff()``
 
    * model doesn't crash, and answers do change, so there's a chance I did it right
