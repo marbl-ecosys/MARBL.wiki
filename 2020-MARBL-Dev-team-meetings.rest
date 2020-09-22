@@ -1,3 +1,39 @@
+==================
+September 22, 2020
+==================
+
+General discussion
+------------------
+
+#. Hi-res run
+
+   * Working on single script that submit Gary's scripts to slurm for converting ``004`` history files to time series
+   * Merged Keith's latest branch (updating ``004`` through year 5)
+   * Current run status: last four months of year 6 are in the ``premium`` queue
+   * Anderson, Keith: anything to add?
+
+#. Kristen's issue with multiple zooplankton
+
+   * Mentioned on `zulip <https://zulip2.cloud.ucar.edu/#narrow/stream/19-ocean-bgc/topic/coccoCaCO3.20issue.20in.20runs.20with.20more.20zoo/near/17580>`_
+   * She's out today, otherwise would have come to this meeting to talk about it
+   * Probably will set up a separate meeting soon to discuss it
+
+MOM Software Updates
+--------------------
+
+#. Saved state is in restart files and pass ERS tests
+#. Surface fluxes are applied in call to ``tracer_vertdiff()``
+
+   * model doesn't crash, and answers do change, so there's a chance I did it right
+   * I'll double check with Andrew next week
+
+#. Forcing field updates for surface fluxes
+
+   * Still need to read ndep file
+   * Need to get dust flux and iron flux via coupler (latter will be derived from black carbon)
+   * Other than that, done with first pass at calling ``surface_flux_compute()`` (still need to come back and clean up some parts)
+****
+
 =================
 September 8, 2020
 =================
