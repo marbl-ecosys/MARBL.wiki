@@ -32,6 +32,9 @@ MOM Software Updates
    * Still need to read ndep file
    * Need to get dust flux and iron flux via coupler (latter will be derived from black carbon)
    * Other than that, done with first pass at calling ``surface_flux_compute()`` (still need to come back and clean up some parts)
+
+#. Next step: ``interior_tendency_compute()``
+
 ****
 
 =================
