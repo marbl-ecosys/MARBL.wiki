@@ -30,7 +30,7 @@ MOM Software Updates
 
 #. Done with first pass of surface flux computation
 
-   * A few points about my ndep forcing file (took some of Keith's advice, but couldn't figure out how to avoid masking out resulting fields on MOM grid)
+   * A few points about my `ndep forcing file <https://github.com/mnlevy1981/marbl-forcing/blob/MOM_ic/ndep/map_ndep_from_fv0.9_to_mom.ipynb>`_: took some of Keith's advice, but couldn't figure out how to avoid masking out resulting fields on MOM grid
 
 MARBL Software Updates
 ----------------------
