@@ -7,6 +7,12 @@ General discussion
 
 #. Hi-Res diagnostics
 
+   * Run update
+
+     * we're through November of year 8; I had a job start this morning in the middle of the glade / PBS issues, but it was killed a couple hours in
+     * we also lost ~12 hours of compute time in our reservation (a job hung Saturday night, but I didn't find out until email came in Sunday morning; then the last job finished at an awkward time where I couldn't squeeze out one more month before the reservation ended)
+     * After conversation with Keith, we're running four month sections that begin December, April, and August to distribute computation across jobs. Otherwise we either have {May, June, July, August} or {July, August, September, October} runs which both encompass 123 sim-days; current setup is 2x 122-day runs and 1x 121-day run. We'll be keeping December restart files on campaign.
+
    * I have a somewhat kludgy way to read in both time series and history files that I am testing
 
      #. Some urgency, as I'm using 56 TB of my 60 TB scratch quota (I could ask for more, but I'd rather start using data from campaign)
@@ -16,6 +22,7 @@ General discussion
    * Game plan for presenting tool to OS meeting tomorrow?
 
      * I'm happy to walk through ``CaseClass`` and my Sanity Check notebook, and then either show some of the other plots or hand it off to someone else
+     * I think Frank was interested in Anderson's notebook to display images as well
 
 MOM Software Updates
 --------------------
@@ -23,6 +30,11 @@ MOM Software Updates
 #. Done with first pass of surface flux computation
 
    * A few points about my ndep forcing file (took some of Keith's advice, but couldn't figure out how to avoid masking out resulting fields on MOM grid)
+
+MARBL Software Updates
+----------------------
+
+#. Kristen is working with a group that is running with CISO + cocco, and it looks like `marbl_ciso_mod.F90` is missing support for explicit calcifiers... I'll help them put together a PR after they fix it
 
 ****
 
