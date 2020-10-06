@@ -13,12 +13,13 @@ General discussion
      * we also lost ~12 hours of compute time in our reservation (a job hung Saturday night, but I didn't find out until email came in Sunday morning; then the last job finished at an awkward time where I couldn't squeeze out one more month before the reservation ended)
      * After conversation with Keith, we're running four month sections that begin December, April, and August to distribute computation across jobs. Otherwise we either have {May, June, July, August} or {July, August, September, October} runs which both encompass 123 sim-days; current setup is 2x 122-day runs and 1x 121-day run. We'll be keeping December restart files on campaign.
 
-   * I have a somewhat kludgy way to read in both time series and history files that I am testing
+   * I have a somewhat kludgy way to read in both time series and history files that I am testing (PR `#30 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/30>`_)
 
      #. Some urgency, as I'm using 56 TB of my 60 TB scratch quota (I could ask for more, but I'd rather start using data from campaign)
      #. I think the goal is to eventually replace most of my logic with ``intake-esm`` but nothing I've done makes plugging in ``intake`` any harder
 
-   * I also have an open PR to bring in the scripts that Gary provided
+   * I also have `an open PR <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/29>`_ to bring in the scripts that Gary provided
+   * Still to-do: more configurable directory roots rather than hard-coding my scratch and archive dirs (and now the bgcwg space on ``campaign``)
    * Game plan for presenting tool to OS meeting tomorrow?
 
      * I'm happy to walk through ``CaseClass`` and my Sanity Check notebook, and then either show some of the other plots or hand it off to someone else
