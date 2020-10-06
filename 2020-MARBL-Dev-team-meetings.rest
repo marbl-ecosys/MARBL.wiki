@@ -5,7 +5,7 @@ October 6, 2020
 General discussion
 ------------------
 
-#. Hi-Res diagnostics
+#. Hi-Res run / diagnostics
 
    * Run update
 
