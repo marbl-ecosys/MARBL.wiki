@@ -1,3 +1,34 @@
+================
+October 20, 2020
+================
+
+General discussion
+------------------
+
+#. Hi-res run
+
+   * Got 21 months run over the weekend, going through January 0012
+   * We've used ~7.9 million core hours from CESM0010, have 7.1 million left
+   * Feb 0012 - May 0012 is running now; started ~6:30a (first mid-week run in a while; should cost ~300k core-hours since it's in ``premium``)
+   * Time series through year 0010 is on campaign; next time short-term archiver runs I'll reshape 0011.
+
+#. Hi-res diagnostics
+
+   * ``CaseClass`` can now handle time series data (if time series and history both exist for same variable / year, preference to reading time series)
+   * Making post-review changes to PR `#29 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/29>`_ that provides Gary's reshaping scripts
+   * Coming up next: address `#31 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/issues/31>`_, updating ``CaseClass`` to work for cases outside my scratch space / archive directory; then we can compare ``004`` to Kristen's 1 degree runs
+   * Still to do: verify time series contains all history file fields and nothing was corrupted when written to disk
+
+     #. Kevin P pointed me to an old (py2.7-old) ``pyReshaper`` tag that did this verification step, but tool now relies on regression tests instead
+     #. Keith, Anderson, and I chatted a little bit about possible ``dask``-centric methods to easily do this verification
+
+MOM Software Updates
+--------------------
+
+#. No new progress, plan to get back to tackling ``interior_tendency_compute()`` this week.
+
+****
+
 ===============
 October 6, 2020
 ===============
