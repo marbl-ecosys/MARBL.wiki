@@ -5,7 +5,7 @@ November 3, 2020
 General discussion
 ------------------
 
-#. Hi-Res run
+#. High-Res run
 
    * ``CESM0010`` expired, but I'm continuing the run with ``UGIT0016``
    * Currently running Oct - Dec of year 0015, should finish during this meeting
@@ -15,14 +15,14 @@ General discussion
    * Success last weekend: 3 months Friday morning before reservation started + 21 more during the reservation (no hiccups!)
    * Globus has time series through 0014, as well as all logs and annual restarts. Restarts are typically from either December or January.
 
-#. Hi-Res diagnostics
+#. High-Res diagnostics
 
    * Merged `#29 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/29>`_ (Gary's scripts for converting -> time series + some ``CaseClass`` updates / testing the time series data)
 
      * Can now verify that all variables from history files are in time series as well
      * No ``da.indentical()`` check, so no guarantee that fields match. I'm not sure this is big enough concern to warrant comparison?
 
-   * ``plot_suite_maps`` notebooks are way behind what's available (they only run through year 0007)
+   * ``plot_suite_maps`` notebooks are way behind what's available (they only run through year 0007) -- will issue PR to update them shortly
    * Have not yet started addressing `#31 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/issues/31>`_ (supporting data outside my ``scratch`` space), but hope to find time this week
 
 #. SE1 Hire: I don't think there is anything to discuss, but placeholder just in case
