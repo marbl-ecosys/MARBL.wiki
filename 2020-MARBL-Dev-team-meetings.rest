@@ -1,4 +1,72 @@
 ================
+November 3, 2020
+================
+
+General discussion
+------------------
+
+#. Hi-Res run
+
+   * ``CESM0010`` expired, but I'm continuing the run with ``UGIT0016``
+   * Currently running Oct - Dec of year 0015, should finish during this meeting
+   * Success last weekend: 3 months Friday morning before reservation started + 21 more during the reservation (no hiccups!)
+   * Globus has time series through 0014, as well as all logs and annual restarts. Restarts are typically from either December or January.
+
+#. Hi-Res diagnostics
+
+   * Merged `#29 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/29>`_ (Gary's scripts for converting -> time series + some ``CaseClass`` updates / testing the time series data)
+
+     * Can now verify that all variables from history files are in time series as well
+     * No ``da.indentical()`` check, so no guarantee that fields match. I'm not sure this is big enough concern to warrant comparison?
+
+   * ``plot_suite_maps`` notebooks are way behind what's available (they only run through year 0007)
+   * Have not yet started addressing `#31 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/issues/31>`_ (supporting data outside my ``scratch`` space), but hope to find time this week
+
+#. SE1 Hire: I don't think there is anything to discuss, but placeholder just in case
+#. CESM Port to GreenPlanet
+
+   * Updated ``config_machines.xml`` and ``config_compilers.xml``, can build the model with Intel 18 compiler + openmpi, netcdf, and pnetcdf
+   * Working on ``config_batch.xml``, have not yet successfully run the model
+
+     * Need write permission to inputdata on that machine
+     * I think there are two different queues that actually run jobs on physically different nodes (12 cores vs 16 cores, etc), so far working towards 16-core
+
+   * Will probably need to talk to Keith M to figure out how to share setup with his group
+
+     * Everyone can run CESM 2.2.0 from my sandbox
+     * Everyone can copy necessary files to their own ``~/.cime/`` directory
+     * I can set up CIME PR so future releases support the machine out of the box
+
+MOM Software Updates
+--------------------
+
+#. Started work on `interior_tendency_compute()` call
+
+   * Everything in place except forcing fields
+
+#. Pretty long to-do list even after tendencies are computed / applied
+
+   * Surface forcing is only applying January values for ndep
+   * Requested diagnostic is hard-coded, need to interact with `MARBL_generate_diagnostics_file.py`
+   * Need to generate and read `marbl_in`
+   * May need to introduce options for source of some forcings
+
+     #. CO2 / alt_CO2 from coupler, not just namelist
+     #. Dust and iron from file, not just coupler?
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+================
 October 20, 2020
 ================
 
