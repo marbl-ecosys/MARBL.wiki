@@ -40,15 +40,15 @@ General discussion
 MOM Software Updates
 --------------------
 
-#. Started work on `interior_tendency_compute()` call
+#. Started work on ``interior_tendency_compute()`` call
 
    * Everything in place except forcing fields
 
 #. Pretty long to-do list even after tendencies are computed / applied
 
    * Surface forcing is only applying January values for ndep
-   * Requested diagnostic is hard-coded, need to interact with `MARBL_generate_diagnostics_file.py`
-   * Need to generate and read `marbl_in`
+   * Requested diagnostic is hard-coded, need to interact with ``MARBL_generate_diagnostics_file.py``
+   * Need to generate and read ``marbl_in``
    * May need to introduce options for source of some forcings
 
      #. CO2 / alt_CO2 from coupler, not just namelist
@@ -57,7 +57,11 @@ MOM Software Updates
 MARBL Software Updates
 ----------------------
 
-#. 
+#. Merged ``development`` into ``stable`` and made `cesm2.2-n00 <https://github.com/marbl-ecosys/MARBL/releases/tag/cesm2.2-n00>`_ release tag
+#. Need to add better interface to allow updates to ``marbl_domain_type`` outside of ``init()``
+
+   * E.g. MOM6 will need to update ``zt``, ``zw``, and ``delta_z`` for every column before calling ``interior_tendency_compute()``
+   * I thought we had an issue ticket for this? I couldn't find it
 
 POP Software Updates
 --------------------
