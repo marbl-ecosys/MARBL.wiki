@@ -1,3 +1,40 @@
+=================
+November 17, 2020
+=================
+
+General discussion
+------------------
+
+#. Hi-res run / diagnostics update
+
+   * Started cleaning up scratch space (kept ``pop.h.nday1`` from ``001`` and ``002``, removed everything from ``003`` since it's on campaign). Still nervous about cleaning up ``004`` but I have a script to do it in a reasonable manner.
+
+MARBL Software Updates
+----------------------
+
+#. Lots of new tickets, mostly driven by MOM
+
+   * Need to increase ``max_bracket_grow_it`` (no ticket yet)
+   * Change how we handle bottom flux to account for vanishing MOM layers (`#360 <https://github.com/marbl-ecosys/MARBL/issues/360>`_)
+   * Abort if ``picpoc`` exceeds ``QCaCO3_max`` (issue from Kristen's cocco work; `#358 <https://github.com/marbl-ecosys/MARBL/issues/358>`_)
+
+MOM Software Updates
+--------------------
+
+#. Having lots of trouble generating FESEDFLUX
+#. Need to create a bunch of issue tickets for "round two clean-up", which is about to start
+
+   * Refactor forcing field code
+   * Better handle options for multiple forcing field inputs
+   * Other clean-up / refactoring of similar sort
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ================
 November 3, 2020
 ================
