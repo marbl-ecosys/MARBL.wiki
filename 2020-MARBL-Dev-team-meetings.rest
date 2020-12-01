@@ -1,3 +1,33 @@
+================
+December 1, 2020
+================
+
+General discussion
+------------------
+
+#. Hi-res run
+
+   * lots of progress over holiday week: currently halfway through 0025 (I think I finished last week somewhere in 0019)
+   * Will start removing 004 history files that have been converted to time series / moved to campaign tonight or tomorrow
+   * 2.1 million hours left in allocation, so 6-ish years?
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
 =================
 November 17, 2020
 =================
