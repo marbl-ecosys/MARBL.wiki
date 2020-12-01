@@ -11,13 +11,13 @@ General discussion
    * Will start removing 004 history files that have been converted to time series / moved to campaign tonight or tomorrow
    * 2.1 million hours left in allocation, so 6-ish years?
 
-MARBL Software Updates
-----------------------
-
-#. 
-
 POP Software Updates
 --------------------
+
+#. CESM 2.1.4 release -- waiting for updated NDEP (among other things)... maybe related to the 2100-2300 extension?
+
+MARBL Software Updates
+----------------------
 
 #. 
 
