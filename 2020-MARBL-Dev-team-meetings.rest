@@ -1,3 +1,44 @@
+==================
+December  15, 2020
+==================
+
+General discussion
+------------------
+
+#. Meeting on Dec 29th?
+#. High-res update
+
+   * Burned through ``UGIT0016`` project, so nothing running right now
+   * 30 years of output on campaign, 2x `alt_CO2` pulse for last three
+   * Just heard about `a CIME bug <https://github.com/ESMCI/cime/issues/3802>`_ involving ``coszen`` and JRA forcing, unsure of implications in our run
+
+#. Pinatubo: I think I'm generating both 20thC and RCP runs correctly (waiting for final verification), but still some work to do
+
+   1. need to compress data / move it to campaign (planning to convert to time-series while I'm at it, right?)
+   1. do we need a diagnostic framework similar to what we are doing with the high-res? If so, this would probably be a good time to split the high-res repo into "general CESM diagnostics" and "tools specifically used for high-res"
+   1. anything else I'm missing before I start cranking out runs?
+
+#. GreenPlanet
+
+   * One of Keith's post-docs tried to follow steps in my slides but ran into build issues... hoping it was due to her trying to build on compute nodes but I need more people who aren't me to test things out before making CIME and POP tags
+
+MOM Software Updates
+--------------------
+
+#. Keith and I met with Andrew last week, walked through ideas for interpolating sediment flux; hoping to continue conversation with Andrew on Thursday / actually write some code (Keith, you're welcome to join us if you want)
+
+MARBL Software Updates
+----------------------
+
+#. Discuss Mat's issue / Keith's suggestion about setting ``labort_MARBL = .false.`` in every interface call? (`#362 <https://github.com/marbl-ecosys/MARBL/issues/362>`_)
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ================
 December 1, 2020
 ================
@@ -5,7 +46,7 @@ December 1, 2020
 General discussion
 ------------------
 
-#. Hi-res run
+#. High-res run
 
    * lots of progress over holiday week: currently halfway through 0025 (I think I finished last week somewhere in 0019)
    * Will start removing 004 history files that have been converted to time series / moved to campaign tonight or tomorrow
@@ -35,7 +76,7 @@ November 17, 2020
 General discussion
 ------------------
 
-#. Hi-res run / diagnostics update
+#. High-res run / diagnostics update
 
    * Started cleaning up scratch space (kept ``pop.h.nday1`` from ``001`` and ``002``, removed everything from ``003`` since it's on campaign). Still nervous about cleaning up ``004`` but I have a script to do it in a reasonable manner.
 
@@ -147,14 +188,14 @@ October 20, 2020
 General discussion
 ------------------
 
-#. Hi-res run
+#. High-res run
 
    * Got 21 months run over the weekend, going through January 0012
    * We've used ~7.9 million core hours from CESM0010, have 7.1 million left
    * Feb 0012 - May 0012 is running now; started ~6:30a (first mid-week run in a while; should cost ~300k core-hours since it's in ``premium``)
    * Time series through year 0010 is on campaign; next time short-term archiver runs I'll reshape 0011.
 
-#. Hi-res diagnostics
+#. High-res diagnostics
 
    * ``CaseClass`` can now handle time series data (if time series and history both exist for same variable / year, preference to reading time series)
    * Making post-review changes to PR `#29 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/29>`_ that provides Gary's reshaping scripts
@@ -178,7 +219,7 @@ October 6, 2020
 General discussion
 ------------------
 
-#. Hi-Res run / diagnostics
+#. High-Res run / diagnostics
 
    * Run update
 
@@ -219,7 +260,7 @@ September 22, 2020
 General discussion
 ------------------
 
-#. Hi-res run
+#. High-res run
 
    * Working on single script that submit Gary's scripts to slurm for converting ``004`` history files to time series
    * Merged Keith's latest branch (updating ``004`` through year 5)
@@ -258,7 +299,7 @@ September 8, 2020
 General discussion
 ------------------
 
-#. Hi-res run
+#. High-res run
 
    * Keith and I decided to put run output in ``/glade/campaign/cesm/development/bgcwg/projects/hi-res_JRA``
    * Still need to reach out to Gary S about best way to move / reshape / compress data
@@ -297,7 +338,7 @@ August 25, 2020
 General discussion
 ------------------
 
-#. Hi-res runs
+#. High-res runs
 
    #. Progress report
 
@@ -359,7 +400,7 @@ August 11, 2020
 General discussion
 ------------------
 
-#. Hi-res runs
+#. High-res runs
 
    #. Slow progress
 
@@ -740,7 +781,7 @@ April 7, 2020
 General discussion
 ------------------
 
-#. Hi-res + BGC
+#. High-res + BGC
 
    * `#25 <https://github.com/ESCOMP/POP2-CESM/pull/25>`_ has been merged (brings Keith's CESM 2.1 updates for JRA to POP master) and the tag is in the plans for ``cesm2_2_alpha04g``; this will let us start out of ``cesm2_2_beta04`` (need to add ``_HR`` compset, put together emissions dataset, etc)
    * Keith asked to discuss output for the project
