@@ -9,7 +9,7 @@ General discussion
 #. High-res update
 
    * Burned through ``UGIT0016`` project, so nothing running right now
-   * 30 years of output on campaign, 2x `alt_CO2` pulse for last three
+   * 30 years of output on campaign, 2x ``alt_CO2`` pulse for last three
    * Just heard about `a CIME bug <https://github.com/ESMCI/cime/issues/3802>`_ involving ``coszen`` and JRA forcing, unsure of implications in our run
 
 #. Pinatubo: I think I'm generating both 20thC and RCP runs correctly (waiting for final verification), but still some work to do
