@@ -14,9 +14,9 @@ General discussion
 
 #. Pinatubo: I think I'm generating both 20thC and RCP runs correctly (waiting for final verification), but still some work to do
 
-   1. need to compress data / move it to campaign (planning to convert to time-series while I'm at it, right?)
-   1. do we need a diagnostic framework similar to what we are doing with the high-res? If so, this would probably be a good time to split the high-res repo into "general CESM diagnostics" and "tools specifically used for high-res"
-   1. anything else I'm missing before I start cranking out runs?
+   #. need to compress data / move it to campaign (planning to convert to time-series while I'm at it, right?)
+   #. do we need a diagnostic framework similar to what we are doing with the high-res? If so, this would probably be a good time to split the high-res repo into "general CESM diagnostics" and "tools specifically used for high-res"
+   #. anything else I'm missing before I start cranking out runs?
 
 #. GreenPlanet
 
