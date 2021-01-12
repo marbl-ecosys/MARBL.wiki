@@ -5,19 +5,45 @@ January 12, 2021
 General discussion
 ------------------
 
-#. 
+#. Hi-res
 
-MARBL Software Updates
-----------------------
+   * Matt's working with CISL on getting us more time on Cheyenne
+   * Nothing new from me on the run or diagnostics. Anderson? Keith?
 
-#. 
+#. LENS without Pinatubo
 
-POP Software Updates
---------------------
+   * I have [separate] scripts to do the following:
 
-#. 
+     #. Build the 20thC case and run from 1990 - 2005 (2x 8 year runs)
+     #. Build the RCP 8.5 case and run from 2006 - 2025 (4x 5 year runs) 
+     #. Convert output to time series
+     #. Transfer the time series output, log files, restarts (2006-01-01, used for the RCP initial conditions; 2026-01-01, end of the run), and ``pop.d`` diagnostic files to campaign
+     #. Sanity checks -- make sure each component / frequency has the right number of time series files on campaign, etc
+
+   * Seven ensemble members have been run, but six of them are missing some (8) daily CICE history fields
+
+     * Two of the ensemble members (including the one with the complete CICE history) are on campaign already
+     * Planning to run the remaining 22 members before re-running the six members to get additional output
+
+   * I'd like to verify that we have everything we need on campaign before wiping my scratch space, but I need more disk space before launching another batch of runs
+
+     * Who's the best person to talk to in order to ensure nothing is missing?
 
 MOM Software Updates
 --------------------
 
-#. 
+#. I think the ndep climatology is being interpolated correctly, but still need to test it
+#. Next step will be adding flexibility in what MARBL / BGC variables are output
+
+   * Currently I've hardcoded some BGC fields into the ``diag_table.yaml``
+   * Met with Gustavo, Alper, Keith, and Frank -- have a good plan for converting MARBL's ``ecosys_diagnostics`` file into a second ``diag_table.yaml`` file and then MOM can build full diagnostic table from two files instead of just one
+
+#. After that, need to make sure parameters set in ``user_nl_marbl`` make it into MARBL ``put()`` calls; it's been a while, but I might still be stuck on how to read a text file in MOM so that each task can access contents line by line (e.g. how do I read the file on master and broadcast lines to other tasks?). If this is still an issue, it'll be a good thing to take up with Andrew
+
+#. At that point, it would be good to have someone other than me (Keith? Gustavo?) run some tests to make sure things look okay scientifically. There will still be code clean-up for me to do, but I think that will mostly be bit-for-bit refactoring.
+
+
+MARBL Software Updates
+----------------------
+
+#. Part of the code clean-up for MOM will involve updating the MARBL API to make it easier to do things like update the vertical grid column-by-column
