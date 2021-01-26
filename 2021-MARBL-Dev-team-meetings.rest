@@ -5,6 +5,11 @@ January 26, 2021
 General discussion
 ------------------
 
+#. Movement in `git <https://sfconservancy.org/news/2020/jun/23/gitbranchname/>`_ and `github <https://github.com/github/renaming>`_ to use ``main`` as the default branch name (rather than ``master``); I'd like to switch our repos as well
+
+   * `marbl-ecosys/MARBL <https://github.com/marbl-ecosys/MARBL>`_ is using ``stable`` and ``development`` as the two main branches, so not an issue
+   * I'd like to put together a list of our repos that would effected as well as a plan for making the switch (I think github's web interface can change the name and update open PRs, etc; users might need to update forks and would definitely need to update local clones)
+
 #. High-res analysis tools
 
    * Anderson and I `started talking about generating PNG plots <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_
