@@ -1,4 +1,44 @@
 ================
+January 26, 2021
+================
+
+General discussion
+------------------
+
+#. High-res analysis tools
+
+   * Anderson and I `started talking about generating PNG plots <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_
+
+     * Lots to still figure out but the framework is coming together; open questions include
+
+       #. How should we organize files
+       #. What metadata should we include
+       #. How should we maintain dates (in filenames as well as metadata)
+
+MOM Software Updates
+--------------------
+
+#. Turns out MOM is already reading ``marbl_in`` and setting parameters accordingly; I don't know why I thought that was still an open issue
+#. Alper's framework for generating ``diag_table`` is easy to work with
+
+   * Currently have pulled streams containing MARBL diagnostics into separate JSON file and verified output is unchanged
+   * Next step will be generating that separate JSON file on the fly based on MARBL's scripts
+
+#. Keith, Andrew, and I talked about refactoring the changes I made in the MCT driver so they can easily be applied to the NUOPC driver; I think that's a lower priority than getting more output into the history files, but I have a plan ready for when I have time.
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+================
 January 12, 2021
 ================
 
