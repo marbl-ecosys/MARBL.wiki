@@ -5,22 +5,27 @@ February 9, 2021
 General discussion
 ------------------
 
-#. 
+#. High-res diagnostics:
 
-MARBL Software Updates
-----------------------
-
-#. 
-
-POP Software Updates
---------------------
-
-#. 
+   * `PR #42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_ (producing png files instead of filling notebooks) is feature-complete but probably needs clean-up. It's no longer in draft, but I `left a comment <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42#issuecomment-770017897>`_ outlining some things to do (and `another comment <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42#issuecomment-771191637>`_ that came to mind a few days later)
+   * I can walk through the parent-child classes that I hinted at two weeks ago, they're fully implemented
+   * At this point I'd like some input on which direction to go rather than adding features that I think might be useful
 
 MOM Software Updates
 --------------------
 
-#. 
+#. Getting full diagnostic output (hooray!) but things don't look so great (boo!)
+
+   * E.g. will show ``STF_O2`` from POP and MOM6
+   * Current PE layout is taking ~30 minutes to run January, so a little over 4 SYPD
+
+#. My branch requires a few tweaks outside ``components/mom``:
+
+   * Adding ``-D_USE_MARBL_TRACERS`` to ``FFLAGS`` for mom (in ``cime/config/cesm/machines/config_compilers.xml``)
+   * Updating ``max_num_axis_sets`` and ``max_output_fields`` in FMS
+
+     * These are namelist settings, so I just need to talk to Alper about how to modify them via MOM's ``buildnml``
+     * I think it makes sense to keep ``max_output_fields = 300`` by default, but increase it to 600 for standard runs and [something bigger] for tests that are outputting every MARBL variable
 
 ****
 
