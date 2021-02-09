@@ -14,10 +14,11 @@ General discussion
 MOM Software Updates
 --------------------
 
-#. Getting full diagnostic output (hooray!) but things don't look so great (boo!)
+#. Getting "full" diagnostic output (hooray!) but things don't look so great (boo!)
 
    * E.g. will show ``STF_O2`` from POP and MOM6
    * Current PE layout is taking ~30 minutes to run January, so a little over 4 SYPD
+   * Still missing some fields that need to be computed by MOM (vertical integrals, and maybe surface values?)
 
 #. My branch requires a few tweaks outside ``components/mom``:
 
