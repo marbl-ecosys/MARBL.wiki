@@ -1,3 +1,41 @@
+=================
+February 23, 2021
+=================
+
+General discussion
+------------------
+
+#. Hi-res: Nothing on my end, anyone else?
+#. Pinatubo: I have some tasks to do following Feb 8th meeting but I haven't started yet
+
+MOM Software Updates
+--------------------
+
+#. Inching closer to being ready to review `the PR <https://github.com/NCAR/MOM6/pull/157>`_ to bring in MARBL driver
+
+   * Removed ``_USE_MARBL_TRACERS`` CPP macro to mimic what was done with ``_USE_GENERIC_TRACER``
+   * Created ``aux_mom_MARBL`` test list (including a ``CMOM`` test that does not build MARBL at all)
+   * Spent a few days fixing bugs (mostly found by Keith) so driver runs with gnu and with ``DEBUG=TRUE``
+
+#. Still need to get MARBL forcings out of NUOPC cap
+#. Other tasks that I don't think are necessary for initial PR
+
+   * Addressing some of the MARBL issues meant to improve MOM driver (e.g. make it easier to update ``domain`` every time step)
+   * Add ``ALT_CO2`` diagnostics to output when appropriate (when testing and when ``atm_alt_co2`` is not the same as ``atm_co2``)
+   * More flexibility in forcings, such as allowing ``atm_alt_co2`` to differ from ``atm_co2``
+
+MARBL Software Updates
+----------------------
+
+#. Anything to do re: Nikki L's grad student (Mary M)? We could invite her to this meeting in two weeks to hear more about her project
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
 ================
 February 9, 2021
 ================
