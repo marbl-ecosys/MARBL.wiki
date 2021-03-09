@@ -1,3 +1,41 @@
+=============
+March 9, 2021
+=============
+
+General discussion
+------------------
+
+#. Hi-res stuff
+
+   * Run is still stalled
+   * PR `#42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_
+
+     * I haven't done anything recently, though I do have two tasks laid out in the PR (letting user specify figure size and also Keith's suggestion about adding ``*args`` and ``**kwargs`` to the argument list of routines that raise ``NotImplementedError``)
+     * Anderson and Max, can we talk about the dashboard? I'd like to see how this code plays with the prototype
+     * Still some open questions (things like image file names and JSON structure), but I think we should wait until a prototype is in place to see what is actually needed
+
+MARBL Software Updates
+----------------------
+
+#. Taking advantage of NWSC being down to work in stand-alone MARBL
+
+   * Kristen wants to add an option to allow zooplankton mortality to vary due to ice frac / shortwave (`#374 <https://github.com/marbl-ecosys/MARBL/issues/374>`_)
+   * Can work on issues raised by MARBL driver (setting domain variables in a single call, and I think there are a few others documented elsewhere)
+
+#. Mariana found a bug: the NUOPC driver was causing some "uninitialized memory" errors we didn't see from MCT. Keith, I'd like to set up a review for `#372 <https://github.com/marbl-ecosys/MARBL/pull/372>`_ soon (I still need to verify it's bit-for-bit in POP; I did check that the stand-alone test is unchanged with ``cheyenne_intel`` and also ``gfortran`` on my laptop
+
+MOM Software Updates
+--------------------
+
+#. Still making steady progress (when the machine is up); met w/ Keith and Andrew last week and now MOM's tracer module can provide vertical integrals in diagnostic output
+
+POP Software Updates
+--------------------
+
+#. Still waiting for the greenlight from UCI to bring GreenPlanet support in to CESM tags
+
+****
+
 =================
 February 23, 2021
 =================
