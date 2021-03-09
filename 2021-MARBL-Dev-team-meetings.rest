@@ -8,7 +8,7 @@ General discussion
 #. Hi-res stuff
 
    * Run is still stalled
-   * PR `#42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_
+   * PR `#42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_ (generating PNGs instead of inline plots)
 
      * I haven't done anything recently, though I do have two tasks laid out in the PR (letting user specify figure size and also Keith's suggestion about adding ``*args`` and ``**kwargs`` to the argument list of routines that raise ``NotImplementedError``)
      * Anderson and Max, can we talk about the dashboard? I'd like to see how this code plays with the prototype
