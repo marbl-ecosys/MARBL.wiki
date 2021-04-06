@@ -1,4 +1,72 @@
 =============
+April 6, 2021
+=============
+
+General discussion
+------------------
+
+#. High-res diagnostics
+
+   * Just a few tasks left for png-generation PR (`#42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_; hopefully it will be finished before Jackie Robinson Day)
+
+     #. Allow user-specified file size (TBD: by dimension? By pre-defined ``small``, ``medium``, ``large``?)
+     #. Fix how ``isel_dict`` information is reported in the metadata; knowing ``isel_dict = {'z_t': 0}`` isn't as useful as knowing ``reduced_dims = {'z_t': 500.00}`` (or something similar)
+
+   * A few other PRs are open, probably waiting for the png-generation work to be merged
+
+     #. `#43 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/43>`_: Keith's OMZ plots
+     #. `#44 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/44>`_: Max's interactive notebook (local dashboard for plots)
+     #. `#27 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/27>`_: Anderson's static image viewer, can probably be closed in favor of #44?
+
+   * Next steps
+
+     * Refactor ``utils`` to clearly sort functionality into POP-specific (may not have any yet? Not sure if adjusting time to be midpoint of bounds is a CESM-wide issue or just a POP thing), CESM-specific (e.g. producing history / time series file names based on CESM conventions), and GCM-agnostic (plotting)
+     * Option to use ``intake-esm`` with ``CaseClass`` (will need to talk to Anderson and Max about generating catalogs for our data in campaign / updating catalog for 004 as run progresses)
+     * Generate more plots for 004 (lat-lon plots are just from 0001, time series runs through 0017, but we have data through 0034
+
+#. Pinatubo runs
+
+   * I still need to generate zonal averages for some fields -- should I use both the Fortran tool and the Python tool so we can compare?
+
+     * Max and I talked about the python tool yesterday, and had some questions for Keith (is it important to use ``lat_aux_grid`` or is something like a uniform 0.25 degree spacing okay)
+
+   * Matt: we still need to find a home for ~20 TB of the CAM output
+   * I need to start a new round of runs
+
+MOM Software Updates
+--------------------
+
+#. I have plumbed in river fluxes, though the time interpolation options don't currently support all the different use cases share stream can manage (have emailed Andrew and Gustavo to ask for help finding the right equivalent in MOM; have some work-arounds in mind, but none are reasonable enough to put in writing)
+#. Still to do before handing off code for scientific validation, roughly sorted from what I anticipate being easiest to hardest
+
+   * Add a few timers around the MARBL calls
+   * Update my branch to include Mariana's updates to NUOPC, then finish bringing in forcing fields in NUOPC cap
+   * Fix aforementioned issue reading river fluxes (or at least hardwire in the appropriate choice for whatever compset will be used for validation)
+   * Update MARBL to return bottom flux instead of applying it to kmt (need to get the "KMT kludge" out of the MARBL driver in MOM)
+
+MARBL Software Updates
+----------------------
+
+#. Would like to merge PR `#346 <https://github.com/marbl-ecosys/MARBL/pull/346>`_: storing more data from YAML file describing MARBL parameters in python data structure, to allow us to `generate tables for papers <https://nbviewer.jupyter.org/github/mnlevy1981/cesm2-marbl/blob/marbl_settings_table/notebooks/MARBL%20settings%20table.ipynb>`_
+#. Previously mentioned update to how MARBL treats bottom fluxes
+#. Lower priority, but I'd like to address `#146 <https://github.com/marbl-ecosys/MARBL/issues/146>`_ (make it easier for GCM to modify MARBL domain information) once MOM validation is underway
+
+POP Software Updates
+--------------------
+
+#. 
+
+****
+
+==========
+No Meeting
+==========
+
+* March 23, 2021: Matt and Mike out of town
+
+****
+
+=============
 March 9, 2021
 =============
 
