@@ -1,3 +1,33 @@
+==============
+April 20, 2021
+==============
+
+General discussion
+------------------
+
+#. High-res diagnostics
+#. Run for Amanda and Galen: changing `xkw_coeff <https://github.com/marbl-ecosys/MARBL/blob/development/src/marbl_settings_mod.F90#L98>`_
+
+   * What value for the parameter? (``a=0.251`` -> ``a=0.33_``, converted from ``s^2/m^2 cm/hr`` to ``s/cm``?)
+   * Run details: code-base (SMYLE?), run length, compset, etc
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
 =============
 April 6, 2021
 =============
