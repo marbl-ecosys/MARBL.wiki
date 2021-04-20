@@ -6,25 +6,32 @@ General discussion
 ------------------
 
 #. High-res diagnostics
+
+   * PR `#42 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/42>`_ (png generation) is ready for review -- preferences between asynchronous and walking through via zoom?
 #. Run for Amanda and Galen: changing `xkw_coeff <https://github.com/marbl-ecosys/MARBL/blob/development/src/marbl_settings_mod.F90#L98>`_
 
    * What value for the parameter? (``a=0.251`` -> ``a=0.33_``, converted from ``s^2/m^2 cm/hr`` to ``s/cm``?)
    * Run details: code-base (SMYLE?), run length, compset, etc
 
-MARBL Software Updates
-----------------------
-
-#. 
-
-POP Software Updates
---------------------
-
-#. 
-
 MOM Software Updates
 --------------------
 
-#. 
+#. Updated my sandbox to use latest ``dev/ncar`` (pretty big infrastructure refactor; updated nuopc support)
+
+   * Uncovered a bug introduced since ``beta01``, so made my first `PR back to GFDL <https://github.com/NOAA-GFDL/MOM6/pull/1380>`_
+   * Apparently there's now continuous integration for merges into ``dev/ncar`` and my branch does not pass (some lines too long, maybe some doxygen issues as well)
+   * Working on implementation to read river forcing that mimics share stream in CESM (thanks to Keith and Andrew for helping develop plan)
+
+MARBL Software Updates
+----------------------
+
+#. Ready to tackle `#360 <https://github.com/marbl-ecosys/MARBL/issues/360>`_ (returning bottom fluxes), but looking through the code I don't know how to proceed
+
+   * Created `a branch <https://github.com/mnlevy1981/MARBL/tree/return_bottom_flux>`_ that introduces ``marbl_instance%bottom_fluxes(:)``
+   * Lots of ``k == kmt`` logic in `compute_particulate_terms <https://github.com/marbl-ecosys/MARBL/blob/development/src/marbl_interior_tendency_mod.F90#L3072>`_
+   * which terms for which variables should be stored in ``bottom_fluxes``?
+   * Potential need to pass ``bottom_fluxes`` to other routines as well? (e.g. if ``sed_denitrif`` gets changed, that affects output of ``compute_denitrif()``)
+   * Discuss here? Or set up a separate meeting later this week?
 
 ****
 
