@@ -6,6 +6,7 @@ General discussion
 ------------------
 
 #. Time series generation tool
+#. Intake catalog generation update? (Max sent me `this notebook <https://nbviewer.jupyter.org/github/NCAR/ecgtools/blob/cesm-history-files-parser/docs/source/cesm-history-files.ipynb>`_ from Anderson)
 
 MARBL Software Updates
 ----------------------
@@ -20,7 +21,11 @@ POP Software Updates
 MOM Software Updates
 --------------------
 
-#. 
+#. Meeting tomorrow with Keith and Andrew
+
+   * My sandbox has the first round of NUOPC updates, but there are a few more on the way (I think Chris is making a new alpha tag today)
+   * MARBL is close to having bottom fluxes available
+   * Goal for tomorrow: reading ``fesedflux`` correctly (e.g. infrastructure that sort of imitates the share-stream read, lets us read first slice, last slice, or align our run with a set of years)
 
 ****
 
