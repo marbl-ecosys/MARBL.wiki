@@ -6,6 +6,9 @@ General discussion
 ------------------
 
 #. Time series generation tool
+
+   * Question from Max: what should the tool do with ``F_PERP`` and ``F_PARA`` in the ``pop.hv`` file? I assume we should just tell uses to save the history file if they want  access to those two [time-invariant / 3D] fields?
+
 #. Intake catalog generation update? (Max sent me `this notebook <https://nbviewer.jupyter.org/github/NCAR/ecgtools/blob/cesm-history-files-parser/docs/source/cesm-history-files.ipynb>`_ from Anderson)
 
 MARBL Software Updates
