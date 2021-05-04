@@ -28,7 +28,7 @@ MOM Software Updates
 
    * My sandbox has the first round of NUOPC updates, but there are a few more on the way (I think Chris is making a new alpha tag today)
    * MARBL is close to having bottom fluxes available
-   * Goal for tomorrow: reading ``fesedflux`` correctly (e.g. infrastructure that sort of imitates the share-stream read, lets us read first slice, last slice, or align our run with a set of years)
+   * Goal for tomorrow: reading river fluxes correctly (e.g. infrastructure that sort of imitates the share-stream read, lets us read first slice, last slice, or align our run with a set of years)
 
 ****
 
