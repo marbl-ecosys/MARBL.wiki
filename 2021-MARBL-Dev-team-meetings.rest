@@ -17,6 +17,8 @@ General discussion
 
 #. MARBL paper
 
+#. `MARBL jupyter book <https://github.com/marbl-ecosys/cesm2-marbl-book>`_ (Max)
+
 MARBL Software Updates
 ----------------------
 
