@@ -20,7 +20,7 @@ General discussion
 MARBL Software Updates
 ----------------------
 
-#. [Bottom flux generation PR](https://github.com/marbl-ecosys/MARBL/pull/377)
+#. `Bottom flux generation PR <https://github.com/marbl-ecosys/MARBL/pull/377>`_
 
    * I have verified that we are properly accounting for everything we remove from interior tendency by adding it to bottom flux
    * Keith L and I think there are still terms in the interior tendency that should move to bottom fluxes, but we need feedback from Keith M
