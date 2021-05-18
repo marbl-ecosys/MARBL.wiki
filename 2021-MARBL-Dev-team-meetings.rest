@@ -1,4 +1,47 @@
 ============
+May 18, 2021
+============
+
+General discussion
+------------------
+
+#. High-res
+
+   * I see we have more computer time, I need to start running again
+   * No updates on diagnostics from me; anyone else?
+
+#. Pinatubo
+
+   * Ran 5 additional ensemble members
+   * Finally seem to have Gary's ``PyReshaper`` scripts working again, will convert to time series (and also compute zonal averages) this week
+
+#. MARBL paper
+
+MARBL Software Updates
+----------------------
+
+#. [Bottom flux generation PR](https://github.com/marbl-ecosys/MARBL/pull/377)
+
+   * I have verified that we are properly accounting for everything we remove from interior tendency by adding it to bottom flux
+   * Keith L and I think there are still terms in the interior tendency that should move to bottom fluxes, but we need feedback from Keith M
+
+     * The denitrification process is messy, and there are probably more terms to move from `denitrif` to `bottom_fluxes(no3_ind)`
+     * The is also the issue of scaling denitrification to prevent losing all the `NO3` at the bottom
+     * Best way to get Keith M on a zoom call?
+
+POP Software Updates
+--------------------
+
+#. Will require small update once bottom fluxes are computed correctly; have a branch where I have been doing all my testing
+
+MOM Software Updates
+--------------------
+
+#. Not much to report - mostly working on other projects, so only a little progress towards goals mentioned last time (I met with Keith and Andrew and have a solid plan for the river flux code)
+
+****
+
+============
 May 04, 2021
 ============
 
