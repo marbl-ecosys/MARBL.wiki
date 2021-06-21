@@ -1,3 +1,46 @@
+=============
+June 22, 2021
+=============
+
+General discussion
+------------------
+
+#. Analysis updates?
+
+   * cesm2-paper submitted, moving `plot / table generation <https://github.com/marbl-ecosys/cesm2-marbl/>`_ to `new repo <https://github.com/marbl-ecosys/cesm2-marbl-book/>`_
+   * High-res: any update on viewing plots?
+
+     * I generated new figures for years 18 - 34, but I don't think the dashboard is still available in the cloud and I can't get it to work in Jupyter Hub
+     * Keith asked me to hold off on running additional years until he can look at how the run is going, but we were counting on the dashboard to allow him to navigate the new plots
+
+   * Any general topics to cover following CESM Workshop?
+
+MARBL / MOM Software Updates
+----------------------------
+
+#. Same three hold-ups with the MARBL driver in MOM
+
+   #. Need more flexibility in how we read river fluxes (in progress; Keith and I are meeting to talk about it more on Thursday and I hope that's more code review and less co-programming / design)
+   #. Issue with MARBL bottom fluxes and vanishingly thin layers
+
+      * Talked with Keith and Andrew about it, will proceed with plan to have GCM diffuse a unit bottom flux into an empty column and then passing resulting weights to MARBL to actually convert flux to tendency
+      * Keith found `a bug <https://github.com/NOAA-GFDL/MOM6/issues/1415>`_ in parentheses when passing in ``sfc_flux`` to vertical diffusion routine, so I'll need to incorporate `a fix <https://github.com/NCAR/MOM6/pull/189>`_ for that (and also update units of argument I'm passing to the function)
+
+   #. NUOPC cap isn't passing fluxes well
+
+      * This is on hold while I address the other two issues; it sounds like there are still some NUOPC bugs being worked out, so it's been tough to figure out if the issue is in my cap or some other component.
+
+****
+
+===========
+No Meetings
+===========
+
+* June 15, 2021: CESM Workshop (meeting postponed a week)
+* June 1, 2021: Mike out of town
+
+****
+
 ============
 May 18, 2021
 ============
