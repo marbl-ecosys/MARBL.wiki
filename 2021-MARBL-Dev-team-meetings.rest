@@ -33,7 +33,7 @@ MARBL / MOM Software Updates
 POP Software Updates
 --------------------
 
-#. Question from Cheryl re: CISO + cocco in a 3-degree paleo run (tried to modify old CESM+CISO restarts that predate switch to ``Ctot`` for isotopes to account for addition of ``DOCr`` to pools passed to ciso module)
+#. Question from Cheryl re: CISO + cocco in a 3-degree paleo run (tried to modify old CESM+CISO restarts that predate switch to ``Ctot`` for isotopes to account for addition of ``DOCr`` to pools passed to ciso module, seeing large negative DOC values in deep ocean)
 
 ****
 
