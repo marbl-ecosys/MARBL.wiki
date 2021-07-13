@@ -1,4 +1,27 @@
 =============
+July 13, 2021
+=============
+
+General discussion
+------------------
+
+#. High-res diagnostics
+
+   * Max, Anderson and I talked about Max's PR with the dashboard notebook (`#44 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/44>`_) yesterday
+
+     #. incoming commit to that PR works on local machine and casper (via ssh tunneling), but not CISL's Jupyter Hub... need Jared to update environment for the Hub to work; this will be good for browsing images on glade
+     #. Anderson will get the VM up and running again (there will probably be a PR to the High-Res repo first), which will be good for browsing images on webext
+
+MOM Software Updates
+--------------------
+
+#. Open discussion on MARBL driver in MOM
+
+   * Keith and I talked yesterday, wanted to look at vertical profiles of specific columns where vanishing layers are still giving unexpected results
+
+****
+
+=============
 June 22, 2021
 =============
 
