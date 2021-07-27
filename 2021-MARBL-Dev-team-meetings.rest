@@ -32,6 +32,7 @@ MARBL Software Updates
 #. I'd like to merge `#381 <https://github.com/marbl-ecosys/MARBL/pull/381>`_ (GCM provides bottom flux for redistributing sinking particulates that hit the sea floor)
 
    * Only hold-up is that I bumped ``max_bracket_grow_it`` from 3 to 5 for the iterative solver in the co2calc module before realizing MOM6 wasn't providing much diffusivity at the bottom of some columns... Keith points out that we should check if that increase is still necessary before merging, but that requires cheyenne compute nodes
+   * Also, I'm not sure that Travis is still running the CI... not a huge issue because I can run the tests locally
 
 POP Software Updates
 --------------------
