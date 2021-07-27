@@ -1,4 +1,46 @@
 =============
+July 27, 2021
+=============
+
+General discussion
+------------------
+
+#. High-res dashboard works
+
+   * In addition to latest ``(hires-marbl)`` environment, requires ``jupyterlab>=3``, ``hvplot``, and ``ipywidgets`` in ``(base)`` environment (if that's where you launch ``jupyter lab``)
+   * I can demo looking at output on webext from my laptop
+
+MOM Software Updates
+--------------------
+
+#. Keith and Andrew helped me iron out last issue with computing ``bot_flux_to_tend`` (needed to enforce minimum diffusivity at bottom of columns via ``MIX_BOUNDARY_TRACER_ALE`` parameter)
+
+   * See `this notebook <https://github.com/mnlevy1981/MARBL-notebooks/blob/master/MOM6_MIX_BOUNDARY_TRACER_ALE.ipynb>`_ for some plots on the effect of this parameter, but basically there was no mixing at the bottom with ``MIX_BOUNDARY_TRACER_ALE=False`` so there were extremely large tracer concentrations accumulating in the bottom millimeters
+
+#. I was hoping to use ``izumi`` to test updating my branches to the latest CESM beta tag, but two issues
+
+   * I can't get a ``CMOM`` (no BGC) compset to run on that machine (``nag`` doesn't build FMS, ``intel`` crashes when initializing T & S)
+   * I forgot to copy the MARBL initial condition / forcing files off glade before the NWSC power-down
+
+#. Last hold-ups on my branch are purely engineering (aforementioned need to merge latest tags; get NUOPC cap working)
+
+   * I'd like to get to the latest CESM beta, but then I'll need help with the scientific validation step
+
+MARBL Software Updates
+----------------------
+
+#. I'd like to merge `#381 <https://github.com/marbl-ecosys/MARBL/pull/381>`_ (GCM provides bottom flux for redistributing sinking particulates that hit the sea floor)
+
+   * Only hold-up is that I bumped ``max_bracket_grow_it`` from 3 to 5 for the iterative solver in the co2calc module before realizing MOM6 wasn't providing much diffusivity at the bottom of some columns... Keith points out that we should check if that increase is still necessary before merging, but that requires cheyenne compute nodes
+
+POP Software Updates
+--------------------
+
+#. Once MARBL is updated, I'll need to make a new POP tag passing in the proper ``bot_flux_to_tend`` weights (``1/dz`` in the bottom layer, 0 elsewhere)
+
+****
+
+=============
 July 13, 2021
 =============
 
