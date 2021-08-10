@@ -1,3 +1,33 @@
+===============
+August 10, 2021
+===============
+
+General discussion
+------------------
+
+#. High-res dashboard
+
+   * Anderson's `VM <http://hires-cesm-analysis.dokku.projectpythia.org/Interactive_Dashboard>`_ is back up and running (to access, you need to be on the NCAR network, either in the building or via VPN)
+   * Issues Keith and I ran into on Monday with panelify were resolved by merging `#53 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/pull/53>`_
+   * A couple of small bugs to work out: `#54 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/issues/54>`_ and `#55 <https://github.com/marbl-ecosys/HiRes-CESM-analysis/issues/55>`_
+   * Lots of discussion on improving user interface / experience, but at least for now the dashboard is functional
+
+#. Zonal Averager
+
+   * Max was trying to use `COSIMA's xhist-based zonal averager <https://cosima-recipes.readthedocs.io/en/latest/documented_examples/True_Zonal_Mean.html>`_ but results don't match ``za``
+     * I don't think ``xhist`` weights each cell's contribution by how much of its area is actually in the lat band
+     * Instead, if the cell center is in the band then it is treated as the whole cell being in the band
+
+MOM Software Updates
+--------------------
+
+#. I met with Alper and Gustavo a couple weeks ago to talk about MOM strategy
+
+   * NUOPC cap is pretty stable in ``dev/NCAR`` branch, so I should be okay to update sandbox to ``cesm2_3_alpha05b``
+   * Still not clear why MOM doesn't run well on ``izumi``, but I'll let Alper figure that out since ``cheyenne`` is up again
+
+****
+
 =============
 July 27, 2021
 =============
