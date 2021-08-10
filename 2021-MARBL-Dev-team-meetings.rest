@@ -15,6 +15,7 @@ General discussion
 #. Zonal Averager
 
    * Max was trying to use `COSIMA's xhist-based zonal averager <https://cosima-recipes.readthedocs.io/en/latest/documented_examples/True_Zonal_Mean.html>`_ but results don't match ``za``
+
      * I don't think ``xhist`` weights each cell's contribution by how much of its area is actually in the lat band
      * Instead, if the cell center is in the band then it is treated as the whole cell being in the band
 
