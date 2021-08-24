@@ -1,4 +1,37 @@
 ===============
+August 24, 2021
+===============
+
+General discussion
+------------------
+
+#. Diag updates from Max? (NUOPC vs MCT comparison is pretty cool)
+#. Pinatubo
+
+   * added more vars to zonal averages
+   * I had set up five ensemble members for the 20th C portion with original LENS forcing; now running RCP portion (2006-2025) of those cases
+
+MOM Software Updates
+--------------------
+
+#. Finally happy with bottom flux to tendency code
+
+   * compute weights by hand rather than relying on ``tracer_vertdiff()``
+   * need to clean up some variable names and add some comments
+
+#. Next step for me is looking at NUOPC cap? Or add driver-level budget checks? (I think carbon inventory came up in a meeting last month w/ Keith and Andrew)
+
+MARBL Software Updates
+----------------------
+
+#. I think `#381 <https://github.com/marbl-ecosys/MARBL/pull/381>`_ is ready to merge
+
+   * previous hold up with incrementing ``max_bracket_grow_it``, but new ``bot_flux_to_tend`` values in MARBL driver let us go back to old value
+   * Only other change is new error message when ``sum(bot_flux_to_tend*dz) - 1`` is not close to zero (I added some output from the column, but maybe I should include a line in the log describing what each column means)
+
+****
+
+===============
 August 10, 2021
 ===============
 
