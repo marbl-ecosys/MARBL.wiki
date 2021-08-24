@@ -5,7 +5,7 @@ August 24, 2021
 General discussion
 ------------------
 
-#. Diag updates from Max? (NUOPC vs MCT comparison is pretty cool)
+#. Diag updates from Max? (`NUOPC vs MCT comparison <https://marbl-ecosys.github.io/marbl-bgc-diagnostics/intro.html>`_ is pretty cool)
 #. Pinatubo
 
    * added more vars to zonal averages
