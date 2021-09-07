@@ -1,3 +1,28 @@
+=================
+September 7, 2021
+=================
+
+General discussion
+------------------
+
+#. Anyone with diagnostics updates?
+
+MOM Software Updates
+--------------------
+
+#. Slow but steady -- looks like tracers aren't going off the rails, and good discussion on reducing some noise in tracer concentration in vanishing layers
+
+MARBL Software Updates
+----------------------
+
+#. Have a PR (`#386 <https://github.com/marbl-ecosys/MARBL/pull/386>`_) that fixes a bug in ``bot_flux_to_tend``, I think it's ready to go
+#. Set up `#388 <https://github.com/marbl-ecosys/MARBL/pull/388>`_ to look at moving from Travis CI to Github Actions
+
+   * Fixed a bug in how we were using ``openmpi`` in the stand-alone driver while I was at it
+   * Getting a little nervous about how many PRs have been merged since CI last ran
+
+****
+
 ===============
 August 24, 2021
 ===============
