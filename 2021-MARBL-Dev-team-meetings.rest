@@ -1,3 +1,34 @@
+==================
+September 21, 2021
+==================
+
+General discussion
+------------------
+
+#. cesm2-marbl update?
+
+MARBL Software Updates
+----------------------
+
+#. Fixed a few more bugs with ``bot_flux_to_tend`` implementation, I think that code really is behaving the way we want
+#. Github Actions for CI seems to be working, testing on latest Ubuntu (20.04) instead 14.04 [gfortran v9 instead of 4.8]
+
+POP Software Updates
+--------------------
+
+#. Three POP updates in ``cesm2_3_alpha07a`` (``cesm2_3_beta05`` is about to be released, and ``beta06`` will set default coupler to NUOPC instead of MCT; then back to regular development)
+
+   #. Update to latest MARBL tag (slightly answer-changing due to ``other_remin`` calculation with ``bot_flux_to_tend``)
+   #. Get GreenPlanet support on ``main`` so that Keith M's group can use latest version of model instead of CESM 2.2 offshoot I set up
+   #. Minor testing update for CGD systems (use ``izumi`` instead of ``hobart`` for machine name)
+
+MOM Software Updates
+--------------------
+
+#. Talked with Keith about some useful diagnostics to look at re: how carbonate solver treats bottom layer, hoping for live demo of what I have so far
+
+****
+
 =================
 September 7, 2021
 =================
