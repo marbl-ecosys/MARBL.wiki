@@ -1,3 +1,24 @@
+===============
+October 5, 2021
+===============
+
+General discussion
+------------------
+
+#. Started MOM vs POP comparison runs
+
+   * ``1850_DATM%JRA-RYF0304_SLND_CICE_POP2%ECO_DROF%JRA-RYF0304_SGLC_SWAV`` vs ``1850_DATM%JRA-RYF0304_SLND_CICE_MOM6%MARBL_DROF%JRA-RYF0304_SGLC_SWAV``
+   * 20 year integration, default output
+   * Two POP cases (``pop_control`` is completely out-of-the-box, ``pop_no_mcog`` sets ``lmcog = .false.`` in ``user_nl_pop``)
+   * Two MOM cases (``mom_oob`` is completely out-of-the-box, ``mom_hybrid_z`` sets up hybrid z-coordinate
+   * POP runs have both finished, been converted to time-series, and are on ``campaign``
+   * ``mom_oob`` is running ~4 SYPD, and will finish tonight or tomorrow
+   * ``mom_hybrid_z`` was running <3 SYPD, and I want to find a better PE layout before letting it run
+   * Output will end up in ``/glade/campaign/cesm/development/omwg/projects/MOMMARBL_vs_POPECO``
+
+
+****
+
 ==================
 September 21, 2021
 ==================
