@@ -11,6 +11,7 @@ General discussion
 
      * found unit issue in vertical component of ``FESEDFLUX`` file
      * also had issue mapping from ``gx1v7`` -> ``tx0.66v1`` because POP mask was leading to unwanted ``NaN`` values on MOM grid
+     * ``/glade/work/mlevy/cesm_inputdata/fesedflux_total_reduce_oxic_tx0.66v1.c211019.nc`` and ``/glade/work/mlevy/cesm_inputdata/feventflux_5gmol_tx0.66v1.c211019.nc`` resolve those two issues, hopefully represent reasonable forcing files
 
    * Max has a notebook for quick-look at MOM output
 
