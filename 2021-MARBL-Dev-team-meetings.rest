@@ -1,3 +1,23 @@
+================
+October 19, 2021
+================
+
+General discussion
+------------------
+
+#. More on MOM vs POP comparison runs
+
+   * Keith pointed out iron fields didn't look right, ``FESEDFLUX`` was likely culprit
+
+     * found unit issue in vertical component of ``FESEDFLUX`` file
+     * also had issue mapping from ``gx1v7`` -> ``tx0.66v1`` because POP mask was leading to unwanted ``NaN`` values on MOM grid
+
+   * Max has a notebook for quick-look at MOM output
+
+     * Question (from Mike): when should we be looking at output that was remapped to static vertical coordinate (``h_bgc_*``), and when should we stick with output on native vertical grid (``hm_bgc_*``)
+
+****
+
 ===============
 October 5, 2021
 ===============
