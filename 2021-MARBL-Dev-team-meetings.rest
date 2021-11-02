@@ -7,7 +7,7 @@ General discussion
 
 #. Diagnostics update
 
-   * Max has an `xhistogram`-based zonal averager, I'm using it to [slowly] generate some of the diags Keith showed last week
+   * Max has an ``xhistogram``-based zonal averager, I'm using it to [slowly] generate some of the diags Keith showed last week
 
 MOM Software Updates
 --------------------
