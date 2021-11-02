@@ -1,4 +1,20 @@
 ================
+November 2, 2021
+================
+
+General discussion
+------------------
+
+#. Diagnostics update
+
+   * Max has an `xhistogram`-based zonal averager, I'm using it to [slowly] generate some of the diags Keith showed last week
+
+MOM Software Updates
+--------------------
+
+#. Having trouble generated iron sediment flux input file on MOM grid - global sums are WAY off from POP grids
+
+================
 October 19, 2021
 ================
 
