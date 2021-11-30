@@ -13,8 +13,9 @@ MOM Software Updates
 #. Before next 20-year run:
 
    * Get better CICE initial conditions -- DONE! (Adding ``ice_ic = "/glade/work/mlevy/codes/MOM_testing/mom_oob.004.cice.r.0021-01-01-00000.nc"`` to ``user_nl_ice``; can talk to Gustavo / Alper about a more permanent solution)
-   * Add KPP nonlocal terms -- in progress. (Draft PR using CFCs as example is [#202](https://github.com/NCAR/MOM6/pull/202), still need to add diagnostic support and extend to other tracer modules)
+   * Add KPP nonlocal terms -- in progress. (Draft PR using CFCs as example is `#202 <https://github.com/NCAR/MOM6/pull/202>`_, still need to add diagnostic support and extend to other tracer modules)
    * Add scaled salt flux to restore alkalinity / DIC -- not started yet
+   * Big transients at river mouths -- need to investigate further
 
 ****
 
