@@ -1,4 +1,22 @@
 =================
+December 14, 2021
+=================
+
+General discussion
+------------------
+
+#. Diagnostics update (nothing from me... Max? Keith?)
+
+MOM Software Updates
+--------------------
+
+#. KPP nonlocal terms: MOM6 PR `#202 <https://github.com/NCAR/MOM6/pull/202>`_ is looking good (I can show some hourly plots for CFCs and salt)
+#. Took a quick look at river fluxes (global integrals)
+
+   * POP forcing file, MOM forcing file, POP diagnostics, and MOM diagnostics are all very similar
+   * Have not gotten a clear answer to why the diagnostics are ~10% off from the forcing file... possible that forcing includes Caspian Sea but that shouldn't explain the entire difference
+
+=================
 November 30, 2021
 =================
 
