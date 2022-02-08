@@ -17,6 +17,10 @@ MARBL Software Updates
 General discussion
 ------------------
 
+#. FEISTY update
+
+   * I've expanded the testing to improve comparisons between matlab and python, and think I've uncovered one more bug
+   * A few open PRs; `#24 <https://github.com/marbl-ecosys/feisty/pull/24>`_ is ready to go, but `#25 <https://github.com/marbl-ecosys/feisty/pull/25>`_ is still a draft with more work to do
 #. Any diagnostic updates to discuss?
 
 MOM Software Updates
@@ -25,3 +29,15 @@ MOM Software Updates
 #. Nothing to discuss, but Gustavo laid out a solid plan to get KPP nonlocal work onto ``dev/ncar`` which will let me merge it back onto the MARBL branch
 
    * Will continue to test MARBL with MCT driver, but this might also be a good time to verify NUOPC cap is behaving as expected (e.g. run 20 year runs with MCT for comparing to POP, but also run 1 month with NUOPC and make sure MOM is getting all the fields it needs to send to MARBL)
+
+POP Software Updates
+--------------------
+
+#. There is a placeholder for a POP tag for CESM 2.1.4 that fixes an issue in setting some share stream variables in certain compsets
+
+   ```
+Bugfix: add additional OCN_TRANSIENT option(s) to prevent improper riv_flux_shr_stream_year_last values
+(Some WACCM SSP runs were done with year 1900 river fluxes rather than year 2000; perhaps other CMIP runs were also affected)
+   ```
+
+   I have a note to talk to Keith about this during our weekly check-in on Thursday, but it may get pushed back a week or two depending on how we prioritize other work
