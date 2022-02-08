@@ -7,7 +7,7 @@ MARBL Software Updates
 
 #. Bringing SPECTRA into ``development``
 
-   * Working with Jessica and Gabi to set up settings file instead of relying on ``user_nl_marbl``
+   * Working with Jessica and Gaby to set up settings file instead of relying on ``user_nl_marbl``
    * When a PR has been opened, I'd like to review with Keith (there may be answer-changing mods to discuss; keep as-is, or parameterize to maintain default behavior?)
 
 #. Porting MARBL to CESM 1.3
