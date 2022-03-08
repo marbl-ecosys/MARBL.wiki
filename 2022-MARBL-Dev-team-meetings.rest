@@ -2,9 +2,53 @@
 March 8, 2022
 =============
 
+General discussion
+------------------
+
+#. Anything to discuss? Diags / FEISTY / etc?
+
+MARBL Software Updates
+----------------------
+
+#. Ann B reported an issue with ``ladjust_bury_coeff=.true.`` on GreenPlanet; I think it's a memory issue, but might be compiler related at the root? (GP is using intel 2018, and I can't reproduce the issue on cheyenne)
+
+POP Software Updates
+--------------------
+
+#. Will start the backport of MARBL to CESM 1.3 tomorrow or Thursday
+
+MOM Software Updates
+--------------------
+
+#. Waiting on one last round of tests, then KPP Nonlocal stuff will get merged to ``dev/ncar`` and I can work on merging it into the MARBL driver branch
+
+****
+
 =================
 February 22, 2022
 =================
+
+General discussion
+------------------
+
+#. 
+
+MARBL Software Updates
+----------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
 
 ================
 February 8, 2022
