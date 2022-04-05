@@ -7,6 +7,11 @@ MARBL Software Updates
 
 #. Matt discussing work on additional alkalinity forcing options
 
+General discussion
+------------------
+
+#. FEISTY update (time permitting)
+
 ****
 
 =============
