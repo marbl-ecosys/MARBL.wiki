@@ -1,3 +1,30 @@
+==============
+April 19, 2022
+==============
+
+MOM Software Updates
+--------------------
+
+#. Reviving MOM vs POP comparisons (caseroots are subdirectories of ``/glade/work/mlevy/codes/CESM/cesm2_3_beta08+mom6_marbl/long_runs``)
+
+   * MOM is using NUOPC cap and calling KPP nonlocal subroutines
+   * 24 years of POP run from ``cesm2_3_beta08`` with MCOG disabled: ``g.e23b08.TL319_g17.G1850POPECO_JRA.no_mcog``
+   * MOM companion run is still in progress, have ten or eleven years (aiming for twenty): ``g.e23b08.TL319_t061.G1850MOMMARBL_JRA.002``
+   * Running MOM in four-year chunks, so first eight years are archived
+
+General discussion
+------------------
+
+#. FEISTY update
+
+   * Haven't walked Zephyr and Colleen through the code yet, but I think that's scheduled for Thursday? Will also happen at next Tuesday's group meeting
+   * I think documentation is in good shape, though I'll solicit feedback on that after the walkthroughs
+   * Still need to make code mods from when Matt and I reviewed code together
+
+#. I got an email about running an RCP simulation with just ocean / ice, forced from a ``BSSP126cmip6`` run that I'm not sure how to answer
+
+****
+
 =============
 April 5, 2022
 =============
