@@ -12,6 +12,11 @@ MOM Software Updates
    * MOM companion run is still in progress, have ten or eleven years (aiming for twenty): ``g.e23b08.TL319_t061.G1850MOMMARBL_JRA.002``
    * Running MOM in four-year chunks, so first eight years are archived
 
+MARBL Software Updates
+----------------------
+
+#. I talked with Kristen last week, and that led to `#400 <https://github.com/marbl-ecosys/MARBL/issues/400>`_: providing the output FEISTY needs out-of-the-box rather than relying on post-processing
+
 General discussion
 ------------------
 
