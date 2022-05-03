@@ -1,3 +1,29 @@
+===========
+May 3, 2022
+===========
+
+General discussion
+------------------
+
+#. SEWG and OMWG meetings during the CESM workshop are both happening Wednesday morning
+
+   * My plan: attend OMWG for MOM6 and BGC talks, spent rest of time in SEWG meeting
+   * Bill Sacks asked about an update from all of the different diagnostic projects -- thoughts on what I should include in a bullet point or two for him?
+
+#. FEISTY: talking with Deepak about parallelizing via ``xr.map_blocks()``
+
+MOM Software Updates
+--------------------
+
+#. Focusing more on FEISTY at the moment, but task list before merging MARBL driver to ``dev/ncar`` is in a `project board <https://github.com/mnlevy1981/MOM6/projects/5>`_
+
+MARBL Software Updates
+----------------------
+
+#. I don't think we talked about `#400 <https://github.com/marbl-ecosys/MARBL/issues/400>`_ last meeting: updates to MARBL (and POP) to output necessary FEISTY forcing
+
+****
+
 ==============
 April 19, 2022
 ==============
