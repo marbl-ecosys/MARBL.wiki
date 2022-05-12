@@ -1,3 +1,39 @@
+============
+May 17, 2022
+============
+
+MARBL Software Updates
+----------------------
+
+#. Two open issues re: diagnostics that have multiple potential solutions
+
+   * `#401 <https://github.com/marbl-ecosys/MARBL/issues/401>`_: ``photoC_NO3_TOT_zint_100m`` is defined as a diagnostic but never computed
+
+     #. Add code to compute the diagnostic? (it's a trivial addition to ``marbl_diagnostics_mod.F90``)
+     #. Remove from diagnostic list? (it's not a CMIP diagnostic; ``photoC_NO3_TOT_zint`` is and that's computed correctly)
+
+   * `#400 <https://github.com/marbl-ecosys/MARBL/issues/400>`_: it would be useful for FEISTY if ``pocToFloor`` was in POP output
+
+     #. Adding ``pocToFloor`` to ``medium`` stream by default means `every` CESM run is producing additional output
+     #. Telling Kristen she can modify ``ecosys_diagnostics`` to add it to a stream means that only runs Kristen does will have the field
+
+General discussion
+------------------
+
+#. 
+
+POP Software Updates
+--------------------
+
+#. 
+
+MOM Software Updates
+--------------------
+
+#. 
+
+****
+
 ===========
 May 3, 2022
 ===========
