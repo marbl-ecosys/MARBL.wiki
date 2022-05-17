@@ -20,7 +20,9 @@ MARBL Software Updates
 General discussion
 ------------------
 
-#. 
+#. FEISTY parallelization
+
+   * ``xr.map_blocks`` provides some speed up, but not very efficient
 
 POP Software Updates
 --------------------
